@@ -1,0 +1,13 @@
+{
+  "$locale": "no",
+  "gc.kisteleeren": {
+    "title": "Tøm kiste",
+    "short": "Shift+E ved en kiste tar ut alt uten å åpne den.",
+    "body": "Modden legger til [[gc.kisteleeren.quicktake|tømming med Shift+E]]: hold inne Shift og bruk en beholder for å tømme den uten å åpne vinduet. Den hører til pakken **GC Client** ([[gc.kern.stufe|nivå]] 2 «Vanilla») og kjører bare hos deg; tillater en server bare et lavere nivå, er den av der.\n\nTasten stilles inn i [[gc.option|GC Option-menyen]]; hele modden kan slås av i fanen [[gc.modswitch|Modder]]."
+  },
+  "gc.kisteleeren.quicktake": {
+    "title": "Tøm en kiste med Shift+E",
+    "short": "Hold inne Shift og bruk en kiste, vogn eller skip: tar alt uten å åpne den.",
+    "body": "Hold inne tasten (for øyeblikket {gc_kisteleeren_quicktake_key}) og bruk en beholder med E: i stedet for vinduet tar modden ut alt som får plass i inventaret ditt og melder hvor mange gjenstander den tok. E alene åpner som vanlig, å holde inne E plasserer stabler som i vanilla, og kommer du løpende, åpnes kisten normalt.\n\nSamme regler som ved åpning gjelder, som verger og private kister. Låste gjenstander blir i kisten, og med tilkoblede kister tømmes bare den du ser på."
+  }
+}

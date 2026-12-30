@@ -1,0 +1,16 @@
+{
+  "$locale": "es",
+  "gc.einsammeln": {
+    "title": "Recolectar en el vehículo (mod)",
+    "short": "Mete lo que coges directamente en el carro que jalas o en tu barco.",
+    "body": "El mod añade la [[gc.einsammeln.cartcollect|recolección en vehículos]]: lo que coges va a un carro o barco cercano que ya lleva el mismo material. Pertenece al paquete **GC Client** ([[gc.kern.stufe|nivel]] 3 “Vanilla+”) y solo se ejecuta en tu lado; si un servidor solo permite un nivel inferior, allí está desactivado.\n\nEl radio de búsqueda, los barcos, los carros solo al jalar y una tecla para pausar se ajustan en el [[gc.option|menú GC Option]]; el mod entero se puede desactivar en la pestaña [[gc.modswitch|Mods]]."
+  },
+  "gc.einsammeln.cartcollect": {
+    "title": "Recolectar en vehículos",
+    "short": "El material que coges va a un carro o barco cercano que ya contiene el mismo material.",
+    "body": "Cuando coges algo, con E o automáticamente, el mod busca en un radio de {gc_einsammeln_cartcollect_range} el vehículo más cercano con espacio libre que, de forma predeterminada, ya contiene el mismo material: madera con madera, piedra con piedra. Un mensaje indica la cantidad y el vehículo.\n\nSolo cuentan los vehículos que tu juego está gestionando en ese momento, como el carro que jalas o el barco que gobiernas. Se excluyen los contenedores abiertos, los contenedores bloqueados para la automatización y los vehículos de otros jugadores bajo Guilds_Vehicle. El equipo, los objetos de misión y los objetos con datos adicionales van siempre a tu inventario.",
+    "aliases": [
+      "Recolección en vehículos"
+    ]
+  }
+}

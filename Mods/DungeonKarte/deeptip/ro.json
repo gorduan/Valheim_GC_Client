@@ -1,0 +1,16 @@
+{
+  "$locale": "ro",
+  "gc.dungeonkarte": {
+    "title": "Hartă de temniță (mod)",
+    "short": "O hartă pentru temnițe: mică în colț, mare cu tasta hărții.",
+    "body": "Modul adaugă [[gc.dungeonkarte.dungeonmap|harta temniței]], care desenează fiecare cameră în care intri în temnițe; cât timp harta ei mare este deschisă, [[gc.kompass.compass|busola]] se ascunde. Face parte din pachetul **GC Client** ([[gc.kern.stufe|nivel]] 3 „Vanilla+”) și funcționează doar la tine; dacă un server permite doar un nivel mai mic, acolo este oprit.\n\nMărimea și scara hărții mici se setează în [[gc.option|meniul GC Option]]; întregul mod poate fi oprit din fila [[gc.modswitch|Mods]]."
+  },
+  "gc.dungeonkarte.dungeonmap": {
+    "title": "Hartă de temniță",
+    "short": "În temnițe, o hartă desenează fiecare cameră în care intri; tasta hărții o arată mare.",
+    "body": "În camerele funerare, cripte, peșteri și mine, fiecare cameră contează ca explorată imediat ce intri în ea și apare pe hartă cu pasajele ei; celelalte etaje sunt șterse. Harta mică se află în dreapta sus, cu dimensiunea {gc_dungeonkarte_dungeonmap_size}, la {gc_dungeonkarte_dungeonmap_zoom} pixeli pe metru; tasta hărții (M) o arată mare, iar Esc o închide.\n\nCamerele explorate se salvează la personaj, pentru fiecare lume și temniță. Dacă dorești, modul ascunde minimapa obișnuită în temnițe, care ar arăta doar lumea de deasupra. În lumile fără hartă nu există nici harta temniței.",
+    "aliases": [
+      "Harta temniței"
+    ]
+  }
+}

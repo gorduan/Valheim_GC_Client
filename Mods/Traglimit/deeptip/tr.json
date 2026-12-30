@@ -1,0 +1,21 @@
+{
+  "$locale": "tr",
+  "gc.traglimit": {
+    "title": "Taşıma sınırı (mod)",
+    "short": "Alırken ve sandıklarda Ctrl+tıkta yalnızca hâlâ taşıyabileceğin kadarını alır.",
+    "body": "Mod, [[gc.traglimit.carrylimit|taşıma sınırını]] ekler: bir yığından yalnızca hâlâ taşıyabileceğin kadarını alırsın, geri kalanı olduğu yerde kalır. **GC Client** paketine ([[gc.kern.stufe|seviye]] 2 “Vanilla”) aittir ve yalnızca senin tarafında çalışır; bir sunucu yalnızca daha düşük bir seviyeye izin veriyorsa orada kapalıdır.\n\n[[gc.traglimit.carrylimit_mode|Ne zaman geçerli olduğu]] [[gc.option|GC Option menüsünde]] ayarlanır; modun tamamı [[gc.modswitch|Modlar]] sekmesinden kapatılabilir."
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "Taşıma sınırı",
+    "short": "Bir yığından yalnızca hâlâ taşıyabileceğin kadarını alır; geri kalanı olduğu yerde kalır.",
+    "body": "Vanilla, sonrasında [[valheim.status.encumbered|aşırı yüklü]] olsan bile E ile her zaman yığının tamamını alır. Taşıma sınırıyla yalnızca [[valheim.stat.carryweight|taşıma ağırlığının]] altında hâlâ sığan kısım envanterine girer; bir mesaj geride bırakılan kısmı belirtir.\n\nYerde [[gc.traglimit.carrylimit_mode|moda]] bağlı olarak geçerlidir, varsayılan olarak Shift+E ile. Sandıklarda Ctrl+sol tık, etkinse yalnızca taşıyabileceğin kadarını alır ve geri kalanını sandıkta bırakır. Aç/Kapat ve Her zaman modlarında otomatik alma da fazla ağır yığınları bırakmak yerine kısmi yığınlar alabilir.",
+    "aliases": [
+      "Taşıma sınırı"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "Ne zaman etkin",
+    "short": "Basılı Tut, Aç/Kapat veya Her zaman: taşıma sınırının almada ne zaman geçerli olduğu.",
+    "body": "- **Basılı Tut** (varsayılan): yalnızca tuş basılıyken, şu an {gc_traglimit_carrylimit_key}; Shift ile bu Shift+E demektir.\n- **Aç/Kapat:** tuş [[gc.traglimit.carrylimit|taşıma sınırını]] açıp kapatır, ancak yalnızca envanter açıkken, çünkü Shift aynı zamanda koşmadır.\n- **Her zaman:** her alma taşıma sınırına uyar.\n\nSandıklarda Ctrl+sol tık her modda çalışır. Otomatik almadan gelen kısmi yığınlar yalnızca Aç/Kapat ve Her zaman modlarında olur, aksi hâlde Shift ile her koşu kısmi yığınlar alırdı."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "$locale": "es",
+  "gc.portalschutz": {
+    "title": "Protección de portales",
+    "short": "Pregunta antes de renombrar un portal y recuerda su nombre anterior.",
+    "body": "El mod añade la [[gc.portalschutz.portalguard|protección del nombre de portales]]: una confirmación antes de renombrar, ninguna conexión rota por nombres sin cambiar y un [[gc.portalschutz.previous|nombre anterior]] que se puede restaurar. Pertenece al paquete **GC Client** ([[gc.kern.stufe|nivel]] 1 “Muy vanilla”), se ejecuta solo en tu lado y funciona en cualquier servidor.\n\nConfigúralo en el [[gc.option|menú GC Option]]; el mod entero se puede desactivar en la pestaña [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.portalschutz.portalguard_confirm",
+      "gc.portalschutz.portalguard_key"
+    ]
+  },
+  "gc.portalschutz.portalguard": {
+    "title": "Protección del nombre del portal",
+    "short": "Confirmación antes de cada renombrado de un portal; confirmar un nombre sin cambios ya no rompe una conexión.",
+    "body": "En Valheim, basta con confirmar el diálogo de renombrar con un nombre sin cambios para romper la conexión, y un E e Intro accidentales sobrescriben el nombre. Con la protección, una confirmación sin cambios no hace nada, y antes de cada renombrado real de un portal con nombre aparece una [[gc.portalschutz.portalguard_confirm|confirmación]]. Los nombres vacíos siguen permitidos como en vanilla, ya que los portales sin nombre también se conectan.\n\nEl portal recuerda su [[gc.portalschutz.previous|nombre anterior]]; la [[gc.portalschutz.portalguard_key|tecla]] lo recupera."
+  },
+  "gc.portalschutz.previous": {
+    "title": "Nombre anterior",
+    "short": "El nombre que tenía un portal antes de su último renombrado; se puede restaurar.",
+    "body": "En cada renombrado, el portal recuerda su nombre anterior, y su texto emergente lo muestra. Mantén la [[gc.portalschutz.portalguard_key|tecla]] (ahora {gc_portalschutz_portalguard_key}) y usa el portal: una confirmación pregunta si debe volver a llevar ese nombre.\n\nCon Guilds_Vehicle, Mayús+E en el portal abre su menú de gremio; entonces recuperas el nombre anterior desde la lista de nombres al renombrar.",
+    "aliases": [
+      "Nombre anterior"
+    ]
+  },
+  "gc.portalschutz.portalguard_confirm": {
+    "title": "Preguntar antes de renombrar",
+    "short": "Confirmación “¿renombrar de X a Y?” antes de que un portal con nombre reciba uno nuevo.",
+    "body": "La confirmación avisa de que los portales con el nombre anterior pierden su conexión. Solo aparece en portales que ya tienen nombre; un clic en la lista del mod Nombres de portales no pregunta. Desactivado: renombrar sin confirmación, aunque las confirmaciones sin cambios siguen sin hacer nada."
+  },
+  "gc.portalschutz.portalguard_key": {
+    "title": "Tecla: restaurar el nombre anterior",
+    "short": "Mantén esta tecla y usa el portal: se te pregunta si debe volver a llevar su nombre anterior.",
+    "body": "Ahora mismo {gc_portalschutz_portalguard_key} (predeterminada Mayús, es decir, Mayús+E). E a secas sigue abriendo el diálogo de renombrar. Si el portal no tiene [[gc.portalschutz.previous|nombre anterior]], un mensaje lo indica; en el área de una estatua guardiana ajena se aplica, como siempre, su bloqueo."
+  }
+}

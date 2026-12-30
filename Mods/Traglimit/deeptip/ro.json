@@ -1,0 +1,21 @@
+{
+  "$locale": "ro",
+  "gc.traglimit": {
+    "title": "Limită de transport (mod)",
+    "short": "Ia doar cât poți încă căra la adunare și cu Ctrl+clic în cufere.",
+    "body": "Modul adaugă [[gc.traglimit.carrylimit|limita de transport]]: iei dintr-un teanc doar cât mai poți căra, iar restul rămâne unde este. Face parte din pachetul **GC Client** ([[gc.kern.stufe|nivel]] 2 „Vanilla”) și funcționează doar la tine; dacă un server permite doar un nivel mai mic, acolo este oprit.\n\n[[gc.traglimit.carrylimit_mode|Când se aplică]] se setează în [[gc.option|meniul GC Option]]; întregul mod poate fi oprit din fila [[gc.modswitch|Mods]]."
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "Limită de transport",
+    "short": "Ia dintr-un teanc doar cât mai poți căra; restul rămâne unde este.",
+    "body": "Vanilla adună mereu întregul teanc cu E, chiar dacă după aceea ești [[valheim.status.encumbered|împovărat]]. Cu limita de transport, în inventarul tău ajunge doar partea care mai încape sub [[valheim.stat.carryweight|greutatea de transport]]; un mesaj numește ce a rămas în urmă.\n\nPe pământ se aplică în funcție de [[gc.traglimit.carrylimit_mode|mod]], implicit cu Shift+E. În cufere, Ctrl+clic stânga ia, dacă este activat, doar cât poți căra și lasă restul în cufăr. În modurile Comutare și Mereu, adunarea automată poate lua și teancuri parțiale, în loc să lase teancurile prea grele.",
+    "aliases": [
+      "Limită de transport"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "Când este activă",
+    "short": "Ține apăsat, Comutare sau Mereu: când se aplică limita de transport la adunare.",
+    "body": "- **Ține apăsat** (implicit): doar cât timp este apăsată tasta, acum {gc_traglimit_carrylimit_key}; cu Shift înseamnă Shift+E.\n- **Comutare:** tasta pornește și oprește [[gc.traglimit.carrylimit|limita de transport]], dar doar cât timp inventarul este deschis, fiindcă Shift înseamnă și alergare.\n- **Mereu:** fiecare adunare respectă limita de transport.\n\nCtrl+clic stânga în cufere funcționează în orice mod. Teancurile parțiale din adunarea automată apar doar în modurile Comutare și Mereu, altfel fiecare alergare cu Shift ar aduna teancuri parțiale."
+  }
+}

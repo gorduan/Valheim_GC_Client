@@ -1,0 +1,16 @@
+{
+  "$locale": "lv",
+  "gc.dungeonkarte": {
+    "title": "Pazemju karte (modifikācija)",
+    "short": "Karte pazemēm, maza stūrī un liela ar kartes taustiņu.",
+    "body": "Modifikācija pievieno [[gc.dungeonkarte.dungeonmap|pazemju karti]], kas zīmē katru telpu, kurā ieej pazemēs; kamēr tās lielā karte ir atvērta, [[gc.kompass.compass|kompass]] paslēpjas. Tā pieder pie pakotnes **GC Client** ([[gc.kern.stufe|pakāpe]] 3 “Vanilla+”) un darbojas tikai tavā pusē; ja serveris atļauj tikai zemāku pakāpi, tur tā ir atslēgta.\n\nMazās kartes izmēru un mērogu iestata [[gc.option|izvēlnē GC Option]]; visu modifikāciju var atslēgt cilnē [[gc.modswitch|Mods]]."
+  },
+  "gc.dungeonkarte.dungeonmap": {
+    "title": "Pazemju karte",
+    "short": "Pazemēs karte zīmē katru telpu, kurā ieej; kartes taustiņš to parāda lielu.",
+    "body": "Kapenēs, kriptās, alās un raktuvēs katra telpa tiek uzskatīta par izpētītu, tiklīdz tu tajā ieej, un parādās kartē kopā ar tās eju; citi stāvi ir blāvi. Mazā karte atrodas augšējā labajā stūrī, izmērs {gc_dungeonkarte_dungeonmap_size}, {gc_dungeonkarte_dungeonmap_zoom} pikseļi uz metru; kartes taustiņš (M) to parāda lielu, Esc to aizver.\n\nIzpētītās telpas tiek saglabātas pie varoņa, katrai pasaulei un pazemei atsevišķi. Ja vēlies, modifikācija pazemēs paslēpj parasto minikarti, kas tur rādītu tikai virszemi. Pasaulēs bez kartes nav arī pazemju kartes.",
+    "aliases": [
+      "Pazemju karte"
+    ]
+  }
+}

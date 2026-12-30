@@ -1,0 +1,21 @@
+{
+  "$locale": "it",
+  "gc.traglimit": {
+    "title": "Limite di carico (mod)",
+    "short": "Prende solo quanto puoi ancora portare quando raccogli e con Ctrl+clic negli scrigni.",
+    "body": "La mod aggiunge il [[gc.traglimit.carrylimit|limite di carico]]: di una pila prendi solo quanto puoi ancora portare, il resto resta dov'è. Fa parte del pacchetto **GC Client** ([[gc.kern.stufe|livello]] 2 “Vanilla”) e gira solo dal tuo lato; se un server consente solo un livello inferiore, lì è disattivata.\n\n[[gc.traglimit.carrylimit_mode|Quando si applica]] si imposta nel [[gc.option|menu GC Option]]; l'intera mod può essere disattivata nella scheda [[gc.modswitch|Mod]]."
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "Limite di carico",
+    "short": "Di una pila prende solo quanto puoi ancora portare; il resto resta dov'è.",
+    "body": "Vanilla raccoglie sempre l'intera pila con E, anche se dopo sei [[valheim.status.encumbered|ingombrato]]. Con il limite di carico finisce nell'inventario solo la parte che ci sta ancora sotto il tuo [[valheim.stat.carryweight|peso trasportabile]]; un messaggio indica il resto lasciato lì.\n\nA terra si applica a seconda della [[gc.traglimit.carrylimit_mode|modalità]], di default con Shift+E. Negli scrigni Ctrl+clic sinistro prende, se attivato, solo quanto puoi portare e lascia il resto nello scrigno. Nelle modalità Alterna e Sempre, la raccolta automatica può prendere anche pile parziali invece di lasciare le pile troppo pesanti.",
+    "aliases": [
+      "Limite di carico"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "Quando è attivo",
+    "short": "Tieni premuto, Alterna o Sempre: quando il limite di carico vale per la raccolta.",
+    "body": "- **Tieni premuto** (predefinito): solo finché il tasto è premuto, attualmente {gc_traglimit_carrylimit_key}; con Shift quindi Shift+E.\n- **Alterna:** il tasto attiva e disattiva il [[gc.traglimit.carrylimit|limite di carico]], ma solo con l'inventario aperto, perché Shift è anche la corsa.\n- **Sempre:** ogni raccolta rispetta il limite di carico.\n\nCtrl+clic sinistro negli scrigni funziona in ogni modalità. Le pile parziali della raccolta automatica ci sono solo nelle modalità Alterna e Sempre, altrimenti ogni corsa con Shift raccoglierebbe pile parziali."
+  }
+}

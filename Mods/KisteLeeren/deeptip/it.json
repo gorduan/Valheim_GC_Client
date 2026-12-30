@@ -1,0 +1,13 @@
+{
+  "$locale": "it",
+  "gc.kisteleeren": {
+    "title": "Svuota scrigno",
+    "short": "Shift+E su uno scrigno toglie tutto senza aprirlo.",
+    "body": "La mod aggiunge lo [[gc.kisteleeren.quicktake|svuotamento con Shift+E]]: tieni premuto Shift e usa un contenitore per svuotarlo senza aprire la sua finestra. Fa parte del pacchetto **GC Client** ([[gc.kern.stufe|livello]] 2 “Vanilla”) e gira solo dal tuo lato; se un server consente solo un livello inferiore, lì è disattivata.\n\nIl tasto si imposta nel [[gc.option|menu GC Option]]; l'intera mod può essere disattivata nella scheda [[gc.modswitch|Mod]]."
+  },
+  "gc.kisteleeren.quicktake": {
+    "title": "Svuota uno scrigno con Shift+E",
+    "short": "Tieni premuto Shift e usa uno scrigno, un carretto o una nave: prende tutto senza aprirlo.",
+    "body": "Tieni premuto il tasto (attualmente {gc_kisteleeren_quicktake_key}) e usa un contenitore con E: al posto della finestra, la mod toglie tutto ciò che entra nel tuo inventario e segnala quanti oggetti ha preso. E da solo apre come al solito, tenere premuto E deposita le pile come in Vanilla e, se arrivi di corsa, lo scrigno si apre normalmente.\n\nValgono le stesse regole dell'apertura, come pietre guardiane e privacy. Gli oggetti bloccati restano nello scrigno e con gli scrigni collegati viene svuotato solo quello che guardi."
+  }
+}

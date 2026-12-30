@@ -1,0 +1,29 @@
+{
+  "$locale": "lt",
+  "gc.vergleich": {
+    "title": "Įrangos palyginimas (modifikacija)",
+    "short": "Šalia aprašymo rodo, ką dėvite ir kas pasikeistų ekipiravus daiktą.",
+    "body": "Modifikacija prideda [[gc.vergleich.compare|įrangos palyginimą]]: nukreipus žymeklį į įrangą, šalia esančiame laukelyje parodoma, ką dėvite ir kas pasikeistų ją ekipiravus. Ji priklauso paketui **GC Client** ([[gc.kern.stufe|lygis]] 1 „Labai vanilla“), keičia tik vaizdą, veikia tik pas jus, todėl galioja bet kuriame serveryje.\n\n[[gc.option|GC Option meniu]] daugiausia nustatote, [[gc.vergleich.compare_mode|kada palyginimas pasirodo]]; visą modifikaciją galima išjungti skirtuke [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.vergleich.values"
+    ]
+  },
+  "gc.vergleich.compare": {
+    "title": "Įrangos palyginimas",
+    "short": "Laukelis „Ekipiruota“ šalia aprašymo: ką pakeistų ekipiravimas, pelnas žaliai, nuostolis raudonai.",
+    "body": "Nukreipus žymeklį į ginklą, skydą, drabužį, papuošalą ar šaudmenis inventoriuje, skrynioje ar pas prekeivį, šalia aprašymo pasirodo laukelis „Ekipiruota“ su tuo, ką pakeistų ekipiravimas. Viršuje yra [[gc.vergleich.values|skirtumai]], pelnas žaliai, nuostolis raudonai, o žemiau pageidaujant – pilnas pakeičiamo daikto aprašymas.\n\nPalyginama visa įranga prieš ir po pagal Valheim taisykles: dvirankis ginklas skaičiuojamas prieš vienarankį ginklą ir skydą kartu, o nuleisti ginklai laikomi ekipiruotais. Jei daiktas nieko nekeičia, laukelio nėra. [[gc.vergleich.compare_mode|Kada jis pasirodo]], nustatote patys.",
+    "aliases": [
+      "įrangos palyginimas"
+    ]
+  },
+  "gc.vergleich.values": {
+    "title": "Lyginamos vertės",
+    "short": "Ką lygina laukelis „Ekipiruota“: šarvus, žalą, gynybą, modifikatorius, svorį, rinkinius ir efektus.",
+    "body": "Laukelyje nurodomos tik vertės, kurios pasikeičia ekipiravus daiktą:\n- [[valheim.combat.armor|šarvai]] ir atsparumas kiekvienam [[valheim.damage.overview|žalos tipui]]\n- žala pagal tipą, o kai keičiasi keli – ir suma; taip pat [[valheim.stat.stamina|ištvermės]], [[valheim.stat.eitr|eitiro]] ir [[valheim.stat.health|gyvybių]] kaina, [[valheim.combat.knockback|atmušimas]] ir [[valheim.combat.backstab|nugaros dūris]]\n- [[valheim.combat.blockpower|gynybos šarvai]], [[valheim.combat.blockforce|blokavimo jėga]] ir [[valheim.combat.parrybonus|atrėmimo bonusas]]\n- [[valheim.item.movement|judėjimo greitis]] ir kiti įrangos modifikatoriai, pavyzdžiui, ištvermės sąnaudos, taip pat eitiro regeneracija\n- svoris ir [[valheim.item.durability|patvarumas]]\n- [[valheim.item.seteffect|rinkinio efektai]] ir efektai, kurie atsiranda ar dingsta\n\nSkaičiuojama kaip žaidime. Su EpicLoot įskaičiuojama ir magija, o EpicLoot savo palyginimas (kairysis Ctrl) praleidžiamas, kol rodomas laukelis."
+  },
+  "gc.vergleich.compare_mode": {
+    "title": "Kada rodyti",
+    "short": "Ar įrangos palyginimas rodomas visada, tik laikant klavišą, ar įjungiamas ir išjungiamas klavišu.",
+    "body": "- **Visada** (numatyta): kiekvieną kartą nukreipus žymeklį į tinkamą daiktą.\n- **Laikyti:** tik kol laikote klavišą, šiuo metu {gc_vergleich_compare_key}.\n- **Perjungti:** klavišas įjungia ir išjungia [[gc.vergleich.compare|palyginimą]], o pranešimas parodo jo būseną.\n\nPerjungti galima tik kai atidarytas inventorius ar prekeivis, nes Shift taip pat yra sprintas."
+  }
+}

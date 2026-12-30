@@ -1,0 +1,35 @@
+{
+  "$locale": "tr",
+  "gc.portalschutz": {
+    "title": "Geçit koruması",
+    "short": "Bir geçit yeniden adlandırılmadan önce sorar ve önceki adını hatırlar.",
+    "body": "Mod, [[gc.portalschutz.portalguard|geçit adı korumasını]] ekler: yeniden adlandırmadan önce bir onay, değişmeyen adlarla bozulmayan bağlantılar ve geri getirilebilen bir [[gc.portalschutz.previous|önceki ad]]. **GC Client** paketine ([[gc.kern.stufe|seviye]] 1 “Çok vanilla”) aittir, yalnızca senin tarafında çalışır ve her sunucuda çalışır.\n\n[[gc.option|GC Option menüsünde]] ayarla; modun tamamı [[gc.modswitch|Modlar]] sekmesinden kapatılabilir.",
+    "see": [
+      "gc.portalschutz.portalguard_confirm",
+      "gc.portalschutz.portalguard_key"
+    ]
+  },
+  "gc.portalschutz.portalguard": {
+    "title": "Geçit adı koruması",
+    "short": "Her geçit yeniden adlandırmasından önce onay; değişmeyen bir adı onaylamak artık bağlantıyı bozmaz.",
+    "body": "Valheim'de yeniden adlandırma penceresini değişmeyen bir adla yalnızca onaylamak bile bağlantıyı bozar ve yanlışlıkla basılan E ile Enter adın üzerine yazar. Korumayla değişmeyen bir onay hiçbir şey yapmaz ve adı olan bir geçidin her gerçek yeniden adlandırmasından önce bir [[gc.portalschutz.portalguard_confirm|onay]] çıkar. Boş adlara vanilla'daki gibi izin verilmeye devam eder, çünkü adsız geçitler de birbirine bağlanır.\n\nGeçit [[gc.portalschutz.previous|önceki adını]] hatırlar; [[gc.portalschutz.portalguard_key|tuş]] onu geri getirir."
+  },
+  "gc.portalschutz.previous": {
+    "title": "Önceki ad",
+    "short": "Bir geçidin son yeniden adlandırmadan önceki adı; geri getirilebilir.",
+    "body": "Her yeniden adlandırmada geçit eski adını hatırlar ve imleç metni onu gösterir. [[gc.portalschutz.portalguard_key|Tuşa]] (şu an {gc_portalschutz_portalguard_key}) basılı tut ve geçidi kullan: bir onay, geçidin o adı yeniden taşıyıp taşımayacağını sorar.\n\nGuilds_Vehicle ile geçitte Shift+E, lonca menüsünü açar; o zaman eski adı yeniden adlandırırken ad listesinden geri getirirsin.",
+    "aliases": [
+      "Önceki ad"
+    ]
+  },
+  "gc.portalschutz.portalguard_confirm": {
+    "title": "Yeniden adlandırmadan önce sor",
+    "short": "Adı olan bir geçit yeni bir ad almadan önce “X adından Y adına yeniden adlandırılsın mı?” onayı.",
+    "body": "Onay, eski ada sahip geçitlerin bağlantısını kaybedeceği konusunda uyarır. Yalnızca zaten adı olan geçitler için çıkar; Geçit adları modunun listesindeki bir tık sormaz. Kapalı: onaysız yeniden adlandırma; değişmeyen onaylar yine de hiçbir şey yapmaz."
+  },
+  "gc.portalschutz.portalguard_key": {
+    "title": "Tuş: eski adı geri getir",
+    "short": "Bu tuşa basılı tutup geçidi kullan: geçidin önceki adını yeniden taşıyıp taşımayacağı sorulur.",
+    "body": "Şu an {gc_portalschutz_portalguard_key} (varsayılan Shift, yani Shift+E). Tek başına E yine yeniden adlandırma penceresini açar. Geçidin [[gc.portalschutz.previous|önceki adı]] yoksa bir mesaj bunu söyler; başkasının nazarlığında kilidi her zamanki gibi geçerlidir."
+  }
+}

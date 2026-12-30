@@ -1,0 +1,21 @@
+{
+  "$locale": "da",
+  "gc.traglimit": {
+    "title": "Bæregrænse (mod)",
+    "short": "Tager kun så meget, som du stadig kan bære, når du samler op og med Ctrl+klik i kister.",
+    "body": "Modden tilføjer [[gc.traglimit.carrylimit|bæregrænsen]]: Du tager kun så meget af en stak, som du stadig kan bære, og resten bliver, hvor det er. Den hører til pakken **GC Client** ([[gc.kern.stufe|niveau]] 2 “Vanilla”) og kører kun hos dig; hvis en server kun tillader et lavere niveau, er den slået fra dér.\n\n[[gc.traglimit.carrylimit_mode|Hvornår den gælder]] indstilles i [[gc.option|GC Option-menuen]]; hele modden kan slås fra under fanen [[gc.modswitch|Mods]]."
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "Bæregrænse",
+    "short": "Tager kun så meget af en stak, som du stadig kan bære; resten bliver, hvor det er.",
+    "body": "Vanilla samler altid hele stakken op med E, selv om du bagefter er [[valheim.status.encumbered|overbelastet]]. Med bæregrænsen kommer kun den del i din oppakning, der stadig er inden for din [[valheim.stat.carryweight|bærevægt]]; en besked nævner det, der blev tilbage.\n\nPå jorden gælder den afhængigt af [[gc.traglimit.carrylimit_mode|tilstanden]], som standard med Shift+E. I kister tager Ctrl+venstreklik, hvis det er slået til, kun så meget, som du kan bære, og lader resten ligge i kisten. I tilstandene Til/fra og Altid kan auto-opsamling også tage delvise stakke i stedet for at lade for tunge stakke ligge.",
+    "aliases": [
+      "Bæregrænse"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "Hvornår aktiv",
+    "short": "Hold nede, Til/fra eller Altid: hvornår bæregrænsen gælder ved opsamling.",
+    "body": "- **Hold nede** (standard): kun mens tasten holdes nede, lige nu {gc_traglimit_carrylimit_key}; med Shift betyder det Shift+E.\n- **Til/fra:** tasten slår [[gc.traglimit.carrylimit|bæregrænsen]] til og fra, men kun mens oppakningen er åben, fordi Shift også bruges til at løbe.\n- **Altid:** hver opsamling respekterer bæregrænsen.\n\nCtrl+venstreklik i kister virker i alle tilstande. Delvise stakke fra auto-opsamling sker kun i tilstandene Til/fra og Altid, ellers ville hvert løb med Shift samle delvise stakke op."
+  }
+}

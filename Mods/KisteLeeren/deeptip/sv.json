@@ -1,0 +1,13 @@
+{
+  "$locale": "sv",
+  "gc.kisteleeren": {
+    "title": "Töm kistan",
+    "short": "Skift+E vid en kista tar ut allt utan att öppna den.",
+    "body": "Modden lägger till [[gc.kisteleeren.quicktake|tömning med Skift+E]]: håll Skift och använd en behållare för att tömma den utan att öppna dess fönster. Den tillhör paketet **GC Client** ([[gc.kern.stufe|nivå]] 2 ”Vanilla”) och körs bara hos dig; om en server bara tillåter en lägre nivå är den av där.\n\nTangenten ställs in i [[gc.option|menyn GC Option]]; hela modden kan stängas av i fliken [[gc.modswitch|Moddar]]."
+  },
+  "gc.kisteleeren.quicktake": {
+    "title": "Töm en kista med Skift+E",
+    "short": "Håll Skift och använd en kista, vagn eller ett skepp: tar allt utan att öppna det.",
+    "body": "Håll in tangenten (just nu {gc_kisteleeren_quicktake_key}) och använd en behållare med E: i stället för fönstret tar modden ut allt som ryms i ditt inventarium och rapporterar hur många föremål den tog. Bara E öppnar som vanligt, att hålla E lägger in staplar som i vanilla, och om du kommer springande öppnas kistan normalt.\n\nSamma regler som för att öppna gäller, som gårdsvakter och privata kistor. Låsta föremål stannar i kistan, och med länkade kistor töms bara den du tittar på."
+  }
+}

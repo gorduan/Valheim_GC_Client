@@ -1,0 +1,35 @@
+{
+  "$locale": "no",
+  "gc.tueren": {
+    "title": "Automatiske dører (modd)",
+    "short": "Dører åpner seg foran deg og lukker seg bak deg; ved fare åpnes ingenting av seg selv.",
+    "body": "Modden legger til [[gc.tueren.autodoor|automatiske dører]]: dører åpner seg når du kommer og lukker seg bak deg, unntatt ved [[gc.tueren.danger|fare]]. Den hører til pakken **GC Client** ([[gc.kern.stufe|nivå]] 3 «Vanilla+») og kjører bare hos deg; tillater en server bare et lavere nivå, er den av der.\n\nAvstander, reglene ved fare og en tast for pause stilles inn i [[gc.option|GC Option-menyen]]; hele modden kan slås av i fanen [[gc.modswitch|Modder]].",
+    "see": [
+      "gc.tueren.autodoor_enemy",
+      "gc.tueren.autodoor_danger"
+    ]
+  },
+  "gc.tueren.autodoor": {
+    "title": "Automatiske dører",
+    "short": "Dører åpner seg når du kommer nærmere og lukker seg bak deg, unntatt ved fare.",
+    "body": "Kommer du nærmere en dør enn {gc_tueren_autodoor_open}, åpner den seg; så snart alle spillere er lenger unna enn {gc_tueren_autodoor_close}, lukker modden den igjen, men bare dører den åpnet selv. Dører åpnes som for hånd, så alle ser samme tilstand.\n\nVed [[gc.tueren.danger|fare]] åpnes ingenting av seg selv. Dører med nøkkel som i krypter, dører som ikke kan lukkes og dører i en annens verge brukes aldri. Før teleportering, død og utlogging lukker modden de åpne dørene sine.",
+    "aliases": [
+      "Automatiske dører"
+    ]
+  },
+  "gc.tueren.danger": {
+    "title": "Fare (dører)",
+    "short": "En fiende er på vakt eller et raid pågår i nærheten av deg: da åpnes ingen dør av seg selv.",
+    "body": "Det er fare mens en fiendtlig skapning innenfor [[gc.tueren.autodoor_enemy|fiendeavstanden]] er på vakt eller opphisset, og under et raid i nærheten av deg hvis **Sett på pause under raid** er på. Da åpner de [[gc.tueren.autodoor|automatiske dørene]] ingenting. Med [[gc.tueren.autodoor_danger|Lukk ved fare]] lukkes også dørene modden har åpnet, så snart ingen står i døråpningen."
+  },
+  "gc.tueren.autodoor_enemy": {
+    "title": "Fiendeavstand",
+    "short": "Ingen automatikk mens en fiende på vakt er innenfor denne rekkevidden.",
+    "body": "For øyeblikket {gc_tueren_autodoor_enemy}. Bare fiendtlige skapninger som er på vakt eller opphisset, teller; tamme dyr og dyr som bare flykter, som hjort og harer, gjør det aldri. 0 slår fiendesjekken av; raid teller fortsatt hvis **Sett på pause under raid** er på."
+  },
+  "gc.tueren.autodoor_danger": {
+    "title": "Lukk ved fare",
+    "short": "Ved fare lukkes dører som modden har åpnet, så snart ingen står i døråpningen.",
+    "body": "Den som er nærmere døren enn 1,2 m, står i døråpningen, og for vedkommende blir den åpen. Dører du åpnet for hånd, blir som de er. Av: ved [[gc.tueren.danger|fare]] åpnes ingenting lenger, men åpne dører lukkes først når alle er lenger unna enn {gc_tueren_autodoor_close}."
+  }
+}

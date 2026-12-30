@@ -1,0 +1,16 @@
+{
+  "$locale": "no",
+  "gc.einsammeln": {
+    "title": "Sank inn i kjøretøy (modd)",
+    "short": "Legger det du plukker opp rett i vognen du drar eller skipet ditt.",
+    "body": "Modden legger til [[gc.einsammeln.cartcollect|innsamling til kjøretøy]]: det du plukker opp, havner i en vogn eller et skip i nærheten som allerede bærer det samme materialet. Den hører til pakken **GC Client** ([[gc.kern.stufe|nivå]] 3 «Vanilla+») og kjører bare hos deg; tillater en server bare et lavere nivå, er den av der.\n\nSøkeradius, skip, vogner bare mens du drar dem og en tast for pause stilles inn i [[gc.option|GC Option-menyen]]; hele modden kan slås av i fanen [[gc.modswitch|Modder]]."
+  },
+  "gc.einsammeln.cartcollect": {
+    "title": "Sank inn i kjøretøy",
+    "short": "Opplukket materiale havner i en vogn eller et skip i nærheten som allerede har det samme materialet.",
+    "body": "Når du plukker opp noe, med E eller automatisk, ser modden innenfor {gc_einsammeln_cartcollect_range} etter nærmeste kjøretøy med ledig plass som som standard allerede har det samme materialet: treverk til treverk, stein til stein. En melding nevner mengden og kjøretøyet.\n\nBare kjøretøy spillet ditt styrer akkurat nå, teller, som vognen du drar eller skipet du styrer. Åpne beholdere, beholdere som er låst for automatisering og andre spilleres kjøretøy under Guilds_Vehicle utelates. Utstyr, oppdragsgjenstander og gjenstander med ekstra data havner alltid i inventaret ditt.",
+    "aliases": [
+      "Innsamling til kjøretøy"
+    ]
+  }
+}

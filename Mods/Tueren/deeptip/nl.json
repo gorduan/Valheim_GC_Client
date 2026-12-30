@@ -1,0 +1,35 @@
+{
+  "$locale": "nl",
+  "gc.tueren": {
+    "title": "Automatische deuren (mod)",
+    "short": "Deuren gaan voor je open en achter je dicht; bij gevaar gaat er niets uit zichzelf open.",
+    "body": "De mod voegt [[gc.tueren.autodoor|automatische deuren]] toe: deuren gaan open als je eraan komt en sluiten achter je, behalve bij [[gc.tueren.danger|gevaar]]. Hij hoort bij het pakket **GC Client** ([[gc.kern.stufe|level]] 3 “Vanilla+”) en draait alleen bij jou; staat een server alleen een lager level toe, dan is hij daar uit.\n\nAfstanden, de regels bij gevaar en een toets om te pauzeren stel je in het [[gc.option|GC Option-menu]] in; de hele mod kun je uitschakelen op het tabblad [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.tueren.autodoor_enemy",
+      "gc.tueren.autodoor_danger"
+    ]
+  },
+  "gc.tueren.autodoor": {
+    "title": "Automatische deuren",
+    "short": "Deuren gaan open als je dichterbij komt en sluiten achter je, behalve bij gevaar.",
+    "body": "Kom je dichter bij een deur dan {gc_tueren_autodoor_open}, dan gaat hij open; zijn alle spelers verder weg dan {gc_tueren_autodoor_close}, dan sluit de mod hem weer, maar alleen deuren die hij zelf heeft geopend. Er wordt geopend alsof het met de hand gebeurt, zodat iedereen dezelfde toestand ziet.\n\nBij [[gc.tueren.danger|gevaar]] gaat er niets uit zichzelf open. Deuren met een sleutel, zoals in crypten, deuren die niet gesloten kunnen worden en deuren in de verzegeling van een ander gebruikt hij nooit. Voor teleporteren, sterven en uitloggen sluit de mod zijn geopende deuren.",
+    "aliases": [
+      "Automatische deuren"
+    ]
+  },
+  "gc.tueren.danger": {
+    "title": "Gevaar (deuren)",
+    "short": "Een vijand is gealarmeerd of er loopt een raid bij jou in de buurt: dan gaat er geen deur uit zichzelf open.",
+    "body": "Er is gevaar zolang een vijandig wezen binnen de [[gc.tueren.autodoor_enemy|vijandafstand]] gealarmeerd of getergd is, en tijdens een raid bij jou in de buurt als **Pauzeren tijdens raids** aan staat. Dan openen de [[gc.tueren.autodoor|automatische deuren]] niets meer. Met [[gc.tueren.autodoor_danger|Sluiten bij gevaar]] sluiten ook de door de mod geopende deuren zodra niemand in de deuropening staat."
+  },
+  "gc.tueren.autodoor_enemy": {
+    "title": "Vijandafstand",
+    "short": "Geen automatiek zolang een gealarmeerde vijand binnen deze straal is.",
+    "body": "Nu {gc_tueren_autodoor_enemy}. Alleen vijandige wezens die gealarmeerd of getergd zijn, tellen mee; getemde dieren en dieren die alleen vluchten, zoals herten en hazen, tellen nooit mee. 0 schakelt de controle op vijanden uit; raids tellen dan nog steeds mee als **Pauzeren tijdens raids** aan staat."
+  },
+  "gc.tueren.autodoor_danger": {
+    "title": "Sluiten bij gevaar",
+    "short": "Bij gevaar sluiten de door de mod geopende deuren zodra niemand in de deuropening staat.",
+    "body": "Wie dichter dan 1,2 m bij de deur is, staat in de deuropening, en voor die persoon blijft hij open. Deuren die je met de hand hebt geopend, blijven zoals ze zijn. Uit: bij [[gc.tueren.danger|gevaar]] gaat er niets meer open, maar open deuren sluiten pas als iedereen verder weg is dan {gc_tueren_autodoor_close}."
+  }
+}

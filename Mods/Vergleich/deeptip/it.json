@@ -1,0 +1,29 @@
+{
+  "$locale": "it",
+  "gc.vergleich": {
+    "title": "Confronto equipaggiamento (mod)",
+    "short": "Mostra accanto al tooltip cosa indossi e cosa cambia se equipaggi l'oggetto.",
+    "body": "La mod aggiunge il [[gc.vergleich.compare|confronto dell'equipaggiamento]]: quando indichi un equipaggiamento, un riquadro accanto mostra cosa indossi e cosa cambia se lo equipaggi. Fa parte del pacchetto **GC Client** ([[gc.kern.stufe|livello]] 1 “Molto Vanilla”), modifica solo la visualizzazione, gira solo dal tuo lato e funziona quindi su qualsiasi server.\n\nNel [[gc.option|menu GC Option]] imposti soprattutto [[gc.vergleich.compare_mode|quando compare il confronto]]; l'intera mod può essere disattivata nella scheda [[gc.modswitch|Mod]].",
+    "see": [
+      "gc.vergleich.values"
+    ]
+  },
+  "gc.vergleich.compare": {
+    "title": "Confronto equipaggiamento",
+    "short": "Un riquadro “Equipaggiato” accanto al tooltip: cosa sostituirebbe, guadagni in verde, perdite in rosso.",
+    "body": "Quando indichi un'arma, uno scudo, un indumento, un gioiello o delle munizioni nel tuo inventario, in uno scrigno o da un mercante, accanto al tooltip compare un riquadro “Equipaggiato” con ciò che equipaggiarlo sostituirebbe. In alto ci sono le [[gc.vergleich.values|differenze]], guadagni in verde e perdite in rosso, e sotto, se vuoi, il tooltip completo dell'oggetto sostituito.\n\nSi confronta l'intero equipaggiamento prima e dopo secondo le regole di Valheim: un'arma a due mani conta contro arma a una mano e scudo insieme e le armi riposte contano come equipaggiate. Se l'oggetto non sostituisce nulla, il riquadro non compare. [[gc.vergleich.compare_mode|Quando compare]] lo decidi tu.",
+    "aliases": [
+      "Confronto equipaggiamento"
+    ]
+  },
+  "gc.vergleich.values": {
+    "title": "Valori confrontati",
+    "short": "Cosa confronta il riquadro “Equipaggiato”: armatura, danno, blocco, modificatori, peso, set ed effetti.",
+    "body": "Il riquadro elenca solo i valori che cambiano quando equipaggi l'oggetto:\n- [[valheim.combat.armor|armatura]] e resistenza a ogni [[valheim.damage.overview|tipo di danno]]\n- danno per tipo, anche il totale quando ne cambiano più d'uno; inoltre costi di [[valheim.stat.stamina|resistenza]], [[valheim.stat.eitr|eitr]] e [[valheim.stat.health|salute]], [[valheim.combat.knockback|contraccolpo]] e [[valheim.combat.backstab|attacco vile]]\n- [[valheim.combat.blockpower|valore difensivo]], [[valheim.combat.blockforce|forza bloccante]] e [[valheim.combat.parrybonus|bonus parata]]\n- [[valheim.item.movement|velocità movimento]] e altri modificatori dell'equipaggiamento come l'uso di resistenza, più la rigenerazione dell'eitr\n- peso e [[valheim.item.durability|durabilità]]\n- [[valheim.item.seteffect|bonus del set]] ed effetti che si guadagnano o si perdono\n\nIl calcolo è come nel gioco. Con EpicLoot conta anche la magia e il confronto proprio di EpicLoot (Ctrl sinistro) viene saltato finché il riquadro è visibile."
+  },
+  "gc.vergleich.compare_mode": {
+    "title": "Quando mostrarlo",
+    "short": "Se il confronto dell'equipaggiamento compare sempre, solo tenendo premuto un tasto o si attiva e disattiva con un tasto.",
+    "body": "- **Sempre** (predefinito): ogni volta che indichi un oggetto adatto.\n- **Tieni premuto:** solo finché tieni premuto il tasto, attualmente {gc_vergleich_compare_key}.\n- **Alterna:** il tasto attiva e disattiva il [[gc.vergleich.compare|confronto]] e un messaggio ti dice com'è impostato.\n\nL'alternanza funziona solo con l'inventario o un mercante aperto, perché Shift è anche la corsa."
+  }
+}

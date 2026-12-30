@@ -1,0 +1,13 @@
+{
+  "$locale": "fi",
+  "gc.vernichten": {
+    "title": "Tuhoaminen (modi)",
+    "short": "Tuhoaa esineitä repun painikkeella tai näppäimellä, varmistuksen jälkeen.",
+    "body": "Modi tuo reppuun painikkeen [[gc.vernichten.trash|esineiden tuhoamiseen]] ja siihen näppäimen; puetut ja lukitut esineet on suojattu. Se kuuluu **GC Client** -pakettiin ([[gc.kern.stufe|taso]] 2 ”Vanilja”) ja toimii vain sinulla; jos palvelin sallii vain alemman tason, se on siellä pois päältä.\n\nVarmistuksen, painikkeen ja näppäimen asetat [[gc.option|GC Option -valikossa]]; koko modin voi kytkeä pois [[gc.modswitch|Modit]]-välilehdellä."
+  },
+  "gc.vernichten.trash": {
+    "title": "Tuhoa esineitä",
+    "short": "”Tuhoa”-painike repussa ja näppäin esineen päällä; ei koskaan puettuja tai lukittuja esineitä.",
+    "body": "Poimi esine hiirellä ja napsauta repun ”Tuhoa”-painiketta, tai osoita esinettä repussasi tai avoimessa arkussa ja paina näppäintä (oletus Delete, nyt {gc_vernichten_trash_key}). Painike tuhoaa poimimasi määrän, näppäin koko pinon.\n\nOletuksena ensin tulee varmistus, koska tuhotut esineet ovat poissa lopullisesti. Riisu puetut esineet ensin; lukittuja esineitä ei voi koskaan tuhota."
+  }
+}

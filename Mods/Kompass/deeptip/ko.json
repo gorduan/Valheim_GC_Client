@@ -1,0 +1,40 @@
+{
+  "$locale": "ko",
+  "gc.kompass": {
+    "title": "나침반 (모드)",
+    "short": "화면 상단의 나침반 바에 지도 마커, 다른 플레이어, 황금색 목표가 표시됩니다.",
+    "body": "이 모드는 화면 상단에 [[gc.kompass.compass|나침반]]을 추가하며, 내 [[gc.kompass.target|나침반 목표]]와 다른 플레이어의 [[gc.kompass.pings|핑]]이 함께 표시됩니다. **GC Client** 패키지([[gc.kern.stufe|레벨]] 1 “매우 바닐라”)에 속하고 화면 표시만 바꾸며 내 쪽에서만 작동하므로 모든 서버에서 쓸 수 있습니다.\n\n크기, 시야각, 범위, 표시 내용은 [[gc.option|GC Option 메뉴]]에서 설정하며, 모드 전체는 [[gc.modswitch|모드]] 탭에서 끌 수 있습니다.",
+    "see": [
+      "gc.kompass.compass_focus_key",
+      "gc.kompass.compass_offset"
+    ]
+  },
+  "gc.kompass.compass": {
+    "title": "나침반",
+    "short": "화면 상단의 바에 방위, 지도 마커, 다른 플레이어, 목표가 표시됩니다.",
+    "body": "이 바는 바라보는 방향의 방위와 내 지도의 마커를 보여 줍니다. 상인과 지도 아이콘이 있는 다른 장소, 지도에서 보이는 다른 플레이어도 포함됩니다. 내 [[gc.kompass.target|목표]]와 [[gc.kompass.pings|핑]]은 항상 강조 표시되며, 다른 마커는 거리가 멀수록 작고 흐려지다가 {gc_kompass_compass_range} 이상 멀어지면 사라집니다.\n\n지도 필터에서 꺼 둔 것은 여기에서도 보이지 않으며, 체크한 마커는 원할 때만 표시됩니다. 지도가 없는 월드에서는 방위만 남습니다. 나침반은 HUD와 함께 사라지고, 큰 지도나 큰 [[gc.dungeonkarte.dungeonmap|던전 지도]]가 열려 있는 동안에도 사라집니다."
+  },
+  "gc.kompass.target": {
+    "title": "나침반 목표",
+    "short": "지도에서는 금색이고 나침반에서는 항상 강조되는 지도 마커입니다.",
+    "body": "[[gc.kompass.compass_focus_key|목표 키]](현재 {gc_kompass_compass_focus_key})를 누른 채 큰 지도에서 마커를 클릭하면 그 마커가 내 목표가 됩니다. 지도에서는 금색이고, [[gc.kompass.compass|나침반]]에서는 범위를 벗어나도 항상 강조됩니다. 목표가 내 뒤쪽에 있으면 가장자리에 « 또는 »로 표시됩니다.\n\n키를 누른 채 목표나 빈 곳을 한 번 더 클릭하면 목표가 해제되며, 키 없이 클릭하면 평소처럼 마커에 체크 표시가 됩니다. 목표는 월드별로 따로 캐릭터에 저장됩니다. 다른 플레이어를 목표로 삼으면 이름으로 찾으며, 그 플레이어가 오프라인인 동안에는 기다립니다.",
+    "aliases": [
+      "나침반 목표"
+    ]
+  },
+  "gc.kompass.pings": {
+    "title": "핑",
+    "short": "플레이어가 지도에서 마우스 가운데 버튼으로 찍는 표시로, 나침반에서는 파란색입니다.",
+    "body": "누군가 마우스 가운데 버튼으로 지도를 클릭하면 Valheim은 그 위치에 약 5초 동안 핑을 표시합니다. 그동안 [[gc.kompass.compass|나침반]]이 핑을 파란색으로 강조하며 이름과, 원하면 거리도 보여 줍니다. [[gc.kompass.target|목표]]처럼 범위와 관계없이 표시됩니다."
+  },
+  "gc.kompass.compass_focus_key": {
+    "title": "키: 목표 선택",
+    "short": "이 키를 누른 채 큰 지도에서 마커를 클릭하면 나침반 목표가 됩니다.",
+    "body": "현재 {gc_kompass_compass_focus_key}입니다. 키를 누른 채 큰 지도의 마커를 클릭하면 그 마커가 [[gc.kompass.target|목표]]가 되고, 목표나 빈 곳을 클릭하면 해제됩니다. 키가 지정되지 않으면 목표를 고를 수 없습니다."
+  },
+  "gc.kompass.compass_offset": {
+    "title": "상단 간격",
+    "short": "나침반 바가 화면 위쪽 가장자리에서 얼마나 떨어져 있는지 정합니다.",
+    "body": "현재 {gc_kompass_compass_offset}입니다. 화면 위쪽 가운데의 보스 바와 습격 바는 [[gc.kompass.compass|나침반]]을 가리는 대신 알아서 나침반을 아래로 밀어냅니다. 바가 다른 것을 가릴 때만 이 간격이 필요합니다."
+  }
+}

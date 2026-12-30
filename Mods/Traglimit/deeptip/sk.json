@@ -1,0 +1,21 @@
+{
+  "$locale": "sk",
+  "gc.traglimit": {
+    "title": "Limit nosnosti (mod)",
+    "short": "Pri zdvíhaní a pri Ctrl+klik v truhliach vezme len toľko, koľko ešte uneseš.",
+    "body": "Mod pridáva [[gc.traglimit.carrylimit|limit nosnosti]]: zo stohu vezmeš len toľko, koľko ešte uneseš, zvyšok zostane ležať. Patrí do balíka **GC Client** ([[gc.kern.stufe|úroveň]] 2 „Vanilla“) a beží len u teba; ak server povoľuje len nižšiu úroveň, je tam vypnutý.\n\n[[gc.traglimit.carrylimit_mode|Kedy platí]], nastavíš v [[gc.option|menu GC Option]]; celý mod sa dá vypnúť na karte [[gc.modswitch|Mods]]."
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "Limit nosnosti",
+    "short": "Zo stohu vezme len toľko, koľko ešte uneseš; zvyšok zostane ležať.",
+    "body": "Vanilla zdvihne cez E vždy celý stoh, aj keď si potom [[valheim.status.encumbered|preťažený]]. S limitom nosnosti pristane v inventári len časť, ktorá sa ešte zmestí pod tvoju [[valheim.stat.carryweight|nosnosť]]; správa uvedie zvyšok, ktorý zostane ležať.\n\nNa zemi platí podľa [[gc.traglimit.carrylimit_mode|režimu]], predvolene so Shift+E. V truhliach Ctrl+ľavý klik na želanie vezme len toľko, koľko uneseš, zvyšok zostane v truhle. V režimoch Prepínať a Vždy môže aj automatické zdvíhanie na želanie brať čiastočné stohy, namiesto toho, aby nechávalo ležať príliš ťažké stohy.",
+    "aliases": [
+      "Limit nosnosti"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "Kedy je aktívny",
+    "short": "Držať, Prepínať alebo Vždy: kedy limit nosnosti platí pri zdvíhaní.",
+    "body": "- **Držať** (predvolené): len kým je kláves stlačený, momentálne {gc_traglimit_carrylimit_key}; so Shift teda Shift+E.\n- **Prepínať:** kláves zapína a vypína [[gc.traglimit.carrylimit|limit nosnosti]], ale len pri otvorenom inventári, pretože Shift je inak aj šprint.\n- **Vždy:** každé zdvihnutie dbá na limit nosnosti.\n\nCtrl+ľavý klik v truhliach platí v každom režime. Čiastočné stohy pri automatickom zdvíhaní sú len v režimoch Prepínať a Vždy, inak by každý beh so Shift zdvíhal čiastočné stohy."
+  }
+}

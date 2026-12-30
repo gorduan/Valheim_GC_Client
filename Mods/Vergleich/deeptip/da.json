@@ -1,0 +1,29 @@
+{
+  "$locale": "da",
+  "gc.vergleich": {
+    "title": "Udstyrssammenligning (mod)",
+    "short": "Viser ved siden af tooltippen, hvad du har på, og hvad der ændres, hvis du anvender genstanden.",
+    "body": "Modden tilføjer [[gc.vergleich.compare|udstyrssammenligningen]]: Når du peger på udstyr, viser en boks ved siden af, hvad du har på, og hvad der ændres, hvis du anvender det. Den hører til pakken **GC Client** ([[gc.kern.stufe|niveau]] 1 “Meget vanilla”), ændrer kun visningen, kører kun hos dig og virker derfor på hver server.\n\nI [[gc.option|GC Option-menuen]] indstiller du især, [[gc.vergleich.compare_mode|hvornår sammenligningen vises]]; hele modden kan slås fra under fanen [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.vergleich.values"
+    ]
+  },
+  "gc.vergleich.compare": {
+    "title": "Udstyrssammenligning",
+    "short": "En “Anvendt”-boks ved siden af tooltippen: hvad anvendelsen ville erstatte, gevinster grønne, tab røde.",
+    "body": "Når du peger på et våben, skjold, tøj, smykke eller ammunition i din oppakning, i en kiste eller hos en handler, vises en “Anvendt”-boks ved siden af tooltippen med det, som anvendelsen ville erstatte. Øverst står [[gc.vergleich.values|forskellene]], gevinster grønne og tab røde, og under dem, hvis du vil, hele tooltippen for den erstattede genstand.\n\nHele udstyret før og efter sammenlignes efter Valheims regler: Et tohåndsvåben tæller mod ethåndsvåben og skjold sammen, og våben i skeden tæller som anvendt. Hvis genstanden ikke erstatter noget, er der ingen boks. [[gc.vergleich.compare_mode|Hvornår den vises]], bestemmer du selv.",
+    "aliases": [
+      "Udstyrssammenligning"
+    ]
+  },
+  "gc.vergleich.values": {
+    "title": "Sammenlignede værdier",
+    "short": "Hvad “Anvendt”-boksen sammenligner: rustning, skade, blokering, modifikatorer, vægt, sæt og effekter.",
+    "body": "Boksen viser kun værdier, der ændres, når du anvender genstanden:\n- [[valheim.combat.armor|rustning]] og modstand mod hver [[valheim.damage.overview|skadetype]]\n- skade pr. type, også totalen, når flere ændres; plus omkostninger i [[valheim.stat.stamina|energi]], [[valheim.stat.eitr|edder]] og [[valheim.stat.health|helbred]], [[valheim.combat.knockback|skub]] og [[valheim.combat.backstab|snigangreb]]\n- [[valheim.combat.blockpower|beskyttelsesniveau]], [[valheim.combat.blockforce|blokeringskraft]] og [[valheim.combat.parrybonus|pareringsbonus]]\n- [[valheim.item.movement|bevægelseshastighed]] og andre udstyrsmodifikatorer som energiforbrug, plus edder-gendannelse\n- vægt og [[valheim.item.durability|holdbarhed]]\n- [[valheim.item.seteffect|sæteffekter]] og effekter, der vindes eller tabes\n\nAlt beregnes som i spillet. Med EpicLoot tæller magien også, og EpicLoots egen sammenligning (venstre Ctrl) springes over, mens boksen vises."
+  },
+  "gc.vergleich.compare_mode": {
+    "title": "Hvornår vises",
+    "short": "Om udstyrssammenligningen altid vises, kun mens en tast holdes nede, eller slås til og fra med en tast.",
+    "body": "- **Altid** (standard): hver gang du peger på en passende genstand.\n- **Hold nede:** kun mens du holder tasten nede, lige nu {gc_vergleich_compare_key}.\n- **Til/fra:** tasten slår [[gc.vergleich.compare|sammenligningen]] til og fra, og en besked fortæller dig dens tilstand.\n\nTil/fra virker kun, mens oppakningen eller en handler er åben, fordi Shift også bruges til at løbe."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$locale": "sr",
+  "gc.vergleich": {
+    "title": "Poređenje opreme (mod)",
+    "short": "Pored opisa predmeta prikazuje šta nosiš i šta se menja ako opremiš predmet.",
+    "body": "Mod dodaje [[gc.vergleich.compare|poređenje opreme]]: kad pokažeš na opremu, pored nje stoji okvir koji prikazuje šta nosiš i šta se menja ako je opremiš. Pripada paketu **GC Client** ([[gc.kern.stufe|nivo]] 1 „Veoma vanilla“), menja samo prikaz, radi samo kod tebe i zato važi na svakom serveru.\n\nU [[gc.option|meniju GC Option]] uglavnom podešavaš [[gc.vergleich.compare_mode|kada se poređenje pojavljuje]]; ceo mod se može isključiti na kartici [[gc.modswitch|Modovi]].",
+    "see": [
+      "gc.vergleich.values"
+    ]
+  },
+  "gc.vergleich.compare": {
+    "title": "Poređenje opreme",
+    "short": "Okvir „Opremljeno“ pored opisa: šta bi opremanje zamenilo, dobici zeleno, gubici crveno.",
+    "body": "Kad u inventaru, u sanduku ili kod trgovca pokažeš na oružje, štit, odeću, nakit ili municiju, pored opisa se pojavljuje okvir „Opremljeno“ sa onim što bi opremanje zamenilo. Na vrhu su [[gc.vergleich.values|razlike]], dobici zeleno a gubici crveno, a ispod njih, po želji, ceo opis zamenjenog predmeta.\n\nCela oprema pre i posle poredi se po Valheimovim pravilima: dvoručno oružje računa se naspram jednoručnog oružja i štita zajedno, a skriveno oružje važi kao opremljeno. Ako predmet ništa ne zamenjuje, okvira nema. [[gc.vergleich.compare_mode|Kada se pojavljuje]], biraš sam.",
+    "aliases": [
+      "poređenje opreme"
+    ]
+  },
+  "gc.vergleich.values": {
+    "title": "Poređene vrednosti",
+    "short": "Šta okvir „Opremljeno“ poredi: oklop, oštećenje, blokiranje, modifikatore, težinu, komplete i efekte.",
+    "body": "Okvir navodi samo vrednosti koje se menjaju kad opremiš predmet:\n- [[valheim.combat.armor|oklop]] i otpornost na svaku [[valheim.damage.overview|vrstu oštećenja]]\n- oštećenje po vrsti, i zbir kad se menja više njih; plus troškovi [[valheim.stat.stamina|izdržljivosti]], [[valheim.stat.eitr|Eitra]] i [[valheim.stat.health|zdravlja]], [[valheim.combat.knockback|odbacivanje]] i [[valheim.combat.backstab|napad s leđa]]\n- [[valheim.combat.blockpower|oklop blokiranja]], [[valheim.combat.blockforce|sila blokiranja]] i [[valheim.combat.parrybonus|bonus pariranja]]\n- [[valheim.item.movement|brzina kretanja]] i drugi modifikatori opreme poput potrošnje izdržljivosti, plus regeneracija Eitra\n- težina i [[valheim.item.durability|trajnost]]\n- [[valheim.item.seteffect|bonusi kompleta]] i efekti koji se dobijaju ili gube\n\nSve se računa kao u igri. Sa EpicLoot-om se magija takođe računa, a EpicLoot-ovo sopstveno poređenje (levi Ctrl) izostaje dok je okvir prikazan."
+  },
+  "gc.vergleich.compare_mode": {
+    "title": "Kada prikazati",
+    "short": "Da li se poređenje opreme uvek pojavljuje, samo dok držiš taster, ili se uključuje i isključuje tasterom.",
+    "body": "- **Uvek** (podrazumevano): kad god pokažeš na odgovarajući predmet.\n- **Drži:** samo dok držiš taster, trenutno {gc_vergleich_compare_key}.\n- **Prebaci:** taster uključuje i isključuje [[gc.vergleich.compare|poređenje]], a poruka ti kaže kako stoji.\n\nPrebacivanje radi samo dok je inventar ili trgovac otvoren, jer je Shift inače i sprint."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$locale": "sr",
+  "gc.traglimit": {
+    "title": "Granica nošenja (mod)",
+    "short": "Pri pokupljanju i uz Ctrl+klik u sanducima uzima samo onoliko koliko još možeš da poneseš.",
+    "body": "Mod dodaje [[gc.traglimit.carrylimit|granicu nošenja]]: iz gomile uzimaš samo onoliko koliko još možeš da poneseš, a ostatak ostaje gde jeste. Pripada paketu **GC Client** ([[gc.kern.stufe|nivo]] 2 „Vanilla“) i radi samo kod tebe; ako server dozvoljava samo niži nivo, tamo je isključen.\n\n[[gc.traglimit.carrylimit_mode|Kada važi]], podešavaš u [[gc.option|meniju GC Option]]; ceo mod se može isključiti na kartici [[gc.modswitch|Modovi]]."
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "Granica nošenja",
+    "short": "Iz gomile uzima samo onoliko koliko još možeš da poneseš; ostatak ostaje gde jeste.",
+    "body": "Vanilla sa E uvek pokupi celu gomilu, čak i ako posle toga budeš [[valheim.status.encumbered|preopterećen]]. Sa granicom nošenja u inventar ide samo deo koji još staje pod tvoju [[valheim.stat.carryweight|nosivost]]; poruka navodi ostatak koji ostaje.\n\nNa tlu važi zavisno od [[gc.traglimit.carrylimit_mode|režima]], podrazumevano sa Shift+E. U sanducima Ctrl+levi klik po želji uzima samo onoliko koliko možeš da poneseš, a ostatak ostaje u sanduku. U režimima Prebaci i Uvek, automatsko pokupljanje po želji uzima i delimične gomile umesto da ostavlja pretežke gomile.",
+    "aliases": [
+      "granica nošenja"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "Kada je aktivno",
+    "short": "Drži, Prebaci ili Uvek: kada granica nošenja važi pri pokupljanju.",
+    "body": "- **Drži** (podrazumevano): samo dok je taster pritisnut, trenutno {gc_traglimit_carrylimit_key}; sa Shiftom dakle Shift+E.\n- **Prebaci:** taster uključuje i isključuje [[gc.traglimit.carrylimit|granicu nošenja]], ali samo dok je inventar otvoren, jer je Shift inače i sprint.\n- **Uvek:** svako pokupljanje poštuje granicu nošenja.\n\nCtrl+levi klik u sanducima važi u svakom režimu. Delimične gomile pri automatskom pokupljanju postoje samo u režimima Prebaci i Uvek, inače bi svako trčanje sa Shiftom pokupilo delimične gomile."
+  }
+}

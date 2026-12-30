@@ -1,0 +1,16 @@
+{
+  "$locale": "cs",
+  "gc.dungeonkarte": {
+    "title": "Mapa kobek (mod)",
+    "short": "Mapa pro kobky, malá v rohu a velká po stisku klávesy mapy.",
+    "body": "Mod přidává [[gc.dungeonkarte.dungeonmap|mapu kobek]], která v kobkách kreslí každou místnost, do které vstoupíš; dokud je otevřená její velká mapa, [[gc.kompass.compass|kompas]] se skryje. Patří do balíčku **GC Client** ([[gc.kern.stufe|úroveň]] 3 „Vanilla+“) a běží jen u tebe; pokud server povoluje jen nižší úroveň, je tam vypnutý.\n\nVelikost a měřítko malé mapy se nastavují v [[gc.option|nabídce GC Option]]; celý mod lze vypnout na kartě [[gc.modswitch|Mody]]."
+  },
+  "gc.dungeonkarte.dungeonmap": {
+    "title": "Mapa kobek",
+    "short": "V kobkách mapa kreslí každou místnost, do které vstoupíš; klávesa mapy ji ukáže velkou.",
+    "body": "V pohřebních komnatách, kryptách, jeskyních a dolech se každá místnost počítá jako prozkoumaná, jakmile do ní vstoupíš, a objeví se na mapě i se svými průchody; ostatní patra jsou matná. Malá mapa je vpravo nahoře, o velikosti {gc_dungeonkarte_dungeonmap_size} při {gc_dungeonkarte_dungeonmap_zoom} pixelech na metr; klávesa mapy (M) ji zobrazí velkou, Esc ji zavře.\n\nProzkoumané místnosti se ukládají u postavy, podle světa a kobky. Chceš-li, mod v kobkách skryje běžnou minimapu, která by tam ukazovala jen svět nad nimi. Ve světech bez mapy není ani mapa kobek.",
+    "aliases": [
+      "Mapa kobek"
+    ]
+  }
+}

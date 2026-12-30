@@ -1,0 +1,40 @@
+{
+  "$locale": "nl",
+  "gc.kompass": {
+    "title": "Kompas (mod)",
+    "short": "Kompasbalk boven aan het scherm met kaartmarkeringen, andere spelers en een gouden doel.",
+    "body": "De mod voegt het [[gc.kompass.compass|kompas]] boven aan het scherm toe, met je [[gc.kompass.target|kompasdoel]] en de [[gc.kompass.pings|pings]] van andere spelers. Hij hoort bij het pakket **GC Client** ([[gc.kern.stufe|level]] 1 “Heel vanilla”), verandert alleen de weergave, draait alleen bij jou en werkt daarom op elke server.\n\nGrootte, gezichtsveld, bereik en wat hij toont stel je in het [[gc.option|GC Option-menu]] in; de hele mod kun je uitschakelen op het tabblad [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.kompass.compass_focus_key",
+      "gc.kompass.compass_offset"
+    ]
+  },
+  "gc.kompass.compass": {
+    "title": "Kompas",
+    "short": "Balk boven aan het scherm met windrichtingen, kaartmarkeringen, andere spelers en je doel.",
+    "body": "In de richting waarin je kijkt, toont de balk de windrichtingen en de markeringen van je kaart, ook handelaren en andere plaatsen met een kaartpictogram, en andere spelers die op de kaart zichtbaar zijn. Je [[gc.kompass.target|doel]] en [[gc.kompass.pings|pings]] staan er altijd gemarkeerd in; andere markeringen worden met de afstand kleiner en vager en ontbreken voorbij {gc_kompass_compass_range}.\n\nWat in het kaartfilter is uitgeschakeld, ontbreekt ook hier, en afgevinkte markeringen toont hij alleen als je dat wilt. In werelden zonder kaart blijven alleen de windrichtingen over. Het kompas verdwijnt met de HUD en zolang de grote kaart of de grote [[gc.dungeonkarte.dungeonmap|dungeonkaart]] open is."
+  },
+  "gc.kompass.target": {
+    "title": "Kompasdoel",
+    "short": "Een kaartmarkering die goud is op de kaart en altijd gemarkeerd staat op het kompas.",
+    "body": "Houd de [[gc.kompass.compass_focus_key|doeltoets]] (nu {gc_kompass_compass_focus_key}) ingedrukt en klik op de grote kaart op een markering: die wordt je doel, goud op de kaart en altijd gemarkeerd op het [[gc.kompass.compass|kompas]], ook buiten het bereik. Ligt het doel achter je, dan staat het aan de rand met « of ».\n\nNog een klik met de toets op het doel of op een lege plek heft het op; zonder de toets vinkt een klik de markering zoals gewoonlijk af. Het doel wordt per wereld op het personage opgeslagen. Een andere speler als doel wordt via zijn naam gevonden en wacht zolang hij offline is.",
+    "aliases": [
+      "Kompasdoel"
+    ]
+  },
+  "gc.kompass.pings": {
+    "title": "Pings",
+    "short": "Markeringen die spelers met de middelste muisknop op de kaart zetten; blauw op het kompas.",
+    "body": "Klikt iemand met de middelste muisknop op de kaart, dan toont Valheim daar ongeveer 5 seconden lang een ping. Zolang markeert het [[gc.kompass.compass|kompas]] hem blauw, met zijn naam en als je wilt ook met de afstand. Net als het [[gc.kompass.target|doel]] verschijnt hij ongeacht het bereik."
+  },
+  "gc.kompass.compass_focus_key": {
+    "title": "Toets: doel kiezen",
+    "short": "Houd deze toets ingedrukt en klik op de grote kaart op een markering: die wordt je kompasdoel.",
+    "body": "Nu {gc_kompass_compass_focus_key}. Met de toets ingedrukt maakt een klik op een markering op de grote kaart er je [[gc.kompass.target|doel]] van, en een klik op het doel of een lege plek heft het op. Zonder toets kan geen doel worden gekozen."
+  },
+  "gc.kompass.compass_offset": {
+    "title": "Afstand tot de bovenkant",
+    "short": "Hoe ver de kompasbalk van de bovenrand van het scherm af staat.",
+    "body": "Nu {gc_kompass_compass_offset}. De baas- en raidbalken boven in het midden duwen het [[gc.kompass.compass|kompas]] vanzelf omlaag in plaats van het te bedekken; deze afstand heb je alleen nodig als de balk iets anders bedekt."
+  }
+}

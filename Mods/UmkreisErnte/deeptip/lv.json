@@ -1,0 +1,18 @@
+{
+  "$locale": "lv",
+  "gc.umkreisernte": {
+    "title": "Ražas novākšana apkārtnē (modifikācija)",
+    "short": "Vienā reizē novāc augus un visu savācamo no tā paša veida tev apkārt.",
+    "body": "Modifikācija pievieno [[gc.umkreisernte.massharvest|ražas novākšanu apkārtnē]]: turot E, tev apkārt tiek savākts vairāk no tā paša veida. Tā pieder pie pakotnes **GC Client** ([[gc.kern.stufe|pakāpe]] 3 “Vanilla+”) un darbojas tikai tavā pusē; ja serveris atļauj tikai zemāku pakāpi, tur tā ir atslēgta.\n\nRādiusu, daudzumu vienā solī un to, kas tiek iekļauts, iestata [[gc.option|izvēlnē GC Option]]; visu modifikāciju var atslēgt cilnē [[gc.modswitch|Mods]]."
+  },
+  "gc.umkreisernte.massharvest": {
+    "title": "Ražas novākšana apkārtnē",
+    "short": "Turot E virs kaut kā savācama, tiek savākts vairāk no tā paša veida apkārtnē.",
+    "body": "Ja tu tur E virs auga vai cita savācama objekta, katrs novākšanas solis (ik pēc 0,2 s) papildus paņem līdz {gc_umkreisernte_massharvest_max} vienādiem objektiem {gc_umkreisernte_massharvest_radius} rādiusā. Tiek ņemts vērā tikai tas pats veids: E uz zelta savāc tikai zeltu, E uz miežiem tikai miežus.\n\nKultūraugi darbojas vienmēr, [[gc.umkreisernte.massharvest_all|viss pārējais savācamais]] tikai tad, ja ir ieslēgts. Kamēr ir ieslēgts **Tikai turot nospiestu**, vienreizējs E nospiediens novāc tikai vienu objektu kā vanilla spēlē."
+  },
+  "gc.umkreisernte.massharvest_all": {
+    "title": "Viss savācamais",
+    "short": "Ne tikai kultūraugi: arī krūmi, savvaļas augi, sēnes, akmeņi, zari, dārgumi un uz zemes guļoši priekšmeti.",
+    "body": "Ieslēgts: [[gc.umkreisernte.massharvest|ražas novākšana apkārtnē]] paņem visu, ko var savākt ar E, arī kramu, nometņu laupījumu un priekšmetus uz zemes, ko Valheim, turot E, citādi nepaceļ. Atslēgts: tikai kultūraugi, proti, kas aug no iestādītām sēklām. Tiek skaitīts tikai tas veids, uz kuru tu mērķē."
+  }
+}

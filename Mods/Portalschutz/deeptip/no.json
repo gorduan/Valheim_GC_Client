@@ -1,0 +1,35 @@
+{
+  "$locale": "no",
+  "gc.portalschutz": {
+    "title": "Portalvern",
+    "short": "Spør før en portal får nytt navn og husker det forrige navnet.",
+    "body": "Modden legger til [[gc.portalschutz.portalguard|portalnavnvernet]]: en bekreftelse før navneendring, ingen forbindelser som brytes av uendrede navn, og et [[gc.portalschutz.previous|tidligere navn]] å gjenopprette. Den hører til pakken **GC Client** ([[gc.kern.stufe|nivå]] 1 «Veldig vanilla»), kjører bare hos deg og virker på alle servere.\n\nStill den inn i [[gc.option|GC Option-menyen]]; hele modden kan slås av i fanen [[gc.modswitch|Modder]].",
+    "see": [
+      "gc.portalschutz.portalguard_confirm",
+      "gc.portalschutz.portalguard_key"
+    ]
+  },
+  "gc.portalschutz.portalguard": {
+    "title": "Portalnavnvern",
+    "short": "Bekreftelse før hver navneendring av portal; å bekrefte et uendret navn bryter ikke lenger en forbindelse.",
+    "body": "I Valheim bryter det å bare bekrefte dialogen for navneendring med et uendret navn forbindelsen, og et uhell med E og Enter overskriver navnet. Med vernet gjør en uendret bekreftelse ingenting, og en [[gc.portalschutz.portalguard_confirm|bekreftelse]] vises før hver ekte navneendring av en portal med navn. Tomme navn forblir tillatt som i vanilla, siden portaler uten navn også kobles sammen.\n\nPortalen husker sitt [[gc.portalschutz.previous|tidligere navn]]; [[gc.portalschutz.portalguard_key|tasten]] bringer det tilbake."
+  },
+  "gc.portalschutz.previous": {
+    "title": "Tidligere navn",
+    "short": "Navnet en portal hadde før siste navneendring; det kan gjenopprettes.",
+    "body": "Ved hver navneendring husker portalen det gamle navnet sitt, og peketeksten viser det. Hold inne [[gc.portalschutz.portalguard_key|tasten]] (for øyeblikket {gc_portalschutz_portalguard_key}) og bruk portalen: en bekreftelse spør om den skal bære det navnet igjen.\n\nMed Guilds_Vehicle åpner Shift+E ved portalen gildemenyen dens; da gjenoppretter du det gamle navnet fra navnelisten mens du endrer navn.",
+    "aliases": [
+      "Tidligere navn"
+    ]
+  },
+  "gc.portalschutz.portalguard_confirm": {
+    "title": "Spør før navneendring",
+    "short": "Bekreftelsen «Endre navn fra X til Y?» før en portal med navn får et nytt navn.",
+    "body": "Bekreftelsen advarer om at portaler med det gamle navnet mister forbindelsen. Den vises bare for portaler som allerede har et navn; et klikk i listen til modden Portalnavn spør ikke. Av: navneendring uten bekreftelse, mens uendrede bekreftelser fortsatt ikke gjør noe."
+  },
+  "gc.portalschutz.portalguard_key": {
+    "title": "Tast: gjenopprett det gamle navnet",
+    "short": "Hold inne denne tasten og bruk portalen: du blir spurt om den skal bære det forrige navnet igjen.",
+    "body": "For øyeblikket {gc_portalschutz_portalguard_key} (standard Shift, altså Shift+E). E alene åpner fortsatt dialogen for navneendring. Har portalen ikke noe [[gc.portalschutz.previous|tidligere navn]], sier en melding det; i en annens verge gjelder låsen dens som vanlig."
+  }
+}

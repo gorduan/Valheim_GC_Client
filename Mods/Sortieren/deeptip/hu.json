@@ -1,0 +1,21 @@
+{
+  "$locale": "hu",
+  "gc.sortieren": {
+    "title": "Rendezés",
+    "short": "Rendezi a leltáradat és a nyitott ládákat egy gombbal vagy billentyűvel.",
+    "body": "A mod [[gc.sortieren.sort|rendezés]] gombokat ad a leltárhoz és a ládákhoz; a zárolt tárgyak és a gyorssáv a helyén marad. A **GC Client** csomaghoz tartozik ([[gc.kern.stufe|szint]] 2 „Vanilla”), és csak nálad fut; ha egy szerver csak alacsonyabb szintet enged, ott ki van kapcsolva.\n\nA sorrendet, a gyorssávot, a halmokat és a billentyűket a [[gc.option|GC Option menüben]] állíthatod; az egész mod a [[gc.modswitch|Modok]] lapon kapcsolható ki.",
+    "see": [
+      "gc.sortieren.sort_mode"
+    ]
+  },
+  "gc.sortieren.sort": {
+    "title": "Rendezés",
+    "short": "„Rendezés” gombok a leltárhoz és a ládákhoz; a gyorssáv és a zárolt tárgyak a helyükön maradnak.",
+    "body": "A leltárad és minden nyitott láda kap egy „Rendezés” gombot, és ha szeretnéd, mindegyikhez egy billentyűt is. A [[gc.sortieren.sort_mode|sorrend]] választható; ha be van kapcsolva, az azonos tárgyak részleges halmai teljes halmokká olvadnak össze.\n\nA zárolt tárgyak megtartják a helyüket, a leltárban pedig a gyorssáv (felső sor) is, ha szeretnéd. Az extra adatokat hordozó tárgyak, például az EpicLoot mágikus tárgyai soha nem olvadnak össze. Ha az eredmény nem jön ki pontosan, minden marad úgy, ahogy volt."
+  },
+  "gc.sortieren.sort_mode": {
+    "title": "Rendezés szerint",
+    "short": "Sorrend rendezéskor: kategória, név, súly vagy érték.",
+    "body": "- **Kategória** (alapértelmezett): fegyverek, pajzsok, eszközök és fáklyák, majd páncélok, ékszerek, lőszer, fogyóeszközök, halak, anyagok, trófeák és minden más; a kategórián belül név és minőség szerint.\n- **Név:** ábécésorrendben a te nyelveden, a magasabb minőség előbb.\n- **Súly:** a legnehezebb halmok előbb (súly szorozva a mennyiséggel).\n- **Érték:** a legértékesebb halmok előbb (érték szorozva a mennyiséggel).\n\nAz azonos súlyú vagy értékű halmok név szerint vannak rendezve."
+  }
+}

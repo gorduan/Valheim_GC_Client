@@ -1,0 +1,16 @@
+{
+  "$locale": "sk",
+  "gc.dungeonkarte": {
+    "title": "Mapa dungeonu (mod)",
+    "short": "Mapa pre dungeony, malá v rohu a veľká po stlačení klávesu mapy.",
+    "body": "Mod pridáva [[gc.dungeonkarte.dungeonmap|mapu dungeonu]], ktorá kreslí každú miestnosť, do ktorej vstúpiš; kým je jej veľká mapa otvorená, [[gc.kompass.compass|kompas]] sa skryje. Patrí do balíka **GC Client** ([[gc.kern.stufe|úroveň]] 3 „Vanilla+“) a beží len u teba; ak server povoľuje len nižšiu úroveň, je tam vypnutý.\n\nVeľkosť a mierku malej mapy nastavíš v [[gc.option|menu GC Option]]; celý mod sa dá vypnúť na karte [[gc.modswitch|Mods]]."
+  },
+  "gc.dungeonkarte.dungeonmap": {
+    "title": "Mapa dungeonu",
+    "short": "V dungeonoch mapa kreslí každú miestnosť, do ktorej vstúpiš; kláves mapy ju ukáže veľkú.",
+    "body": "V Horobových komnatách, kryptách, jaskyniach a baniach sa každá miestnosť považuje za preskúmanú, hneď ako do nej vstúpiš, a objaví sa na mape aj s priechodmi; ostatné poschodia sú bledé. Malá mapa je vpravo hore, {gc_dungeonkarte_dungeonmap_size} veľká pri {gc_dungeonkarte_dungeonmap_zoom} pixeloch na meter; kláves mapy (M) ju ukáže veľkú, Esc ju zavrie.\n\nPreskúmané miestnosti sa ukladajú na postave, pre každý svet a dungeon zvlášť. Ak chceš, mod v dungeonoch skryje bežnú minimapu, ktorá by tam ukazovala len svet nad nimi. Vo svetoch bez mapy nie je ani mapa dungeonu.",
+    "aliases": [
+      "Mapa dungeonu"
+    ]
+  }
+}

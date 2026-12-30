@@ -1,0 +1,13 @@
+{
+  "$locale": "sr",
+  "gc.kisteleeren": {
+    "title": "Isprazni sanduk",
+    "short": "Shift+E kod sanduka vadi sve iz njega bez otvaranja.",
+    "body": "Mod dodaje [[gc.kisteleeren.quicktake|pražnjenje sa Shift+E]]: drži Shift i koristi kontejner da ga isprazniš bez otvaranja njegovog prozora. Pripada paketu **GC Client** ([[gc.kern.stufe|nivo]] 2 „Vanilla“) i radi samo kod tebe; ako server dozvoljava samo niži nivo, tamo je isključen.\n\nTaster podešavaš u [[gc.option|meniju GC Option]]; ceo mod se može isključiti na kartici [[gc.modswitch|Modovi]]."
+  },
+  "gc.kisteleeren.quicktake": {
+    "title": "Isprazni sanduk sa Shift+E",
+    "short": "Drži Shift i koristi sanduk, kola ili brod: uzima sve bez otvaranja.",
+    "body": "Drži taster (trenutno {gc_kisteleeren_quicktake_key}) i koristi kontejner sa E: umesto prozora, mod vadi sve što staje u tvoj inventar i javlja koliko je predmeta uzeo. Samo E otvara kao i obično, držanje E odlaže gomile kao u vanilli, a ako stigneš u trku, sanduk se otvara normalno.\n\nVaže ista pravila kao pri otvaranju, na primer zaštitni kamen i privatnost. Zaključani predmeti ostaju u sanduku, a kod povezanih sanduka prazni se samo onaj u koji gledaš."
+  }
+}

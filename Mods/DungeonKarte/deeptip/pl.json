@@ -1,0 +1,16 @@
+{
+  "$locale": "pl",
+  "gc.dungeonkarte": {
+    "title": "Mapa lochów (mod)",
+    "short": "Mapa lochów, mała w rogu i duża pod klawiszem mapy.",
+    "body": "Mod dodaje [[gc.dungeonkarte.dungeonmap|mapę lochów]], która rysuje każde pomieszczenie, do którego wejdziesz w lochach; gdy jej duża mapa jest otwarta, [[gc.kompass.compass|kompas]] się chowa. Należy do pakietu **GC Client** ([[gc.kern.stufe|poziom]] 3 „Vanilla+”) i działa tylko po twojej stronie; jeśli serwer dopuszcza tylko niższy poziom, jest tam wyłączony.\n\nRozmiar i skalę małej mapy ustawiasz w [[gc.option|menu GC Option]]; cały mod można wyłączyć w zakładce [[gc.modswitch|Mody]]."
+  },
+  "gc.dungeonkarte.dungeonmap": {
+    "title": "Mapa lochów",
+    "short": "W lochach mapa rysuje każde pomieszczenie, do którego wejdziesz; klawisz mapy pokazuje ją w dużym rozmiarze.",
+    "body": "W kurhanach, kryptach, jaskiniach i kopalniach każde pomieszczenie liczy się jako zbadane, gdy tylko do niego wejdziesz, i pojawia się na mapie wraz z przejściami; inne piętra są wyblakłe. Mała mapa znajduje się w prawym górnym rogu, ma rozmiar {gc_dungeonkarte_dungeonmap_size} przy {gc_dungeonkarte_dungeonmap_zoom} pikselach na metr; klawisz mapy (M) pokazuje ją w dużym rozmiarze, Esc ją zamyka.\n\nZbadane pomieszczenia są zapisywane w postaci, osobno dla każdego świata i lochu. Jeśli chcesz, mod ukrywa w lochach zwykłą minimapę, która pokazywałaby tam tylko świat na powierzchni. W światach bez mapy nie ma też mapy lochów.",
+    "aliases": [
+      "Mapa lochów"
+    ]
+  }
+}

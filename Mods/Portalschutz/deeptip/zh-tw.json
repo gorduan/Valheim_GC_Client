@@ -1,0 +1,35 @@
+{
+  "$locale": "zh-tw",
+  "gc.portalschutz": {
+    "title": "傳送門保護",
+    "short": "傳送門重新命名前會先詢問，並記住它先前的名稱。",
+    "body": "此模組新增[[gc.portalschutz.portalguard|傳送門名稱保護]]：重新命名前的確認、不會因為名稱未變而斷開連線，以及可供還原的[[gc.portalschutz.previous|先前名稱]]。它屬於 **GC Client** 套件（[[gc.kern.stufe|等級]] 1「極度原版」），只在你這端運作，在每個伺服器上都有效。\n\n請在 [[gc.option|GC Option 選單]]中設定；整個模組可在[[gc.modswitch|模組]]分頁中關閉。",
+    "see": [
+      "gc.portalschutz.portalguard_confirm",
+      "gc.portalschutz.portalguard_key"
+    ]
+  },
+  "gc.portalschutz.portalguard": {
+    "title": "傳送門名稱保護",
+    "short": "每次重新命名傳送門前都會先確認；確認未變更的名稱不再斷開連線。",
+    "body": "在 Valheim 中，光是以未變更的名稱確認重新命名對話框，就會斷開連線，而不小心按下 E 和 Enter 也會覆寫名稱。有了這項保護，未變更的確認不會產生任何影響，而在真正重新命名已有名稱的傳送門前，都會出現[[gc.portalschutz.portalguard_confirm|確認]]。空名稱和原版一樣仍然允許，因為沒有名稱的傳送門也會互相連線。\n\n傳送門會記住它的[[gc.portalschutz.previous|先前名稱]]；用[[gc.portalschutz.portalguard_key|按鍵]]就能把它找回來。"
+  },
+  "gc.portalschutz.previous": {
+    "title": "先前名稱",
+    "short": "傳送門在最後一次重新命名之前所用的名稱；可以還原。",
+    "body": "每次重新命名時，傳送門都會記住它的舊名稱，其游標提示文字也會顯示。按住[[gc.portalschutz.portalguard_key|按鍵]]（目前為 {gc_portalschutz_portalguard_key}）並使用傳送門，會出現確認視窗，詢問是否要讓它再次使用那個名稱。\n\n搭配 Guilds_Vehicle 時，在傳送門上按 Shift+E 會打開它的公會選單；這時你可以在重新命名時，從名稱清單中還原舊名稱。",
+    "aliases": [
+      "先前名稱"
+    ]
+  },
+  "gc.portalschutz.portalguard_confirm": {
+    "title": "重新命名前先詢問",
+    "short": "已命名的傳送門要取新名稱前，會出現「從 X 重新命名為 Y？」的確認。",
+    "body": "確認視窗會警告，使用舊名稱的傳送門將失去連線。它只會出現在已經有名稱的傳送門上；在「傳送門名稱」模組的清單中點擊則不會詢問。關閉：重新命名時不確認，但未變更的確認仍然不會產生任何影響。"
+  },
+  "gc.portalschutz.portalguard_key": {
+    "title": "按鍵：還原舊名稱",
+    "short": "按住這個按鍵並使用傳送門：會詢問是否要讓它再次使用先前的名稱。",
+    "body": "目前為 {gc_portalschutz_portalguard_key}（預設為 Shift，也就是 Shift+E）。單獨按 E 仍會打開重新命名對話框。如果傳送門沒有[[gc.portalschutz.previous|先前名稱]]，訊息會告訴你；在他人的保護石範圍內，則照常適用其鎖定。"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$locale": "lv",
+  "gc.traglimit": {
+    "title": "Nešanas ierobežojums (modifikācija)",
+    "short": "Paceļot un ar Ctrl+klikšķi kastēs paņem tikai tik, cik vēl vari panest.",
+    "body": "Modifikācija pievieno [[gc.traglimit.carrylimit|nešanas ierobežojumu]]: no kaudzes tu paņem tikai tik, cik vēl vari panest, un pārējais paliek, kur bija. Tā pieder pie pakotnes **GC Client** ([[gc.kern.stufe|pakāpe]] 2 “Vanilla”) un darbojas tikai tavā pusē; ja serveris atļauj tikai zemāku pakāpi, tur tā ir atslēgta.\n\n[[gc.traglimit.carrylimit_mode|Kad tas iedarbojas]], iestata [[gc.option|izvēlnē GC Option]]; visu modifikāciju var atslēgt cilnē [[gc.modswitch|Mods]]."
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "Nešanas ierobežojums",
+    "short": "No kaudzes paņem tikai tik, cik vēl vari panest; pārējais paliek, kur bija.",
+    "body": "Vanilla spēle ar E vienmēr paceļ visu kaudzi, pat ja pēc tam tu esi [[valheim.status.encumbered|noslogots]]. Ar nešanas ierobežojumu tavā inventārā nonāk tikai tā daļa, kas vēl ietilpst tavā [[valheim.stat.carryweight|nesamajā svarā]]; ziņojums nosauc atlikumu, kas paliek.\n\nUz zemes tas iedarbojas atkarībā no [[gc.traglimit.carrylimit_mode|režīma]], pēc noklusējuma ar Shift+E. Kastēs Ctrl+kreisais klikšķis, ja vēlies, paņem tikai tik, cik vari panest, un pārējo atstāj kastē. Režīmos Pārslēgt un Vienmēr automātiskā pacelšana, ja vēlies, var ņemt arī daļējas kaudzes, nevis atstāt pārāk smagas kaudzes.",
+    "aliases": [
+      "Nešanas ierobežojums"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "Kad aktīvs",
+    "short": "Turēt, Pārslēgt vai Vienmēr: kad nešanas ierobežojums iedarbojas pacelšanā.",
+    "body": "- **Turēt** (noklusējums): tikai kamēr taustiņš ir nospiests, pašlaik {gc_traglimit_carrylimit_key}; ar Shift tātad Shift+E.\n- **Pārslēgt:** taustiņš ieslēdz un atslēdz [[gc.traglimit.carrylimit|nešanas ierobežojumu]], bet tikai ar atvērtu inventāru, jo Shift ir arī sprints.\n- **Vienmēr:** katra pacelšana ņem vērā nešanas ierobežojumu.\n\nCtrl+kreisais klikšķis kastēs darbojas katrā režīmā. Daļējas kaudzes automātiskajā pacelšanā ir tikai režīmos Pārslēgt un Vienmēr, citādi katrs skrējiens ar Shift paceltu daļējas kaudzes."
+  }
+}

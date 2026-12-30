@@ -1,0 +1,21 @@
+{
+  "$locale": "lt",
+  "gc.traglimit": {
+    "title": "Nešimo riba (modifikacija)",
+    "short": "Pakeliant ir su Ctrl+spustelėjimu skryniose paima tik tiek, kiek dar galite panešti.",
+    "body": "Modifikacija prideda [[gc.traglimit.carrylimit|nešimo ribą]]: iš krūvos paimate tik tiek, kiek dar galite panešti, likusi dalis lieka vietoje. Ji priklauso paketui **GC Client** ([[gc.kern.stufe|lygis]] 2 „Vanilla“) ir veikia tik pas jus; jei serveris leidžia tik žemesnį lygį, ten ji išjungta.\n\n[[gc.traglimit.carrylimit_mode|Kada ji taikoma]], nustatote [[gc.option|GC Option meniu]]; visą modifikaciją galima išjungti skirtuke [[gc.modswitch|Mods]]."
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "Nešimo riba",
+    "short": "Iš krūvos paima tik tiek, kiek dar galite panešti; likusi dalis lieka vietoje.",
+    "body": "Vanilla su E visada pakelia visą krūvą, net jei po to esate [[valheim.status.encumbered|apsunkintas]]. Su nešimo riba į inventorių patenka tik dalis, kuri dar telpa pagal jūsų [[valheim.stat.carryweight|keliamąją galią]]; pranešime nurodoma likusi dalis, kuri lieka.\n\nAnt žemės ji taikoma pagal [[gc.traglimit.carrylimit_mode|režimą]], pagal numatymą su Shift+E. Skryniose Ctrl+kairysis spustelėjimas pageidaujant paima tik tiek, kiek galite panešti, likusi dalis lieka skrynioje. Režimuose Perjungti ir Visada automatinis pakėlimas taip pat gali paimti dalines krūvas, užuot paliekęs per sunkias krūvas.",
+    "aliases": [
+      "nešimo riba"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "Kada aktyvu",
+    "short": "Laikyti, Perjungti ar Visada: kada nešimo riba taikoma pakeliant.",
+    "body": "- **Laikyti** (numatyta): tik kol laikomas klavišas, šiuo metu {gc_traglimit_carrylimit_key}; su Shift tai reiškia Shift+E.\n- **Perjungti:** klavišas įjungia ir išjungia [[gc.traglimit.carrylimit|nešimo ribą]], bet tik kai atidarytas inventorius, nes Shift taip pat yra sprintas.\n- **Visada:** kiekvienas pakėlimas atsižvelgia į nešimo ribą.\n\nCtrl+kairysis spustelėjimas skryniose veikia kiekvienu režimu. Dalinės krūvos automatiniu pakėlimu atsiranda tik režimuose Perjungti ir Visada, kitaip kiekvienas bėgimas su Shift paimtų daliniais krūvas."
+  }
+}

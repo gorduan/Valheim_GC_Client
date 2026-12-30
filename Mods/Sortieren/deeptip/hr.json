@@ -1,0 +1,21 @@
+{
+  "$locale": "hr",
+  "gc.sortieren": {
+    "title": "Sortiranje (mod)",
+    "short": "Sortira ruksak i otvorene škrinje gumbom ili tipkom.",
+    "body": "Mod dodaje gumbe za [[gc.sortieren.sort|sortiranje]] uz ruksak i škrinje; zaključani predmeti i brza traka ostaju gdje jesu. Pripada paketu **GC Client** ([[gc.kern.stufe|nivo]] 2 „Vanilla“) i radi samo kod tebe; ako poslužitelj dopušta samo niži nivo, tamo je isključen.\n\nRedoslijed, brzu traku, hrpe i tipke postavljaš u [[gc.option|izborniku GC Option]]; cijeli mod može se isključiti na kartici [[gc.modswitch|Modovi]].",
+    "see": [
+      "gc.sortieren.sort_mode"
+    ]
+  },
+  "gc.sortieren.sort": {
+    "title": "Sortiraj",
+    "short": "Gumbi „Sortiraj“ za ruksak i škrinje; brza traka i zaključani predmeti ostaju na mjestu.",
+    "body": "Ruksak i svaka otvorena škrinja dobivaju gumb „Sortiraj“, a po želji i tipku za svaki. [[gc.sortieren.sort_mode|Redoslijed]] se može odabrati; nepotpune hrpe istih predmeta po želji se spajaju u pune hrpe.\n\nZaključani predmeti zadržavaju svoje mjesto, a u ruksaku po želji i brza traka (gornji red). Predmeti s dodatnim podacima, poput EpicLoot magije, nikad se ne spajaju. Ako rezultat ne ispadne točno, sve ostaje kako je bilo."
+  },
+  "gc.sortieren.sort_mode": {
+    "title": "Sortiraj po",
+    "short": "Redoslijed pri sortiranju: kategorija, ime, težina ili vrijednost.",
+    "body": "- **Kategorija** (zadano): oružje, štitovi, alati i baklje, zatim oklop, nakit, streljivo, potrošni predmeti, riba, materijali, trofeji i ostalo; unutar kategorije po imenu i kvaliteti.\n- **Ime:** abecedno na tvom jeziku, viša kvaliteta prva.\n- **Težina:** najteže hrpe prve (težina puta količina).\n- **Vrijednost:** najvrjednije hrpe prve (vrijednost puta količina).\n\nHrpe jednake težine ili vrijednosti poredane su po imenu."
+  }
+}

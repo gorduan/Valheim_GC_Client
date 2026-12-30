@@ -1,0 +1,21 @@
+{
+  "$locale": "pt",
+  "gc.sortieren": {
+    "title": "Ordenar (mod)",
+    "short": "Ordena o teu inventário e os baús abertos com um botão ou uma tecla.",
+    "body": "A mod acrescenta botões para [[gc.sortieren.sort|ordenar]] ao inventário e aos baús; os objetos bloqueados e a barra rápida ficam onde estão. Pertence ao pacote **GC Client** ([[gc.kern.stufe|nível]] 2 “Vanilla”) e funciona apenas do teu lado; se um servidor permitir apenas um nível inferior, fica desativada lá.\n\nA ordem, a barra rápida, as pilhas e as teclas são definidas no [[gc.option|menu GC Option]]; a mod inteira pode ser desativada no separador [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.sortieren.sort_mode"
+    ]
+  },
+  "gc.sortieren.sort": {
+    "title": "Ordenar",
+    "short": "Botões “Ordenar” para o inventário e os baús; a barra rápida e os objetos bloqueados ficam no lugar.",
+    "body": "O teu inventário e cada baú aberto têm um botão “Ordenar” e, se quiseres, também uma tecla para cada um. A [[gc.sortieren.sort_mode|ordem]] pode ser escolhida; se estiver ativado, as pilhas incompletas de objetos iguais são juntadas em pilhas completas.\n\nOs objetos bloqueados mantêm o seu espaço, e no inventário também a barra rápida (fila de cima), se quiseres. Os objetos com dados adicionais, como a magia do EpicLoot, nunca são juntados. Se o resultado não bater certo, tudo fica como estava."
+  },
+  "gc.sortieren.sort_mode": {
+    "title": "Ordenar por",
+    "short": "Ordem ao ordenar: categoria, nome, peso ou valor.",
+    "body": "- **Categoria** (predefinição): armas, escudos, ferramentas e archotes, depois armaduras, joias, munições, consumíveis, peixe, materiais, troféus e tudo o resto; dentro de uma categoria por nome e qualidade.\n- **Nome:** alfabético no teu idioma, qualidade superior primeiro.\n- **Peso:** pilhas mais pesadas primeiro (peso vezes quantidade).\n- **Valor:** pilhas mais valiosas primeiro (valor vezes quantidade).\n\nAs pilhas com o mesmo peso ou valor ficam ordenadas por nome."
+  }
+}

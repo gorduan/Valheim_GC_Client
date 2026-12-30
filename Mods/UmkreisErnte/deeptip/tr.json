@@ -1,0 +1,18 @@
+{
+  "$locale": "tr",
+  "gc.umkreisernte": {
+    "title": "Bölge hasadı (mod)",
+    "short": "Etrafındaki bitkileri ve aynı türden toplanabilir her şeyi bir seferde toplar.",
+    "body": "Mod, [[gc.umkreisernte.massharvest|bölge hasadını]] ekler: E'ye basılı tutmak etrafındaki aynı türden daha fazlasını toplar. **GC Client** paketine ([[gc.kern.stufe|seviye]] 3 “Vanilla+”) aittir ve yalnızca senin tarafında çalışır; bir sunucu yalnızca daha düşük bir seviyeye izin veriyorsa orada kapalıdır.\n\nYarıçap, adım başına miktar ve nelerin dahil olduğu [[gc.option|GC Option menüsünde]] ayarlanır; modun tamamı [[gc.modswitch|Modlar]] sekmesinden kapatılabilir."
+  },
+  "gc.umkreisernte.massharvest": {
+    "title": "Bölge hasadı",
+    "short": "Toplanabilir bir şeyin üzerinde E'ye basılı tutmak, çevresindeki aynı türden daha fazlasını toplar.",
+    "body": "Bir bitkinin ya da toplanabilir başka bir şeyin üzerinde E'ye basılı tutarsan her hasat adımı (her 0,2 sn) {gc_umkreisernte_massharvest_radius} içindeki en fazla {gc_umkreisernte_massharvest_max} eş nesneyi de alır. Yalnızca aynı tür sayılır: altına E yalnızca altını, arpaya E yalnızca arpayı toplar.\n\nTarım ürünleri her zaman çalışır, [[gc.umkreisernte.massharvest_all|toplanabilir diğer her şey]] yalnızca etkinse. **Yalnızca basılı tutarken** açıkken tek bir E basışı vanilla'daki gibi yalnızca bir nesne hasat eder."
+  },
+  "gc.umkreisernte.massharvest_all": {
+    "title": "Toplanabilir her şey",
+    "short": "Yalnızca ekinler değil: çalılar, yabani bitkiler, mantarlar, taşlar, dallar, hazineler ve yerdeki eşyalar da.",
+    "body": "Açık: [[gc.umkreisernte.massharvest|bölge hasadı]], Valheim'in E basılıyken normalde almadığı çakmak taşı, kamp ganimeti ve yerdeki eşyalar dahil, E ile toplayabildiğin her şeyi alır. Kapalı: yalnızca ekinler, yani ekilen tohumlardan büyüyenler. Yalnızca hedeflediğin tür sayılır."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$locale": "pt",
+  "gc.vernichten": {
+    "title": "Destruir (mod)",
+    "short": "Destrói objetos com um botão no inventário ou uma tecla, após uma confirmação.",
+    "body": "A mod acrescenta um botão para [[gc.vernichten.trash|destruir objetos]] no inventário e uma tecla para isso; os objetos equipados e bloqueados estão protegidos. Pertence ao pacote **GC Client** ([[gc.kern.stufe|nível]] 2 “Vanilla”) e funciona apenas do teu lado; se um servidor permitir apenas um nível inferior, fica desativada lá.\n\nA confirmação, o botão e a tecla são definidos no [[gc.option|menu GC Option]]; a mod inteira pode ser desativada no separador [[gc.modswitch|Mods]]."
+  },
+  "gc.vernichten.trash": {
+    "title": "Destruir objetos",
+    "short": "Botão “Destruir” no inventário e uma tecla sobre um objeto; nunca objetos equipados ou bloqueados.",
+    "body": "Apanha um objeto com o rato e clica no botão “Destruir” no inventário, ou aponta para um objeto no teu inventário ou num baú aberto e prime a tecla (por predefinição Delete, atualmente {gc_vernichten_trash_key}). O botão destrói a quantidade que apanhaste, a tecla a pilha inteira.\n\nPor predefinição surge primeiro uma confirmação, porque os objetos destruídos desaparecem para sempre. Desequipa primeiro os objetos equipados; os objetos bloqueados nunca podem ser destruídos."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$locale": "es",
+  "gc.vergleich": {
+    "title": "Comparación de equipo (mod)",
+    "short": "Muestra junto al tooltip lo que llevas puesto y lo que cambia si equipas el objeto.",
+    "body": "El mod añade la [[gc.vergleich.compare|comparación de equipo]]: cuando apuntas a un equipo, un recuadro junto a él muestra lo que llevas puesto y lo que cambia si lo equipas. Pertenece al paquete **GC Client** ([[gc.kern.stufe|nivel]] 1 “Muy vanilla”), solo cambia la visualización, se ejecuta únicamente en tu lado y por eso funciona en cualquier servidor.\n\nEn el [[gc.option|menú GC Option]] ajustas sobre todo [[gc.vergleich.compare_mode|cuándo aparece la comparación]]; el mod entero se puede desactivar en la pestaña [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.vergleich.values"
+    ]
+  },
+  "gc.vergleich.compare": {
+    "title": "Comparación de equipo",
+    "short": "Un recuadro “Equipado” junto al tooltip: qué sustituiría al equiparlo; ganancias en verde, pérdidas en rojo.",
+    "body": "Cuando apuntas a un arma, un escudo, ropa, joyas o munición en tu inventario, en un cofre o en un comerciante, aparece junto al tooltip un recuadro “Equipado” con lo que sustituiría al equiparlo. Arriba están las [[gc.vergleich.values|diferencias]], las ganancias en verde y las pérdidas en rojo, y debajo, si quieres, el tooltip completo del objeto sustituido.\n\nSe compara todo el equipamiento antes y después según las reglas de Valheim: un arma a dos manos cuenta frente a un arma de una mano y un escudo juntos, y las armas enfundadas cuentan como equipadas. Si el objeto no sustituye nada, no hay recuadro. [[gc.vergleich.compare_mode|Cuándo aparece]] depende de ti.",
+    "aliases": [
+      "Comparación de equipo"
+    ]
+  },
+  "gc.vergleich.values": {
+    "title": "Valores comparados",
+    "short": "Lo que compara el recuadro “Equipado”: armadura, daño, bloqueo, modificadores, peso, conjuntos y efectos.",
+    "body": "El recuadro enumera solo los valores que cambian al equipar el objeto:\n- [[valheim.combat.armor|armadura]] y resistencia a cada [[valheim.damage.overview|tipo de daño]]\n- daño por tipo, también el total si cambian varios; además costes de [[valheim.stat.stamina|vigor]], [[valheim.stat.eitr|Eitr]] y [[valheim.stat.health|salud]], [[valheim.combat.knockback|retroceso]] y [[valheim.combat.backstab|ataque furtivo]]\n- [[valheim.combat.blockpower|blindaje del escudo]], [[valheim.combat.blockforce|fuerza del escudo]] y [[valheim.combat.parrybonus|bonificación de esquiva]]\n- [[valheim.item.movement|velocidad de movimiento]] y otros modificadores del equipo, como el gasto de vigor, además de la regeneración de Eitr\n- peso y [[valheim.item.durability|resistencia]]\n- [[valheim.item.seteffect|efectos del conjunto]] y efectos que se ganan o se pierden\n\nTodo se calcula como en el juego. Con EpicLoot también cuenta la magia, y la comparación propia de EpicLoot (Ctrl izquierdo) se omite mientras se muestra el recuadro."
+  },
+  "gc.vergleich.compare_mode": {
+    "title": "Cuándo mostrar",
+    "short": "Si la comparación de equipo aparece siempre, solo mientras se mantiene una tecla o se activa y desactiva con una tecla.",
+    "body": "- **Siempre** (predeterminado): cada vez que apuntas a un objeto adecuado.\n- **Mantener:** solo mientras mantienes pulsada la tecla, ahora {gc_vergleich_compare_key}.\n- **Alternar:** la tecla activa y desactiva la [[gc.vergleich.compare|comparación]], y un mensaje te indica su estado.\n\nAlternar solo funciona con el inventario o un comerciante abierto, porque Mayús también es correr."
+  }
+}

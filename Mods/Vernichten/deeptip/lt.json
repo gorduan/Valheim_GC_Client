@@ -1,0 +1,13 @@
+{
+  "$locale": "lt",
+  "gc.vernichten": {
+    "title": "Sunaikinimas (modifikacija)",
+    "short": "Sunaikina daiktus mygtuku prie inventoriaus arba klavišu, po patvirtinimo.",
+    "body": "Modifikacija prideda mygtuką daiktams [[gc.vernichten.trash|sunaikinti]] prie inventoriaus ir klavišą jam; ekipiruoti ir užfiksuoti daiktai apsaugoti. Ji priklauso paketui **GC Client** ([[gc.kern.stufe|lygis]] 2 „Vanilla“) ir veikia tik pas jus; jei serveris leidžia tik žemesnį lygį, ten ji išjungta.\n\nPatvirtinimą, mygtuką ir klavišą nustatote [[gc.option|GC Option meniu]]; visą modifikaciją galima išjungti skirtuke [[gc.modswitch|Mods]]."
+  },
+  "gc.vernichten.trash": {
+    "title": "Sunaikinti daiktus",
+    "short": "Mygtukas „Sunaikinti“ prie inventoriaus ir klavišas virš daikto; ekipiruotų ar užfiksuotų daiktų niekada.",
+    "body": "Pasiimkite daiktą pele ir spustelėkite mygtuką „Sunaikinti“ prie inventoriaus arba nukreipkite žymeklį į daiktą inventoriuje ar atidarytoje skrynioje ir paspauskite klavišą (pagal numatymą Delete, šiuo metu {gc_vernichten_trash_key}). Mygtukas sunaikina pasiimtą kiekį, klavišas – visą krūvą.\n\nPagal numatymą pirmiausia paprašoma patvirtinimo, nes sunaikinti daiktai dingsta visam laikui. Ekipiruotus daiktus pirmiausia nusiimkite; užfiksuotų daiktų sunaikinti negalima niekada."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$locale": "is",
+  "gc.vernichten": {
+    "title": "Rusl",
+    "short": "Eyðir hlutum með hnappi við eignaskrána eða lykli, eftir staðfestingu.",
+    "body": "Modið bætir við hnappi til að [[gc.vernichten.trash|eyða hlutum]] við eignaskrána og lykli fyrir það; hlutir sem þú klæðist og læstir hlutir eru varðir. Það tilheyrir pakkanum **GC Client** ([[gc.kern.stufe|stig]] 2 „Vanilla“) og keyrir aðeins hjá þér; ef netþjónn leyfir aðeins lægra stig er slökkt á því þar.\n\nStaðfesting, hnappur og lykill eru stillt í [[gc.option|GC Option valmyndinni]]; hægt er að slökkva á öllu modinu á flipanum [[gc.modswitch|Mods]]."
+  },
+  "gc.vernichten.trash": {
+    "title": "Eyða hlutum",
+    "short": "Hnappurinn „Eyða“ við eignaskrána og lykill yfir hlut; aldrei hlutir sem þú klæðist eða læstir hlutir.",
+    "body": "Taktu hlut upp með músinni og smelltu á hnappinn „Eyða“ við eignaskrána, eða bentu á hlut í eignaskránni eða opinni kistu og ýttu á lykilinn (sjálfgefið Delete, núna {gc_vernichten_trash_key}). Hnappurinn eyðir því magni sem þú tókst upp, lykillinn öllum staflanum.\n\nSjálfgefið kemur staðfesting fyrst, því eyddir hlutir eru glataðir fyrir fullt og allt. Taktu fyrst af þér hluti sem þú klæðist; læstum hlutum er aldrei hægt að eyða."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$locale": "hu",
+  "gc.umkreisernte": {
+    "title": "Körzeti begyűjtés (mod)",
+    "short": "Egyszerre begyűjti körülötted a növényeket és minden azonos fajta begyűjthetőt.",
+    "body": "A mod hozzáadja a [[gc.umkreisernte.massharvest|körzeti begyűjtést]]: az E nyomva tartása több azonos fajtát gyűjt össze körülötted. A **GC Client** csomaghoz tartozik ([[gc.kern.stufe|szint]] 3 „Vanilla+”), és csak nálad fut; ha egy szerver csak alacsonyabb szintet enged, ott ki van kapcsolva.\n\nA sugarat, a lépésenkénti mennyiséget és azt, hogy mi tartozik bele, a [[gc.option|GC Option menüben]] állíthatod; az egész mod a [[gc.modswitch|Modok]] lapon kapcsolható ki."
+  },
+  "gc.umkreisernte.massharvest": {
+    "title": "Körzeti begyűjtés",
+    "short": "Az E nyomva tartása egy begyűjthető fölött több azonos fajtát gyűjt össze körülötte.",
+    "body": "Ha az E-t nyomva tartod egy növény vagy bármi más begyűjthető fölött, minden begyűjtési lépés (0,2 másodpercenként) {gc_umkreisernte_massharvest_radius} körzetben legfeljebb {gc_umkreisernte_massharvest_max} azonos tárgyat is elvesz. Csak az azonos fajta számít: az E az aranyon csak aranyat gyűjt, az E az árpán csak árpát.\n\nA termények mindig működnek, [[gc.umkreisernte.massharvest_all|minden más begyűjthető]] csak ha be van kapcsolva. Amíg a **Csak nyomva tartva** be van kapcsolva, az E egyetlen megnyomása csak egy tárgyat gyűjt be, mint a vanillában."
+  },
+  "gc.umkreisernte.massharvest_all": {
+    "title": "Minden begyűjthető",
+    "short": "Nemcsak a termények: a bokrok, vad növények, gombák, kövek, ágak, kincsek és a földön heverő tárgyak is.",
+    "body": "Be: a [[gc.umkreisernte.massharvest|körzeti begyűjtés]] mindent elvesz, amit az E-vel össze tudsz gyűjteni, a kovakövet, a tábor zsákmányát és a földön heverő tárgyakat is, amelyeket a Valheim egyébként nem vesz fel, amíg az E-t nyomva tartod. Ki: csak a termények, vagyis ami az elültetett magokból nő. Csak az a fajta számít, amelyre célzol."
+  }
+}

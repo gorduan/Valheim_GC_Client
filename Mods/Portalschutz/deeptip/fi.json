@@ -1,0 +1,35 @@
+{
+  "$locale": "fi",
+  "gc.portalschutz": {
+    "title": "Portaalisuoja",
+    "short": "Kysyy varmistuksen ennen portaalin uudelleennimeämistä ja muistaa sen edellisen nimen.",
+    "body": "Modi tuo [[gc.portalschutz.portalguard|portaalinimien suojan]]: varmistuksen ennen uudelleennimeämistä, ei katkenneita yhteyksiä muuttumattomista nimistä ja [[gc.portalschutz.previous|edellisen nimen]] palautettavaksi. Se kuuluu **GC Client** -pakettiin ([[gc.kern.stufe|taso]] 1 ”Hyvin vanilja”), toimii vain sinulla ja kaikilla palvelimilla.\n\nAsetukset teet [[gc.option|GC Option -valikossa]]; koko modin voi kytkeä pois [[gc.modswitch|Modit]]-välilehdellä.",
+    "see": [
+      "gc.portalschutz.portalguard_confirm",
+      "gc.portalschutz.portalguard_key"
+    ]
+  },
+  "gc.portalschutz.portalguard": {
+    "title": "Portaalinimien suoja",
+    "short": "Varmistus ennen jokaista portaalin uudelleennimeämistä; muuttumattoman nimen vahvistus ei enää katkaise yhteyttä.",
+    "body": "Valheimissa jo muuttumattomalla nimellä vahvistettu uudelleennimeämisikkuna katkaisee yhteyden, ja vahingossa painettu E ja Enter ylikirjoittaa nimen. Suojan kanssa muuttumaton vahvistus ei tee mitään, ja ennen jokaista todellista nimetyn portaalin uudelleennimeämistä ilmestyy [[gc.portalschutz.portalguard_confirm|varmistus]]. Tyhjät nimet sallitaan kuten vanillassa, sillä myös portaalit ilman nimeä yhdistyvät.\n\nPortaali muistaa [[gc.portalschutz.previous|edellisen nimensä]]; [[gc.portalschutz.portalguard_key|näppäin]] tuo sen takaisin."
+  },
+  "gc.portalschutz.previous": {
+    "title": "Edellinen nimi",
+    "short": "Nimi, joka portaalilla oli ennen viimeisintä uudelleennimeämistä; se voidaan palauttaa.",
+    "body": "Jokaisella uudelleennimeämisellä portaali muistaa vanhan nimensä, ja sen osoitinteksti näyttää sen. Pidä [[gc.portalschutz.portalguard_key|näppäintä]] (nyt {gc_portalschutz_portalguard_key}) pohjassa ja käytä portaalia: varmistus kysyy, pitäisikö sen taas kantaa tuota nimeä.\n\nGuilds_Vehiclen kanssa Shift+E portaalilla avaa sen kiltavalikon; vanhan nimen tuot silloin takaisin uudelleennimettäessä nimilistasta.",
+    "aliases": [
+      "Edellinen nimi"
+    ]
+  },
+  "gc.portalschutz.portalguard_confirm": {
+    "title": "Kysy ennen uudelleennimeämistä",
+    "short": "Varmistus ”nimetäänkö X:stä Y:ksi?” ennen kuin nimetylle portaalille annetaan uusi nimi.",
+    "body": "Varmistus varoittaa, että portaalit vanhalla nimellä menettävät yhteytensä. Se ilmestyy vain portaaleille, joilla on jo nimi; Portaalinimet-modin listan napsautus ei kysy. Pois päältä: uudelleennimeäminen ilman varmistusta, mutta muuttumattomat vahvistukset eivät silti tee mitään."
+  },
+  "gc.portalschutz.portalguard_key": {
+    "title": "Näppäin: palauta vanha nimi",
+    "short": "Pidä tätä näppäintä pohjassa ja käytä portaalia: kysytään, pitäisikö sen taas kantaa edellistä nimeään.",
+    "body": "Nyt {gc_portalschutz_portalguard_key} (oletuksena Shift, eli Shift+E). Pelkkä E avaa edelleen uudelleennimeämisikkunan. Jos portaalilla ei ole [[gc.portalschutz.previous|edellistä nimeä]], ilmoitus kertoo sen; muiden suojeluskiven alueella sen lukitus pätee kuten tavallisesti."
+  }
+}

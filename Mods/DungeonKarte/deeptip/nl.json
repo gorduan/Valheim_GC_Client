@@ -1,0 +1,16 @@
+{
+  "$locale": "nl",
+  "gc.dungeonkarte": {
+    "title": "Dungeonkaart (mod)",
+    "short": "Een kaart voor dungeons, klein in de hoek en groot met de kaarttoets.",
+    "body": "De mod voegt de [[gc.dungeonkarte.dungeonmap|dungeonkaart]] toe, die elke kamer tekent die je in dungeons binnengaat; zolang de grote kaart open is, verdwijnt het [[gc.kompass.compass|kompas]]. Hij hoort bij het pakket **GC Client** ([[gc.kern.stufe|level]] 3 “Vanilla+”) en draait alleen bij jou; staat een server alleen een lager level toe, dan is hij daar uit.\n\nGrootte en schaal van de kleine kaart stel je in het [[gc.option|GC Option-menu]] in; de hele mod kun je uitschakelen op het tabblad [[gc.modswitch|Mods]]."
+  },
+  "gc.dungeonkarte.dungeonmap": {
+    "title": "Dungeonkaart",
+    "short": "In dungeons tekent een kaart elke kamer die je binnengaat; de kaarttoets toont hem groot.",
+    "body": "In grafkamers, crypten, grotten en mijnen telt elke kamer als verkend zodra je hem binnengaat en verschijnt hij met zijn doorgangen op de kaart; andere verdiepingen zijn vaag. De kleine kaart staat rechtsboven, {gc_dungeonkarte_dungeonmap_size} groot met {gc_dungeonkarte_dungeonmap_zoom} pixels per meter; de kaarttoets (M) toont hem groot, met Esc sluit je hem.\n\nVerkende kamers worden per wereld en dungeon op het personage opgeslagen. Als je wilt, verbergt de mod in dungeons de normale minikaart, die daar alleen de bovenwereld zou tonen. In werelden zonder kaart is er ook geen dungeonkaart.",
+    "aliases": [
+      "Dungeonkaart"
+    ]
+  }
+}

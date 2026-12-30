@@ -1,0 +1,35 @@
+{
+  "$locale": "hr",
+  "gc.portalschutz": {
+    "title": "Zaštita portala",
+    "short": "Pita prije preimenovanja portala i pamti njegovo prethodno ime.",
+    "body": "Mod dodaje [[gc.portalschutz.portalguard|zaštitu imena portala]]: potvrdu prije preimenovanja, nijednu prekinutu vezu zbog nepromijenjenih imena i [[gc.portalschutz.previous|prethodno ime]] za vraćanje. Pripada paketu **GC Client** ([[gc.kern.stufe|nivo]] 1 „Vrlo Vanilla“), radi samo kod tebe i vrijedi na svakom poslužitelju.\n\nPostavi ga u [[gc.option|izborniku GC Option]]; cijeli mod može se isključiti na kartici [[gc.modswitch|Modovi]].",
+    "see": [
+      "gc.portalschutz.portalguard_confirm",
+      "gc.portalschutz.portalguard_key"
+    ]
+  },
+  "gc.portalschutz.portalguard": {
+    "title": "Zaštita imena portala",
+    "short": "Potvrda prije svakog preimenovanja portala; potvrda nepromijenjenog imena više ne prekida vezu.",
+    "body": "U Valheimu već potvrđen dijalog za preimenovanje s nepromijenjenim imenom prekida vezu, a slučajni E i Enter prepisuju ime. Uz zaštitu nepromijenjena potvrda ostaje bez posljedica, a prije svakog pravog preimenovanja portala koji već ima ime pojavljuje se [[gc.portalschutz.portalguard_confirm|potvrda]]. Prazna imena ostaju dopuštena kao u Vanilli, jer se i portali bez imena spajaju.\n\nPortal pamti svoje [[gc.portalschutz.previous|prethodno ime]]; [[gc.portalschutz.portalguard_key|tipka]] ga vraća."
+  },
+  "gc.portalschutz.previous": {
+    "title": "Prethodno ime",
+    "short": "Ime koje je portal imao prije zadnjeg preimenovanja; može se vratiti.",
+    "body": "Pri svakom preimenovanju portal pamti svoje staro ime, a tekst pri prelasku mišem ga prikazuje. Drži [[gc.portalschutz.portalguard_key|tipku]] (trenutno {gc_portalschutz_portalguard_key}) i koristi portal: potvrda pita treba li opet nositi to ime.\n\nUz Guilds_Vehicle Shift+E na portalu otvara njegov izbornik gilde; staro ime tada vraćaš iz popisa imena pri preimenovanju.",
+    "aliases": [
+      "Prethodno ime"
+    ]
+  },
+  "gc.portalschutz.portalguard_confirm": {
+    "title": "Pitaj prije preimenovanja",
+    "short": "Potvrda „preimenovati iz X u Y?“ prije nego što portal s imenom dobije novo ime.",
+    "body": "Potvrda upozorava da portali sa starim imenom gube vezu. Pojavljuje se samo za portale koji već imaju ime; klik u popisu moda Imena portala ne pita. Isključeno: preimenovanje bez potvrde, a nepromijenjene potvrde i dalje ostaju bez posljedica."
+  },
+  "gc.portalschutz.portalguard_key": {
+    "title": "Tipka: vrati staro ime",
+    "short": "Drži ovu tipku i koristi portal: pita se treba li opet nositi prethodno ime.",
+    "body": "Trenutno {gc_portalschutz_portalguard_key} (zadano Shift, dakle Shift+E). Samo E i dalje otvara dijalog za preimenovanje. Ako portal nema [[gc.portalschutz.previous|prethodno ime]], poruka to kaže; u tuđem stražarskom kamenu vrijedi njegova zaključanost kao i obično."
+  }
+}

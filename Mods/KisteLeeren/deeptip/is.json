@@ -1,0 +1,13 @@
+{
+  "$locale": "is",
+  "gc.kisteleeren": {
+    "title": "Tæma kistu",
+    "short": "Shift+E við kistu tekur allt út án þess að opna hana.",
+    "body": "Modið bætir við [[gc.kisteleeren.quicktake|tæmingu með Shift+E]]: haltu inni Shift og notaðu geymslu til að tæma hana án þess að opna gluggann hennar. Það tilheyrir pakkanum **GC Client** ([[gc.kern.stufe|stig]] 2 „Vanilla“) og keyrir aðeins hjá þér; ef netþjónn leyfir aðeins lægra stig er slökkt á því þar.\n\nLykillinn er stilltur í [[gc.option|GC Option valmyndinni]]; hægt er að slökkva á öllu modinu á flipanum [[gc.modswitch|Mods]]."
+  },
+  "gc.kisteleeren.quicktake": {
+    "title": "Tæma kistu með Shift+E",
+    "short": "Haltu inni Shift og notaðu kistu, kerru eða skip: tekur allt án þess að opna.",
+    "body": "Haltu lyklinum inni (núna {gc_kisteleeren_quicktake_key}) og notaðu geymslu með E: í stað gluggans tekur modið út allt sem passar í eignaskrána þína og segir hversu marga hluti það tók. E eitt og sér opnar eins og venjulega, að halda E inni setur stafla niður eins og í vanilla, og ef þú kemur á spretti opnast kistan eðlilega.\n\nSömu reglur gilda og um opnun, til dæmis verndarar og einkaaðgangur. Læstir hlutir verða eftir í kistunni, og með tengdum kistum er aðeins sú tæmd sem þú horfir á."
+  }
+}

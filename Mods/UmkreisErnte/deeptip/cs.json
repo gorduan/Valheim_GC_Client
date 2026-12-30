@@ -1,0 +1,18 @@
+{
+  "$locale": "cs",
+  "gc.umkreisernte": {
+    "title": "Sklizeň v okruhu (mod)",
+    "short": "Sklidí rostliny a vše sebratelné stejného druhu kolem tebe najednou.",
+    "body": "Mod přidává [[gc.umkreisernte.massharvest|sklizeň v okruhu]]: podržení E nasbírá kolem tebe více věcí stejného druhu. Patří do balíčku **GC Client** ([[gc.kern.stufe|úroveň]] 3 „Vanilla+“) a běží jen u tebe; pokud server povoluje jen nižší úroveň, je tam vypnutý.\n\nPoloměr, množství na krok a to, co se zahrne, se nastavují v [[gc.option|nabídce GC Option]]; celý mod lze vypnout na kartě [[gc.modswitch|Mody]]."
+  },
+  "gc.umkreisernte.massharvest": {
+    "title": "Sklizeň v okruhu",
+    "short": "Podržení E nad něčím sebratelným nasbírá kolem více věcí stejného druhu.",
+    "body": "Pokud podržíš E nad rostlinou nebo něčím jiným sebratelným, každý krok sklizně (každých 0,2 s) vezme navíc až {gc_umkreisernte_massharvest_max} stejných objektů v okruhu {gc_umkreisernte_massharvest_radius}. Počítá se vždy jen stejný druh: E na zlatě nasbírá jen zlato, E na ječmeni jen ječmen.\n\nPlodiny fungují vždy, [[gc.umkreisernte.massharvest_all|vše ostatní sebratelné]] jen tehdy, je-li to zapnuto. Dokud je zapnuto **Jen při podržení**, sklidí jediný stisk E jen jeden objekt jako ve Vanille."
+  },
+  "gc.umkreisernte.massharvest_all": {
+    "title": "Vše sebratelné",
+    "short": "Nejen plodiny: také keře, divoké rostliny, houby, kameny, větve, poklady a předměty na zemi.",
+    "body": "Zapnuto: [[gc.umkreisernte.massharvest|sklizeň v okruhu]] vezme všechno, co lze sebrat klávesou E, včetně pazourku, kořisti v táborech a předmětů na zemi, které Valheim při podržení E jinak nesbírá. Vypnuto: jen plodiny, tedy to, co roste z vysazených semen. Počítá se vždy jen druh, na který míříš."
+  }
+}

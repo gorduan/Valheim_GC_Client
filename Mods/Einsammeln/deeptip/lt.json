@@ -1,0 +1,16 @@
+{
+  "$locale": "lt",
+  "gc.einsammeln": {
+    "title": "Surinkimas į transporto priemonę (modifikacija)",
+    "short": "Tai, ką pakeliate, tiesiai įdeda į traukiamą vežimą arba jūsų laivą.",
+    "body": "Modifikacija prideda [[gc.einsammeln.cartcollect|surinkimą į transporto priemones]]: tai, ką pakeliate, patenka į netoliese esantį vežimą ar laivą, kuriame jau yra tos pačios medžiagos. Ji priklauso paketui **GC Client** ([[gc.kern.stufe|lygis]] 3 „Vanilla+“) ir veikia tik pas jus; jei serveris leidžia tik žemesnį lygį, ten ji išjungta.\n\nPaieškos spindulį, laivus, vežimus tik traukiant ir pauzės klavišą nustatote [[gc.option|GC Option meniu]]; visą modifikaciją galima išjungti skirtuke [[gc.modswitch|Mods]]."
+  },
+  "gc.einsammeln.cartcollect": {
+    "title": "Surinkimas į transporto priemones",
+    "short": "Pakelta medžiaga patenka į netoliese esantį vežimą ar laivą, kuriame jau yra tos pačios medžiagos.",
+    "body": "Kai ką nors pakeliate, su E arba automatiškai, modifikacija {gc_einsammeln_cartcollect_range} spinduliu ieško artimiausios transporto priemonės su laisva vieta, kurioje pagal numatymą jau yra tos pačios medžiagos: mediena prie medienos, akmuo prie akmens. Pranešime nurodomas kiekis ir transporto priemonė.\n\nTinka tik transporto priemonės, kurias jūsų žaidimas šiuo metu valdo, pavyzdžiui, traukiamas vežimas ar valdomas laivas. Atidarytos ir automatizavimui užrakintos talpyklos praleidžiamos, taip pat svetimos transporto priemonės pagal Guilds_Vehicle. Įranga, užduočių daiktai ir daiktai su papildomais duomenimis visada patenka į inventorių.",
+    "aliases": [
+      "surinkimas į transporto priemonę"
+    ]
+  }
+}

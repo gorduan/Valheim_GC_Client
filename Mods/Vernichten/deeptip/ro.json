@@ -1,0 +1,13 @@
+{
+  "$locale": "ro",
+  "gc.vernichten": {
+    "title": "Coș de gunoi",
+    "short": "Distruge obiecte cu un buton de la inventar sau cu o tastă, după o confirmare.",
+    "body": "Modul adaugă la inventar un buton pentru [[gc.vernichten.trash|distrugerea obiectelor]] și o tastă pentru asta; obiectele echipate și cele blocate sunt protejate. Face parte din pachetul **GC Client** ([[gc.kern.stufe|nivel]] 2 „Vanilla”) și funcționează doar la tine; dacă un server permite doar un nivel mai mic, acolo este oprit.\n\nConfirmarea, butonul și tasta se setează în [[gc.option|meniul GC Option]]; întregul mod poate fi oprit din fila [[gc.modswitch|Mods]]."
+  },
+  "gc.vernichten.trash": {
+    "title": "Distruge obiecte",
+    "short": "Buton „Distruge” la inventar și o tastă peste un obiect; niciodată obiecte echipate sau blocate.",
+    "body": "Ridică un obiect cu mouse-ul și apasă butonul „Distruge” de la inventar, sau arată spre un obiect din inventar ori dintr-un cufăr deschis și apasă tasta (implicit Delete, acum {gc_vernichten_trash_key}). Butonul distruge cantitatea pe care ai ridicat-o, tasta întregul teanc.\n\nImplicit mai întâi apare o confirmare, fiindcă obiectele distruse dispar pentru totdeauna. Dezechipează mai întâi obiectele echipate; obiectele blocate nu pot fi distruse niciodată."
+  }
+}

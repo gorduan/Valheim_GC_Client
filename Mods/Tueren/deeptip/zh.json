@@ -1,0 +1,35 @@
+{
+  "$locale": "zh",
+  "gc.tueren": {
+    "title": "自动门（模组）",
+    "short": "门在你面前自动打开，在你身后自动关闭；有危险时不会自动打开任何门。",
+    "body": "该模组添加了[[gc.tueren.autodoor|自动门]]：你走近时门会打开，你走过后在你身后关闭，[[gc.tueren.danger|危险]]时除外。它属于**GC Client**包（[[gc.kern.stufe|等级]]3“原版+”），只在你这一端运行；如果服务器只允许更低的等级，它在那里就是关闭的。\n\n距离、危险时的规则以及一个用于暂停的按键都在[[gc.option|GC Option菜单]]中设置；整个模组可以在[[gc.modswitch|模组]]标签页中关闭。",
+    "see": [
+      "gc.tueren.autodoor_enemy",
+      "gc.tueren.autodoor_danger"
+    ]
+  },
+  "gc.tueren.autodoor": {
+    "title": "自动门",
+    "short": "门在你靠近时打开，在你身后关闭，危险时除外。",
+    "body": "当你与门的距离小于{gc_tueren_autodoor_open}时，门会打开；当所有玩家都离得比{gc_tueren_autodoor_close}更远时，模组会再次将其关闭，但只会关闭它自己打开的门。门的打开方式和手动打开一样，因此所有人看到的状态都相同。\n\n在[[gc.tueren.danger|危险]]时不会自动打开任何门。需要钥匙的门（例如地穴中的）、无法关闭的门以及他人守护石范围内的门，它从不操作。在传送、死亡和退出登录之前，它会关闭自己打开的门。",
+    "aliases": [
+      "自动门"
+    ]
+  },
+  "gc.tueren.danger": {
+    "title": "危险（门）",
+    "short": "附近有敌人被惊动或正在发生袭击：此时没有门会自动打开。",
+    "body": "只要[[gc.tueren.autodoor_enemy|敌人距离]]内有敌对生物处于警觉或被激怒状态，以及在你附近发生袭击期间（如果开启了**袭击时暂停**），就存在危险。此时[[gc.tueren.autodoor|自动门]]不会打开任何门。开启[[gc.tueren.autodoor_danger|危险时关闭]]后，由模组打开的门还会在门口没人时立即关闭。"
+  },
+  "gc.tueren.autodoor_enemy": {
+    "title": "敌人距离",
+    "short": "在这个范围内有被惊动的敌人时，不会自动操作。",
+    "body": "当前为{gc_tueren_autodoor_enemy}。只有处于警觉或被激怒状态的敌对生物才算数；驯养的动物以及只会逃跑的动物（例如鹿和野兔）永远不算。设为0会关闭对敌人的检查；如果开启了**袭击时暂停**，袭击仍然算数。"
+  },
+  "gc.tueren.autodoor_danger": {
+    "title": "危险时关闭",
+    "short": "危险时，由模组打开的门会在门口没人时立即关闭。",
+    "body": "与门的距离小于1.2米的人就站在门口，对他来说门会保持敞开。你手动打开的门保持原状。关闭：[[gc.tueren.danger|危险]]时虽然不会再打开任何门，但已打开的门要等所有人都离得比{gc_tueren_autodoor_close}更远后才会关闭。"
+  }
+}

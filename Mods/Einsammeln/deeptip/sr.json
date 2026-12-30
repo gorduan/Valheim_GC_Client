@@ -1,0 +1,16 @@
+{
+  "$locale": "sr",
+  "gc.einsammeln": {
+    "title": "Skupljanje u vozilo (mod)",
+    "short": "Ono što pokupiš stavlja direktno u kola koja vučeš ili u tvoj brod.",
+    "body": "Mod dodaje [[gc.einsammeln.cartcollect|skupljanje u vozila]]: ono što pokupiš ide u obližnja kola ili brod koji već nosi isti materijal. Pripada paketu **GC Client** ([[gc.kern.stufe|nivo]] 3 „Vanilla+“) i radi samo kod tebe; ako server dozvoljava samo niži nivo, tamo je isključen.\n\nPolumer pretrage, brodove, kola samo dok ih vučeš i taster za pauzu podešavaš u [[gc.option|meniju GC Option]]; ceo mod se može isključiti na kartici [[gc.modswitch|Modovi]]."
+  },
+  "gc.einsammeln.cartcollect": {
+    "title": "Skupljanje u vozila",
+    "short": "Pokupljeni materijal ide u obližnja kola ili brod koji već drži isti materijal.",
+    "body": "Kad nešto pokupiš, sa E ili automatski, mod u krugu od {gc_einsammeln_cartcollect_range} traži najbliže vozilo sa slobodnim mestom koje podrazumevano već sadrži isti materijal: drvo u drvo, kamen u kamen. Poruka navodi količinu i vozilo.\n\nU obzir dolaze samo vozila kojima tvoja igra trenutno upravlja, poput kola koja vučeš ili broda koji kormilariš. Otvoreni kontejneri, kontejneri zaključani za automatiku i tuđa vozila pod Guilds_Vehicle izostavljaju se. Oprema, predmeti za zadatke i predmeti sa dodatnim podacima uvek idu u tvoj inventar.",
+    "aliases": [
+      "skupljanje u vozilo"
+    ]
+  }
+}

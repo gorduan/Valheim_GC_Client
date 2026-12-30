@@ -1,0 +1,21 @@
+{
+  "$locale": "es",
+  "gc.traglimit": {
+    "title": "Límite de carga (mod)",
+    "short": "Al coger objetos y con Ctrl+clic en cofres, solo coges lo que aún puedes cargar.",
+    "body": "El mod añade el [[gc.traglimit.carrylimit|límite de carga]]: de una pila solo coges lo que aún puedes cargar, y el resto se queda donde está. Pertenece al paquete **GC Client** ([[gc.kern.stufe|nivel]] 2 “Vanilla”) y solo se ejecuta en tu lado; si un servidor solo permite un nivel inferior, allí está desactivado.\n\n[[gc.traglimit.carrylimit_mode|Cuándo se aplica]] se ajusta en el [[gc.option|menú GC Option]]; el mod entero se puede desactivar en la pestaña [[gc.modswitch|Mods]]."
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "Límite de carga",
+    "short": "De una pila solo coges lo que aún puedes cargar; el resto se queda donde está.",
+    "body": "En vanilla, E siempre recoge la pila entera, aunque después tengas [[valheim.status.encumbered|sobrecarga]]. Con el límite de carga, solo la parte que aún cabe dentro de tu [[valheim.stat.carryweight|capacidad de carga]] pasa a tu inventario; un mensaje indica el resto que se queda.\n\nEn el suelo se aplica según el [[gc.traglimit.carrylimit_mode|modo]], de forma predeterminada con Mayús+E. En los cofres, Ctrl+clic izquierdo coge, si está activado, solo lo que puedes cargar y deja el resto en el cofre. En los modos Alternar y Siempre, el recogido automático también puede coger pilas parciales en lugar de dejar las pilas demasiado pesadas.",
+    "aliases": [
+      "Límite de carga"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "Cuándo está activo",
+    "short": "Mantener, Alternar o Siempre: cuándo se aplica el límite de carga al coger objetos.",
+    "body": "- **Mantener** (predeterminado): solo mientras se mantiene pulsada la tecla, ahora {gc_traglimit_carrylimit_key}; con Mayús, es decir, Mayús+E.\n- **Alternar:** la tecla activa y desactiva el [[gc.traglimit.carrylimit|límite de carga]], pero solo con el inventario abierto, porque Mayús también es correr.\n- **Siempre:** cada recogida respeta el límite de carga.\n\nCtrl+clic izquierdo en cofres funciona en todos los modos. Las pilas parciales del recogido automático solo se dan en los modos Alternar y Siempre; de lo contrario, cada carrera con Mayús recogería pilas parciales."
+  }
+}

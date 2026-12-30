@@ -1,0 +1,16 @@
+{
+  "$locale": "zh-tw",
+  "gc.dungeonkarte": {
+    "title": "地下城地圖（模組）",
+    "short": "供地下城使用的地圖，角落有小地圖，按地圖鍵則顯示大地圖。",
+    "body": "此模組新增[[gc.dungeonkarte.dungeonmap|地下城地圖]]，會繪製你在地下城中進入的每個房間；大地圖開啟期間，[[gc.kompass.compass|指南針]]會隱藏。它屬於 **GC Client** 套件（[[gc.kern.stufe|等級]] 3「原版+」），只在你這端運作；若伺服器只允許較低的等級，則在該伺服器上會停用。\n\n小地圖的大小與比例可在 [[gc.option|GC Option 選單]]中設定；整個模組可在[[gc.modswitch|模組]]分頁中關閉。"
+  },
+  "gc.dungeonkarte.dungeonmap": {
+    "title": "地下城地圖",
+    "short": "在地下城內，一張地圖會繪製你進入的每個房間；按地圖鍵可顯示大地圖。",
+    "body": "在墓室、沉沒地下室、洞穴與礦坑中，每個房間只要你一進入就算已探索，並連同通道出現在地圖上；其他樓層則顯得淡淡的。小地圖位於右上角，大小為 {gc_dungeonkarte_dungeonmap_size}，比例為每公尺 {gc_dungeonkarte_dungeonmap_zoom} 像素；地圖鍵（M）會顯示大地圖，按 Esc 可關閉。\n\n已探索的房間會儲存在角色上，依世界與地下城分開。你也可以讓此模組在地下城中隱藏一般的小地圖，因為它在那裡只會顯示地表。在沒有地圖的世界中，也沒有地下城地圖。",
+    "aliases": [
+      "地下城地圖"
+    ]
+  }
+}

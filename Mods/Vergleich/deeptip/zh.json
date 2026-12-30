@@ -1,0 +1,29 @@
+{
+  "$locale": "zh",
+  "gc.vergleich": {
+    "title": "装备对比（模组）",
+    "short": "在提示框旁边显示你当前穿戴的东西，以及装备该物品后会有什么变化。",
+    "body": "该模组添加了[[gc.vergleich.compare|装备对比]]：当你指向装备时，旁边会出现一个框，显示你穿戴的东西，以及装备它之后会有什么变化。它属于**GC Client**包（[[gc.kern.stufe|等级]]1“极原版”），只改变显示效果，只在你这一端运行，因此在任何服务器上都有效。\n\n在[[gc.option|GC Option菜单]]中，你主要设置[[gc.vergleich.compare_mode|对比何时出现]]；整个模组可以在[[gc.modswitch|模组]]标签页中关闭。",
+    "see": [
+      "gc.vergleich.values"
+    ]
+  },
+  "gc.vergleich.compare": {
+    "title": "装备对比",
+    "short": "提示框旁的“已装备”框：装备后会被替换的东西，增益为绿色，损失为红色。",
+    "body": "当你在物品栏、宝箱或商人处指向武器、盾牌、衣物、饰品或弹药时，提示框旁边会出现一个“已装备”框，显示装备它之后会被替换的东西。顶部是[[gc.vergleich.values|差异]]，增益为绿色，损失为红色，如果你愿意，下方还会显示被替换物品的完整提示框。\n\n对比的是装备前后的整套装备，按Valheim的规则：双手武器与单手武器加盾牌合在一起相比，收起的武器视为已装备。如果该物品不会替换任何东西，就不会出现这个框。[[gc.vergleich.compare_mode|何时出现]]由你自己设置。",
+    "aliases": [
+      "装备对比"
+    ]
+  },
+  "gc.vergleich.values": {
+    "title": "对比的数值",
+    "short": "“已装备”框会对比的内容：护甲、伤害、格挡、修正、重量、套装和效果。",
+    "body": "该框只列出装备该物品后会发生变化的数值：\n- [[valheim.combat.armor|护甲]]以及对每种[[valheim.damage.overview|伤害类型]]的抗性\n- 每种类型的伤害，多项变化时也包括总计；另外还有[[valheim.stat.stamina|耐力]]、[[valheim.stat.eitr|埃达之能]]和[[valheim.stat.health|健康]]的消耗、[[valheim.combat.knockback|击退]]和[[valheim.combat.backstab|背刺]]\n- [[valheim.combat.blockpower|格挡护甲]]、[[valheim.combat.blockforce|反弹值]]和[[valheim.combat.parrybonus|招架奖励]]\n- [[valheim.item.movement|移动速度]]以及装备的其他修正，例如耐力消耗，还有埃达之能恢复\n- 重量和[[valheim.item.durability|耐久力]]\n- [[valheim.item.seteffect|套装效果]]以及获得或失去的效果\n\n一切都按游戏中的方式计算。装有EpicLoot时，魔法属性也会计入，而在该框显示期间，EpicLoot自带的对比（左Ctrl）会被跳过。"
+  },
+  "gc.vergleich.compare_mode": {
+    "title": "何时显示",
+    "short": "装备对比是始终出现、仅在按住按键时出现，还是用按键开启和关闭。",
+    "body": "- **始终**（默认）：每当你指向合适的物品时。\n- **按住：**只在你按住按键时出现，当前为{gc_vergleich_compare_key}。\n- **切换：**按键可开启和关闭[[gc.vergleich.compare|对比]]，并有提示消息告诉你当前状态。\n\n只有在物品栏或商人窗口打开时才能切换，因为Shift同时也是奔跑键。"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$locale": "lv",
+  "gc.vernichten": {
+    "title": "Iznīcināšana",
+    "short": "Iznīcina mantas ar pogu inventārā vai taustiņu, pēc apstiprinājuma.",
+    "body": "Modifikācija pievieno inventārā pogu mantu [[gc.vernichten.trash|iznīcināšanai]] un taustiņu tai; uzvilktās un fiksētās mantas ir aizsargātas. Tā pieder pie pakotnes **GC Client** ([[gc.kern.stufe|pakāpe]] 2 “Vanilla”) un darbojas tikai tavā pusē; ja serveris atļauj tikai zemāku pakāpi, tur tā ir atslēgta.\n\nApstiprinājumu, pogu un taustiņu iestata [[gc.option|izvēlnē GC Option]]; visu modifikāciju var atslēgt cilnē [[gc.modswitch|Mods]]."
+  },
+  "gc.vernichten.trash": {
+    "title": "Iznīcināt mantas",
+    "short": "Poga “Iznīcināt” inventārā un taustiņš virs mantas; uzvilktās un fiksētās mantas nekad.",
+    "body": "Paņem mantu ar peli un noklikšķini uz pogas “Iznīcināt” inventārā, vai norādi uz mantu inventārā vai atvērtā kastē un nospied taustiņu (pēc noklusējuma Delete, pašlaik {gc_vernichten_trash_key}). Poga iznīcina paņemto daudzumu, taustiņš — visu kaudzi.\n\nPēc noklusējuma vispirms parādās apstiprinājums, jo iznīcinātās mantas ir zudušas uz visiem laikiem. Uzvilktās mantas vispirms novelc; fiksētās mantas nekad nevar iznīcināt."
+  }
+}

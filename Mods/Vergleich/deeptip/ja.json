@@ -1,0 +1,29 @@
+{
+  "$locale": "ja",
+  "gc.vergleich": {
+    "title": "装備比較（Mod）",
+    "short": "ツールチップの横に、現在身に着けているものと、アイテムを装備したときの変化を表示します。",
+    "body": "このModは[[gc.vergleich.compare|装備比較]]を追加します。装備にカーソルを合わせると、その横のボックスに、現在身に着けているものと、装備した場合の変化が表示されます。**GC Client**パッケージ（[[gc.kern.stufe|レベル]]1「ほぼバニラ」）に含まれ、表示を変更するだけで、自分の側でのみ動作するため、どのサーバーでも使えます。\n\n[[gc.option|GC Optionメニュー]]では主に[[gc.vergleich.compare_mode|比較を表示する条件]]を設定します。Mod全体は[[gc.modswitch|Mod]]タブでオフにできます。",
+    "see": [
+      "gc.vergleich.values"
+    ]
+  },
+  "gc.vergleich.compare": {
+    "title": "装備比較",
+    "short": "ツールチップの横の「装備中」ボックス：装備すると置き換わるもの、増加は緑、減少は赤で表示します。",
+    "body": "インベントリ、チェスト、商人のところで、武器、盾、衣類、装飾品、弾薬にカーソルを合わせると、ツールチップの横に「装備中」ボックスが表示され、装備すると置き換わるものがわかります。上部には[[gc.vergleich.values|違い]]が、増加は緑、減少は赤で表示され、その下に、お好みで置き換わるアイテムの完全なツールチップも表示されます。\n\n装備全体の前後が、Valheimのルールに従って比較されます。両手武器は、片手武器と盾の合計と比較され、しまってある武器も装備中として扱われます。アイテムが何も置き換えない場合、ボックスは表示されません。[[gc.vergleich.compare_mode|表示される条件]]は自分で設定できます。",
+    "aliases": [
+      "装備比較"
+    ]
+  },
+  "gc.vergleich.values": {
+    "title": "比較される能力値",
+    "short": "「装備中」ボックスが比較するもの：アーマー、ダメージ、ブロック、補正値、重量、セット、効果。",
+    "body": "ボックスには、アイテムを装備すると変化する値だけが表示されます。\n- [[valheim.combat.armor|アーマー]]と各[[valheim.damage.overview|ダメージの種類]]に対する耐性\n- 種類ごとのダメージ（複数変わる場合は合計も）、さらに[[valheim.stat.stamina|スタミナ]]、[[valheim.stat.eitr|エイトル]]、[[valheim.stat.health|体力]]のコスト、[[valheim.combat.knockback|ノックバック]]、[[valheim.combat.backstab|暗殺]]\n- [[valheim.combat.blockpower|ブロックアーマー]]、[[valheim.combat.blockforce|ブロック力]]、[[valheim.combat.parrybonus|受け流しボーナス]]\n- [[valheim.item.movement|移動速度]]と、スタミナ消費などその他の装備補正値、さらにエイトル回復\n- 重量と[[valheim.item.durability|耐久度]]\n- [[valheim.item.seteffect|セット効果]]と、新たに得られる、または失われる効果\n\nすべてゲーム内と同じように計算されます。EpicLootがある場合は魔法も計算に含まれ、ボックスが表示されている間は、EpicLoot独自の比較（左Ctrl）は行われません。"
+  },
+  "gc.vergleich.compare_mode": {
+    "title": "表示する条件",
+    "short": "装備比較を常に表示するか、キーを押している間だけ表示するか、キーでオンとオフを切り替えるか。",
+    "body": "- **常に**（初期値）：対象のアイテムにカーソルを合わせるたびに表示します。\n- **長押し：**キーを押している間のみ表示します。現在は{gc_vergleich_compare_key}です。\n- **切り替え：**キーで[[gc.vergleich.compare|比較]]のオンとオフを切り替え、メッセージで状態が表示されます。\n\n切り替えられるのは、インベントリまたは商人を開いている間だけです。Shiftは走るのにも使われるためです。"
+  }
+}

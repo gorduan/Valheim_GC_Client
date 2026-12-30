@@ -1,0 +1,16 @@
+{
+  "$locale": "ro",
+  "gc.einsammeln": {
+    "title": "Colectare în vehicul (mod)",
+    "short": "Pune ce aduni direct în căruța pe care o tragi sau în nava ta.",
+    "body": "Modul adaugă [[gc.einsammeln.cartcollect|colectarea în vehicule]]: ce aduni ajunge într-o căruță sau navă din apropiere care transportă deja același material. Face parte din pachetul **GC Client** ([[gc.kern.stufe|nivel]] 3 „Vanilla+”) și funcționează doar la tine; dacă un server permite doar un nivel mai mic, acolo este oprit.\n\nRaza de căutare, navele, căruțele doar în timp ce le tragi și o tastă pentru pauză se setează în [[gc.option|meniul GC Option]]; întregul mod poate fi oprit din fila [[gc.modswitch|Mods]]."
+  },
+  "gc.einsammeln.cartcollect": {
+    "title": "Colectare în vehicule",
+    "short": "Materialul adunat ajunge într-o căruță sau navă din apropiere care deține deja același material.",
+    "body": "Când aduni ceva, cu E sau automat, modul caută în raza de {gc_einsammeln_cartcollect_range} cel mai apropiat vehicul cu loc liber care, implicit, deține deja același material: lemn la lemn, piatră la piatră. Un mesaj indică cantitatea și vehiculul.\n\nContează doar vehiculele pe care jocul tău le gestionează în acel moment, cum sunt căruța pe care o tragi sau nava pe care o conduci. Containerele deschise, containerele blocate pentru automatizare și vehiculele altor jucători din Guilds_Vehicle sunt excluse. Echipamentul, obiectele de misiune și obiectele cu date suplimentare ajung mereu în inventarul tău.",
+    "aliases": [
+      "Colectare în căruță"
+    ]
+  }
+}

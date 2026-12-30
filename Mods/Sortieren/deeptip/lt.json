@@ -1,0 +1,21 @@
+{
+  "$locale": "lt",
+  "gc.sortieren": {
+    "title": "Rūšiavimas (modifikacija)",
+    "short": "Rūšiuoja jūsų inventorių ir atidarytas skrynias mygtuku arba klavišu.",
+    "body": "Modifikacija prideda [[gc.sortieren.sort|rūšiavimo]] mygtukus prie inventoriaus ir skrynių; užfiksuoti daiktai ir greitoji juosta lieka savo vietose. Ji priklauso paketui **GC Client** ([[gc.kern.stufe|lygis]] 2 „Vanilla“) ir veikia tik pas jus; jei serveris leidžia tik žemesnį lygį, ten ji išjungta.\n\nEilės tvarką, greitąją juostą, krūvas ir klavišus nustatote [[gc.option|GC Option meniu]]; visą modifikaciją galima išjungti skirtuke [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.sortieren.sort_mode"
+    ]
+  },
+  "gc.sortieren.sort": {
+    "title": "Rūšiuoti",
+    "short": "Mygtukai „Rūšiuoti“ inventoriui ir skrynioms; greitoji juosta ir užfiksuoti daiktai lieka vietoje.",
+    "body": "Jūsų inventorius ir kiekviena atidaryta skrynia gauna mygtuką „Rūšiuoti“, o pageidaujant ir po klavišą kiekvienam. [[gc.sortieren.sort_mode|Tvarką]] galima pasirinkti; pageidaujant nepilnos vienodų daiktų krūvos sujungiamos į pilnas krūvas.\n\nUžfiksuoti daiktai išlaiko savo vietą, o inventoriuje pageidaujant ir greitoji juosta (viršutinė eilė). Daiktai su papildomais duomenimis, pavyzdžiui, EpicLoot magija, niekada nesujungiami. Jei rezultatas tiksliai nesutampa, viskas lieka kaip buvo."
+  },
+  "gc.sortieren.sort_mode": {
+    "title": "Rūšiuoti pagal",
+    "short": "Rūšiavimo tvarka: kategorija, vardas, svoris arba vertė.",
+    "body": "- **Kategorija** (numatyta): ginklai, skydai, įrankiai ir deglai, tada šarvai, papuošalai, šaudmenys, vartojami daiktai, žuvis, medžiagos, trofėjai ir visa kita; kategorijos viduje pagal vardą ir kokybę.\n- **Vardas:** abėcėlės tvarka jūsų kalba, pirmiausia aukštesnė kokybė.\n- **Svoris:** pirmiausia sunkiausios krūvos (svoris padaugintas iš kiekio).\n- **Vertė:** pirmiausia vertingiausios krūvos (vertė padauginta iš kiekio).\n\nVienodo svorio ar vienodos vertės krūvos išdėstomos pagal vardą."
+  }
+}

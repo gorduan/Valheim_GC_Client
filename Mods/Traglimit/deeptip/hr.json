@@ -1,0 +1,21 @@
+{
+  "$locale": "hr",
+  "gc.traglimit": {
+    "title": "Ograničenje nošenja (mod)",
+    "short": "Pri podizanju i uz Ctrl+klik u škrinjama uzima samo onoliko koliko još možeš nositi.",
+    "body": "Mod dodaje [[gc.traglimit.carrylimit|ograničenje nošenja]]: iz hrpe uzimaš samo onoliko koliko još možeš nositi, a ostatak ostaje gdje jest. Pripada paketu **GC Client** ([[gc.kern.stufe|nivo]] 2 „Vanilla“) i radi samo kod tebe; ako poslužitelj dopušta samo niži nivo, tamo je isključen.\n\n[[gc.traglimit.carrylimit_mode|Kada djeluje]] postavljaš u [[gc.option|izborniku GC Option]]; cijeli mod može se isključiti na kartici [[gc.modswitch|Modovi]]."
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "Ograničenje nošenja",
+    "short": "Iz hrpe uzima samo onoliko koliko još možeš nositi; ostatak ostaje gdje jest.",
+    "body": "Vanilla s E uvijek podiže cijelu hrpu, čak i ako nakon toga postaneš [[valheim.status.encumbered|opterećen]]. Uz ograničenje nošenja u ruksak ide samo dio koji još stane pod tvoju [[valheim.stat.carryweight|nosivost]]; poruka navodi ostatak koji ostaje.\n\nNa tlu djeluje ovisno o [[gc.traglimit.carrylimit_mode|načinu]], zadano s Shift+E. U škrinjama Ctrl+lijevi klik po želji uzima samo onoliko koliko možeš nositi, a ostatak ostaje u škrinji. U načinima Preklopi i Uvijek automatsko podizanje po želji može uzeti i djelomične hrpe umjesto da ostavlja preteške hrpe.",
+    "aliases": [
+      "Ograničenje nošenja"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "Kada je aktivno",
+    "short": "Drži, Preklopi ili Uvijek: kada ograničenje nošenja djeluje pri podizanju.",
+    "body": "- **Drži** (zadano): samo dok je tipka pritisnuta, trenutno {gc_traglimit_carrylimit_key}; sa Shiftom dakle Shift+E.\n- **Preklopi:** tipka uključuje i isključuje [[gc.traglimit.carrylimit|ograničenje nošenja]], ali samo dok je ruksak otvoren, jer je Shift inače i sprint.\n- **Uvijek:** svako podizanje poštuje ograničenje nošenja.\n\nCtrl+lijevi klik u škrinjama radi u svakom načinu. Djelomične hrpe pri automatskom podizanju postoje samo u načinima Preklopi i Uvijek, inače bi svako trčanje sa Shiftom podizalo djelomične hrpe."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$locale": "lv",
+  "gc.vergleich": {
+    "title": "Ekipējuma salīdzinājums (modifikācija)",
+    "short": "Blakus norādei rāda, ko tu valkā un kas mainās, ja uzvelc šo mantu.",
+    "body": "Modifikācija pievieno [[gc.vergleich.compare|ekipējuma salīdzinājumu]]: kad tu norādi uz ekipējumu, blakus esošā rūtiņa rāda, ko tu valkā un kas mainās, ja to uzvelc. Tā pieder pie pakotnes **GC Client** ([[gc.kern.stufe|pakāpe]] 1 “Very vanilla”), maina tikai attēlojumu, darbojas tikai tavā pusē un tāpēc der katrā serverī.\n\n[[gc.option|Izvēlnē GC Option]] galvenokārt iestata, [[gc.vergleich.compare_mode|kad salīdzinājums parādās]]; visu modifikāciju var atslēgt cilnē [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.vergleich.values"
+    ]
+  },
+  "gc.vergleich.compare": {
+    "title": "Ekipējuma salīdzinājums",
+    "short": "Rūtiņa “Uzvilkts” blakus norādei: ko uzvilkšana aizstātu, ieguvumi zaļā, zaudējumi sarkanā krāsā.",
+    "body": "Kad inventārā, kastē vai pie tirgotāja norādi uz ieroci, vairogu, apģērbu, rotaslietu vai munīciju, blakus norādei parādās rūtiņa “Uzvilkts” ar to, ko uzvilkšana aizstātu. Augšā ir [[gc.vergleich.values|atšķirības]], ieguvumi zaļā un zaudējumi sarkanā krāsā, bet zem tām, ja vēlies, aizstātās mantas pilnā norāde.\n\nTiek salīdzināts viss ekipējums pirms un pēc pēc Valheim noteikumiem: divroku ierocis tiek salīdzināts ar vienrokas ieroci un vairogu kopā, un paslēptie ieroči skaitās uzvilkti. Ja manta neko neaizstāj, rūtiņas nav. [[gc.vergleich.compare_mode|Kad tā parādās]], iestata pats.",
+    "aliases": [
+      "Ekipējuma salīdzinājums"
+    ]
+  },
+  "gc.vergleich.values": {
+    "title": "Salīdzinātās vērtības",
+    "short": "Ko rūtiņa “Uzvilkts” salīdzina: bruņas, bojājumu, atvairīšanu, modifikatorus, svaru, komplektus un efektus.",
+    "body": "Rūtiņa min tikai vērtības, kas mainās, uzvelkot mantu:\n- [[valheim.combat.armor|bruņas]] un izturība pret katru [[valheim.damage.overview|bojājuma veidu]]\n- bojājums katram veidam, ja mainās vairāki, arī kopsumma; kā arī [[valheim.stat.stamina|izturības]], [[valheim.stat.eitr|Eitr]] un [[valheim.stat.health|dzīvību]] izmaksas, [[valheim.combat.knockback|grūdiens]] un [[valheim.combat.backstab|trieciens mugurā]]\n- [[valheim.combat.blockpower|atvairīšanas bruņas]], [[valheim.combat.blockforce|atvairīšanas spēks]] un [[valheim.combat.parrybonus|atsišanas bonuss]]\n- [[valheim.item.movement|kustības ātrums]] un citi ekipējuma modifikatori, piemēram, izturības patēriņš, kā arī Eitr atjaunošanās\n- svars un [[valheim.item.durability|izturība]]\n- [[valheim.item.seteffect|komplekta efekti]] un efekti, kas parādās vai pazūd\n\nViss tiek rēķināts kā spēlē. Ar EpicLoot tiek ņemta vērā arī maģija, un EpicLoot paša salīdzinājums (kreisais Ctrl) tiek izlaists, kamēr rūtiņa ir redzama."
+  },
+  "gc.vergleich.compare_mode": {
+    "title": "Kad rādīt",
+    "short": "Vai ekipējuma salīdzinājums parādās vienmēr, tikai turot taustiņu vai tiek ieslēgts un atslēgts ar taustiņu.",
+    "body": "- **Vienmēr** (noklusējums): katru reizi, norādot uz piemērotu mantu.\n- **Turēt:** tikai kamēr tur taustiņu nospiestu, pašlaik {gc_vergleich_compare_key}.\n- **Pārslēgt:** taustiņš ieslēdz un atslēdz [[gc.vergleich.compare|salīdzinājumu]], un ziņojums norāda tā stāvokli.\n\nPārslēgt var tikai ar atvērtu inventāru vai tirgotāju, jo Shift ir arī sprints."
+  }
+}

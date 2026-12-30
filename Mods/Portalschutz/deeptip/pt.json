@@ -1,0 +1,35 @@
+{
+  "$locale": "pt",
+  "gc.portalschutz": {
+    "title": "Proteção de portais",
+    "short": "Pergunta antes de mudar o nome de um portal e memoriza o nome anterior.",
+    "body": "A mod acrescenta a [[gc.portalschutz.portalguard|proteção do nome do portal]]: uma confirmação antes de mudar o nome, nenhuma ligação cortada por nomes inalterados e um [[gc.portalschutz.previous|nome anterior]] para restaurar. Pertence ao pacote **GC Client** ([[gc.kern.stufe|nível]] 1 “Muito vanilla”), funciona apenas do teu lado e vale em qualquer servidor.\n\nDefine-a no [[gc.option|menu GC Option]]; a mod inteira pode ser desativada no separador [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.portalschutz.portalguard_confirm",
+      "gc.portalschutz.portalguard_key"
+    ]
+  },
+  "gc.portalschutz.portalguard": {
+    "title": "Proteção do nome do portal",
+    "short": "Confirmação antes de cada mudança de nome de um portal; confirmar um nome inalterado já não corta a ligação.",
+    "body": "Em Valheim, basta confirmar a caixa de diálogo de mudança de nome com um nome inalterado para cortar a ligação, e um E e Enter acidentais substituem o nome. Com a proteção, uma confirmação inalterada não faz nada, e surge uma [[gc.portalschutz.portalguard_confirm|confirmação]] antes de cada mudança de nome real de um portal com nome. Os nomes vazios continuam permitidos como no vanilla, pois também os portais sem nome se ligam.\n\nO portal memoriza o seu [[gc.portalschutz.previous|nome anterior]]; a [[gc.portalschutz.portalguard_key|tecla]] traz-o de volta."
+  },
+  "gc.portalschutz.previous": {
+    "title": "Nome anterior",
+    "short": "O nome que um portal tinha antes da última mudança de nome; pode ser restaurado.",
+    "body": "A cada mudança de nome, o portal memoriza o nome antigo, e o texto ao apontar mostra-o. Mantém a [[gc.portalschutz.portalguard_key|tecla]] (atualmente {gc_portalschutz_portalguard_key}) e usa o portal: uma confirmação pergunta se deve voltar a ter esse nome.\n\nCom Guilds_Vehicle, Shift+E no portal abre o seu menu de guilda; o nome antigo recuperas então pela lista de nomes ao mudar o nome.",
+    "aliases": [
+      "Nome anterior"
+    ]
+  },
+  "gc.portalschutz.portalguard_confirm": {
+    "title": "Perguntar antes de mudar o nome",
+    "short": "Confirmação “mudar o nome de X para Y?” antes de um portal com nome receber um novo nome.",
+    "body": "A confirmação avisa que os portais com o nome antigo perdem a sua ligação. Só aparece para portais que já têm nome; um clique na lista da mod Nomes de portais não pergunta. Desligado: mudar o nome sem confirmação, enquanto as confirmações inalteradas continuam a não fazer nada."
+  },
+  "gc.portalschutz.portalguard_key": {
+    "title": "Tecla: restaurar o nome antigo",
+    "short": "Mantém esta tecla e usa o portal: perguntam-te se deve voltar a ter o seu nome anterior.",
+    "body": "Atualmente {gc_portalschutz_portalguard_key} (por predefinição Shift, ou seja, Shift+E). E sozinho continua a abrir a caixa de diálogo de mudança de nome. Se o portal não tiver [[gc.portalschutz.previous|nome anterior]], uma mensagem di-lo; na sentinela de outra pessoa aplica-se como de costume o seu bloqueio."
+  }
+}

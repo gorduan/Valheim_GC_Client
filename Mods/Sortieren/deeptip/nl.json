@@ -1,0 +1,21 @@
+{
+  "$locale": "nl",
+  "gc.sortieren": {
+    "title": "Sorteren",
+    "short": "Sorteert je inventaris en geopende kisten met een knop of een toets.",
+    "body": "De mod voegt knoppen toe om te [[gc.sortieren.sort|sorteren]] in de inventaris en kisten; vergrendelde items en de snelbalk blijven staan waar ze zijn. Hij hoort bij het pakket **GC Client** ([[gc.kern.stufe|level]] 2 “Vanilla”) en draait alleen bij jou; staat een server alleen een lager level toe, dan is hij daar uit.\n\nVolgorde, snelbalk, stapels en toetsen stel je in het [[gc.option|GC Option-menu]] in; de hele mod kun je uitschakelen op het tabblad [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.sortieren.sort_mode"
+    ]
+  },
+  "gc.sortieren.sort": {
+    "title": "Sorteren",
+    "short": "Knoppen “Sorteren” voor inventaris en kisten; snelbalk en vergrendelde items blijven op hun plek.",
+    "body": "Je inventaris en elke geopende kist krijgen een knop “Sorteren”, en als je wilt ook elk een toets. De [[gc.sortieren.sort_mode|volgorde]] is te kiezen; indien ingeschakeld worden aangebroken stapels van gelijke items samengevoegd tot volle stapels.\n\nVergrendelde items houden hun plek, en in de inventaris als je wilt ook de snelbalk (bovenste rij). Items met extra gegevens, zoals EpicLoot-magie, worden nooit samengevoegd. Komt het resultaat niet precies uit, dan blijft alles zoals het was."
+  },
+  "gc.sortieren.sort_mode": {
+    "title": "Sorteren op",
+    "short": "Volgorde bij het sorteren: categorie, naam, gewicht of waarde.",
+    "body": "- **Categorie** (standaard): wapens, schilden, gereedschap en toortsen, daarna harnas, sieraden, munitie, verbruiksgoederen, vis, materialen, trofeeën en al het andere; binnen een categorie op naam en kwaliteit.\n- **Naam:** alfabetisch in jouw taal, hogere kwaliteit eerst.\n- **Gewicht:** zwaarste stapels eerst (gewicht keer aantal).\n- **Waarde:** waardevolste stapels eerst (waarde keer aantal).\n\nStapels van gelijk gewicht of gelijke waarde worden op naam gesorteerd."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$locale": "zh",
+  "gc.kisteleeren": {
+    "title": "清空宝箱",
+    "short": "在宝箱处按Shift+E，不用打开就能取出所有物品。",
+    "body": "该模组添加了[[gc.kisteleeren.quicktake|用Shift+E清空]]功能：按住Shift并使用容器，即可在不打开其窗口的情况下清空它。它属于**GC Client**包（[[gc.kern.stufe|等级]]2“原版”），只在你这一端运行；如果服务器只允许更低的等级，它在那里就是关闭的。\n\n按键在[[gc.option|GC Option菜单]]中设置；整个模组可以在[[gc.modswitch|模组]]标签页中关闭。"
+  },
+  "gc.kisteleeren.quicktake": {
+    "title": "用Shift+E清空宝箱",
+    "short": "按住Shift并使用宝箱、板车或船：不用打开就取走所有物品。",
+    "body": "按住该按键（当前为{gc_kisteleeren_quicktake_key}），再按E使用容器：模组不会打开窗口，而是取出所有能放进你物品栏的东西，并提示一共取走了多少件物品。单按E仍照常打开，按住E则像原版一样放置整堆物品；如果你是奔跑着到达的，宝箱会正常打开。\n\n这里适用与打开时相同的规则，例如守护石和隐私权限。已锁定的物品会留在宝箱里；对于相连宝箱，只会清空你正在看的那一个。"
+  }
+}

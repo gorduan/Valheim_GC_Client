@@ -1,0 +1,35 @@
+{
+  "$locale": "is",
+  "gc.tueren": {
+    "title": "Sjálfvirkar hurðir (mod)",
+    "short": "Hurðir opnast fyrir framan þig og lokast á eftir þér; í hættu opnast ekkert sjálfkrafa.",
+    "body": "Modið bætir við [[gc.tueren.autodoor|sjálfvirkum hurðum]]: hurðir opnast þegar þú kemur og lokast á eftir þér, nema í [[gc.tueren.danger|hættu]]. Það tilheyrir pakkanum **GC Client** ([[gc.kern.stufe|stig]] 3 „Vanilla+“) og keyrir aðeins hjá þér; ef netþjónn leyfir aðeins lægra stig er slökkt á því þar.\n\nFjarlægðir, reglurnar í hættu og lykill til að gera hlé eru stillt í [[gc.option|GC Option valmyndinni]]; hægt er að slökkva á öllu modinu á flipanum [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.tueren.autodoor_enemy",
+      "gc.tueren.autodoor_danger"
+    ]
+  },
+  "gc.tueren.autodoor": {
+    "title": "Sjálfvirkar hurðir",
+    "short": "Hurðir opnast þegar þú kemur nær og lokast á eftir þér, nema í hættu.",
+    "body": "Þegar þú kemst nær hurð en {gc_tueren_autodoor_open} opnast hún; um leið og allir spilarar eru fjær en {gc_tueren_autodoor_close} lokar modið henni aftur, en aðeins hurðum sem það opnaði sjálft. Hurðir eru opnaðar eins og með hendi, svo allir sjá sömu stöðu.\n\nÍ [[gc.tueren.danger|hættu]] opnast ekkert sjálfkrafa. Hurðir með lykli eins og í grafhvelfingum, hurðir sem ekki er hægt að loka og hurðir innan varnarsteins annars eru aldrei notaðar. Áður en þú teleportar, deyrð og skráir þig út lokar modið opnum hurðum sínum.",
+    "aliases": [
+      "sjálfvirkar hurðir"
+    ]
+  },
+  "gc.tueren.danger": {
+    "title": "Hætta (hurðir)",
+    "short": "Óvinur er á varðbergi eða áhlaup er í gangi nálægt þér: þá opnast engin hurð sjálfkrafa.",
+    "body": "Hætta er til staðar meðan óvinveik vera innan [[gc.tueren.autodoor_enemy|óvinafjarlægðarinnar]] er á varðbergi eða æst, og í áhlaupi nálægt þér ef kveikt er á **Hlé í áhlaupum**. Þá opna [[gc.tueren.autodoor|sjálfvirku hurðirnar]] ekkert. Með [[gc.tueren.autodoor_danger|Loka í hættu]] lokast hurðirnar sem modið opnaði líka um leið og enginn stendur í dyragættinni."
+  },
+  "gc.tueren.autodoor_enemy": {
+    "title": "Óvinafjarlægð",
+    "short": "Engin sjálfvirkni meðan óvinur á varðbergi er innan þessa sviðs.",
+    "body": "Núna {gc_tueren_autodoor_enemy}. Aðeins óvinveikar verur sem eru á varðbergi eða æstar teljast; tamin dýr og dýr sem aðeins flýja, eins og dádýr og hérar, gera það aldrei. 0 slekkur á óvinaathuguninni; áhlaup teljast enn ef kveikt er á **Hlé í áhlaupum**."
+  },
+  "gc.tueren.autodoor_danger": {
+    "title": "Loka í hættu",
+    "short": "Í hættu lokast hurðir sem modið opnaði um leið og enginn stendur í dyragættinni.",
+    "body": "Sá sem er nær hurðinni en 1,2 m stendur í dyragættinni, og fyrir hann helst hún opin. Hurðir sem þú opnaðir með hendi haldast eins og þær eru. Slökkt: í [[gc.tueren.danger|hættu]] opnast ekkert lengur, en opnar hurðir lokast aðeins þegar allir eru fjær en {gc_tueren_autodoor_close}."
+  }
+}

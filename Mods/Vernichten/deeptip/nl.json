@@ -1,0 +1,13 @@
+{
+  "$locale": "nl",
+  "gc.vernichten": {
+    "title": "Prullenbak",
+    "short": "Vernietigt items via een knop bij de inventaris of een toets, na een bevestiging.",
+    "body": "De mod voegt een knop toe om [[gc.vernichten.trash|items te vernietigen]] bij de inventaris en een toets ervoor; uitgeruste en vergrendelde items zijn beschermd. Hij hoort bij het pakket **GC Client** ([[gc.kern.stufe|level]] 2 “Vanilla”) en draait alleen bij jou; staat een server alleen een lager level toe, dan is hij daar uit.\n\nBevestiging, knop en toets stel je in het [[gc.option|GC Option-menu]] in; de hele mod kun je uitschakelen op het tabblad [[gc.modswitch|Mods]]."
+  },
+  "gc.vernichten.trash": {
+    "title": "Items vernietigen",
+    "short": "Knop “Vernietigen” bij de inventaris en een toets boven een item; nooit uitgeruste of vergrendelde items.",
+    "body": "Pak een item met de muis op en klik op de knop “Vernietigen” bij de inventaris, of wijs in je inventaris of in een geopende kist naar een item en druk op de toets (standaard Delete, nu {gc_vernichten_trash_key}). De knop vernietigt de hoeveelheid die je hebt opgepakt, de toets de hele stapel.\n\nStandaard komt er eerst een bevestiging, want vernietigde items zijn voorgoed weg. Doe uitgeruste items eerst af; vergrendelde items kunnen nooit worden vernietigd."
+  }
+}

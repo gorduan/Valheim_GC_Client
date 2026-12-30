@@ -1,0 +1,40 @@
+{
+  "$locale": "fi",
+  "gc.kompass": {
+    "title": "Kompassi (modi)",
+    "short": "Kompassipalkki ruudun yläreunassa karttamerkeillä, muilla pelaajilla ja kultaisella kohteella.",
+    "body": "Modi tuo [[gc.kompass.compass|kompassin]] ruudun yläreunaan, jossa näkyvät [[gc.kompass.target|kompassikohteesi]] ja muiden pelaajien [[gc.kompass.pings|huomiomerkit]]. Se kuuluu **GC Client** -pakettiin ([[gc.kern.stufe|taso]] 1 ”Hyvin vanilja”), muuttaa vain näyttöä, toimii vain sinulla ja siksi jokaisella palvelimella.\n\nKoon, näkökentän, kantaman ja sen, mitä se näyttää, asetat [[gc.option|GC Option -valikossa]]; koko modin voi kytkeä pois [[gc.modswitch|Modit]]-välilehdellä.",
+    "see": [
+      "gc.kompass.compass_focus_key",
+      "gc.kompass.compass_offset"
+    ]
+  },
+  "gc.kompass.compass": {
+    "title": "Kompassi",
+    "short": "Palkki ruudun yläreunassa ilmansuunnilla, karttamerkeillä, muilla pelaajilla ja kohteellasi.",
+    "body": "Palkki näyttää katsomasi suunnan ilmansuunnat ja karttasi merkit, myös kauppiaat ja muut paikat, joilla on karttakuvake, sekä muut pelaajat, jotka näkyvät kartalla. [[gc.kompass.target|Kohteesi]] ja [[gc.kompass.pings|huomiomerkit]] näkyvät siinä aina korostettuina; muut merkit pienenevät ja himmenevät etäisyyden myötä ja puuttuvat {gc_kompass_compass_range} kauempaa.\n\nMikä on kartan suodattimessa pois päältä, puuttuu myös täältä, ja rastitetut merkit näkyvät vain halutessasi. Maailmoissa ilman karttaa jäävät vain ilmansuunnat. Kompassi katoaa HUD:n mukana ja niin kauan kuin suuri kartta tai suuri [[gc.dungeonkarte.dungeonmap|luolastokartta]] on auki."
+  },
+  "gc.kompass.target": {
+    "title": "Kompassikohde",
+    "short": "Karttamerkki, joka on kartalla kultainen ja kompassissa aina korostettu.",
+    "body": "Pidä [[gc.kompass.compass_focus_key|kohdenäppäintä]] pohjassa (nyt {gc_kompass_compass_focus_key}) ja napsauta suurelta kartalta merkkiä: siitä tulee kohteesi, kartalla kultainen ja [[gc.kompass.compass|kompassissa]] aina korostettu, myös kantaman ulkopuolella. Jos kohde on takanasi, se on reunalla merkillä « tai ».\n\nUusi napsautus näppäin pohjassa kohteeseen tai tyhjään kohtaan poistaa sen; ilman näppäintä napsautus rastittaa merkin tavalliseen tapaan. Kohde tallentuu hahmoon, maailmakohtaisesti. Toinen pelaaja kohteena löytyy nimensä perusteella ja odottaa niin kauan kuin hän on offline-tilassa.",
+    "aliases": [
+      "Kompassikohde"
+    ]
+  },
+  "gc.kompass.pings": {
+    "title": "Huomiomerkit",
+    "short": "Merkit, jotka pelaajat asettavat hiiren keskipainikkeella kartalle; kompassissa sinisiä.",
+    "body": "Kun joku napsauttaa karttaa hiiren keskipainikkeella, Valheim näyttää siinä huomiomerkin noin 5 sekunnin ajan. Sen ajan [[gc.kompass.compass|kompassi]] korostaa sen sinisellä, nimen kanssa ja halutessasi etäisyyden kanssa. Kuten [[gc.kompass.target|kohde]], se näkyy kantamasta riippumatta."
+  },
+  "gc.kompass.compass_focus_key": {
+    "title": "Näppäin: valitse kohde",
+    "short": "Pidä tätä näppäintä pohjassa ja napsauta suurelta kartalta merkkiä: siitä tulee kompassikohde.",
+    "body": "Nyt {gc_kompass_compass_focus_key}. Näppäin pohjassa suuren kartan merkin napsautus tekee siitä [[gc.kompass.target|kohteesi]], ja kohteen tai tyhjän kohdan napsautus poistaa sen. Ilman näppäintä kohdetta ei voi valita."
+  },
+  "gc.kompass.compass_offset": {
+    "title": "Etäisyys yläreunasta",
+    "short": "Kuinka kaukana ruudun yläreunasta kompassipalkki on.",
+    "body": "Nyt {gc_kompass_compass_offset}. Yläkeskellä olevat pomo- ja hyökkäyspalkit työntävät [[gc.kompass.compass|kompassin]] itse alemmas sen peittämisen sijaan; tarvitset tätä etäisyyttä vain, jos palkki peittää jotain muuta."
+  }
+}

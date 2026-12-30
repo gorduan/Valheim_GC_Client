@@ -1,0 +1,16 @@
+{
+  "$locale": "hu",
+  "gc.einsammeln": {
+    "title": "Gyűjtés járműbe (mod)",
+    "short": "A felvett dolgokat egyből a húzott kocsiba vagy a hajódba teszi.",
+    "body": "A mod hozzáadja a [[gc.einsammeln.cartcollect|járműbe gyűjtést]]: amit felveszel, egy közeli kocsiba vagy hajóba kerül, amely már ugyanazt az anyagot hordozza. A **GC Client** csomaghoz tartozik ([[gc.kern.stufe|szint]] 3 „Vanilla+”), és csak nálad fut; ha egy szerver csak alacsonyabb szintet enged, ott ki van kapcsolva.\n\nA keresési sugarat, a hajókat, a csak húzás közbeni kocsikat és a szüneteltetés billentyűjét a [[gc.option|GC Option menüben]] állíthatod; az egész mod a [[gc.modswitch|Modok]] lapon kapcsolható ki."
+  },
+  "gc.einsammeln.cartcollect": {
+    "title": "Gyűjtés járművekbe",
+    "short": "A felvett anyag egy közeli kocsiba vagy hajóba kerül, amely már ugyanazt az anyagot tartalmazza.",
+    "body": "Amikor felveszel valamit, E-vel vagy automatikusan, a mod {gc_einsammeln_cartcollect_range} körzetben megkeresi a legközelebbi, szabad hellyel rendelkező járművet, amelyben alapértelmezés szerint már ugyanaz az anyag van: fa a fához, kő a kőhöz. Egy üzenet megnevezi a mennyiséget és a járművet.\n\nCsak azok a járművek számítanak, amelyeket a játékod éppen kezel, például a kocsi, amelyet húzol, vagy a hajó, amelyet kormányzol. A nyitott tárolók, az automatizálás elől zárolt tárolók és a Guilds_Vehicle alatt mások járművei kimaradnak. A felszerelés, a küldetéstárgyak és az extra adatokat hordozó tárgyak mindig a leltáradba kerülnek.",
+    "aliases": [
+      "Járműbe gyűjtés"
+    ]
+  }
+}

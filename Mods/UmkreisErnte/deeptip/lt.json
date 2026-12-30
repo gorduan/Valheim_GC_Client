@@ -1,0 +1,18 @@
+{
+  "$locale": "lt",
+  "gc.umkreisernte": {
+    "title": "Ploto derlius (modifikacija)",
+    "short": "Vienu metu nuima augalus ir visa, ką galima surinkti, tos pačios rūšies aplink jus.",
+    "body": "Modifikacija prideda [[gc.umkreisernte.massharvest|ploto derlių]]: laikant E aplink jus surenkama daugiau tos pačios rūšies. Ji priklauso paketui **GC Client** ([[gc.kern.stufe|lygis]] 3 „Vanilla+“) ir veikia tik pas jus; jei serveris leidžia tik žemesnį lygį, ten ji išjungta.\n\nSpindulį, kiekį per žingsnį ir tai, kas įtraukiama, nustatote [[gc.option|GC Option meniu]]; visą modifikaciją galima išjungti skirtuke [[gc.modswitch|Mods]]."
+  },
+  "gc.umkreisernte.massharvest": {
+    "title": "Ploto derlius",
+    "short": "Laikant E virš kažko surenkamo, aplink surenkama daugiau tos pačios rūšies.",
+    "body": "Jei laikote E virš augalo ar kito surenkamo daikto, kiekvienas nuėmimo žingsnis (kas 0,2 s) papildomai paima iki {gc_umkreisernte_massharvest_max} vienodų objektų {gc_umkreisernte_massharvest_radius} spinduliu. Skaičiuojama visada tik ta pati rūšis: E ant aukso surenka tik auksą, E ant miežių – tik miežius.\n\nPasėliai veikia visada, [[gc.umkreisernte.massharvest_all|visa kita surenkama]] – tik jei įjungta. Kol įjungta **Tik laikant**, vienas E paspaudimas, kaip Vanilla, nuima tik vieną objektą."
+  },
+  "gc.umkreisernte.massharvest_all": {
+    "title": "Viskas, ką galima surinkti",
+    "short": "Ne tik pasėliai: taip pat krūmai, laukiniai augalai, grybai, akmenys, šakos, lobiai ir ant žemės gulintys daiktai.",
+    "body": "Įjungta: [[gc.umkreisernte.massharvest|ploto derlius]] paima visa, ką galima surinkti su E, įskaitant titnagą, grobį stovyklose ir ant žemės gulinčius daiktus, kurių Valheim laikant E kitaip nepakelia. Išjungta: tik pasėliai, tai yra tai, kas auga iš pasodintų sėklų. Skaičiuojama visada tik ta rūšis, į kurią taikotės."
+  }
+}

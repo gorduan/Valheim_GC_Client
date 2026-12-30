@@ -1,0 +1,40 @@
+{
+  "$locale": "lv",
+  "gc.kompass": {
+    "title": "Kompass (modifikācija)",
+    "short": "Kompasa josla ekrāna augšā ar kartes atzīmēm, citiem spēlētājiem un zelta mērķi.",
+    "body": "Modifikācija pievieno [[gc.kompass.compass|kompasu]] ekrāna augšā ar tavu [[gc.kompass.target|kompasa mērķi]] un citu spēlētāju [[gc.kompass.pings|signāliem]]. Tā pieder pie pakotnes **GC Client** ([[gc.kern.stufe|pakāpe]] 1 “Very vanilla”), maina tikai attēlojumu, darbojas tikai tavā pusē un tāpēc der katrā serverī.\n\nIzmēru, redzeslauku, darbības rādiusu un to, ko tas rāda, iestata [[gc.option|izvēlnē GC Option]]; visu modifikāciju var atslēgt cilnē [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.kompass.compass_focus_key",
+      "gc.kompass.compass_offset"
+    ]
+  },
+  "gc.kompass.compass": {
+    "title": "Kompass",
+    "short": "Josla ekrāna augšā ar debess pusēm, kartes atzīmēm, citiem spēlētājiem un tavu mērķi.",
+    "body": "Skatiena virzienā josla rāda debess puses un tavas kartes atzīmes, arī tirgotājus un citas vietas ar kartes ikonu, kā arī citus spēlētājus, kas ir redzami kartē. Tavs [[gc.kompass.target|mērķis]] un [[gc.kompass.pings|signāli]] vienmēr ir izcelti; citas atzīmes attālinoties kļūst mazākas un blāvākas un ir paslēptas tālāk par {gc_kompass_compass_range}.\n\nKas kartes filtrā ir izslēgts, tas ir paslēpts arī šeit, un atķeksētās atzīmes tiek rādītas tikai pēc vēlēšanās. Pasaulēs bez kartes paliek tikai debess puses. Kompass pazūd kopā ar HUD un kamēr ir atvērta lielā karte vai lielā [[gc.dungeonkarte.dungeonmap|pazemju karte]]."
+  },
+  "gc.kompass.target": {
+    "title": "Kompasa mērķis",
+    "short": "Kartes atzīme, kas kartē ir zelta krāsā un kompasā vienmēr izcelta.",
+    "body": "Turi [[gc.kompass.compass_focus_key|mērķa taustiņu]] (pašlaik {gc_kompass_compass_focus_key}) un noklikšķini uz atzīmes lielajā kartē: tā kļūst par tavu mērķi, kartē zelta krāsā un [[gc.kompass.compass|kompasā]] vienmēr izcelta, arī ārpus darbības rādiusa. Ja mērķis ir aiz tevis, tas atrodas malā ar « vai ».\n\nNākamais klikšķis ar taustiņu uz mērķa vai tukšas vietas to noņem; bez taustiņa klikšķis atķeksē atzīmi kā parasti. Mērķis tiek saglabāts pie varoņa, katrai pasaulei atsevišķi. Cits spēlētājs kā mērķis tiek atrasts pēc vārda un gaida, kamēr viņš ir bezsaistē.",
+    "aliases": [
+      "Kompasa mērķis"
+    ]
+  },
+  "gc.kompass.pings": {
+    "title": "Signāli",
+    "short": "Atzīmes, ko spēlētāji kartē ievieto ar peles vidējo pogu; kompasā zilas.",
+    "body": "Kad kāds noklikšķina uz kartes ar peles vidējo pogu, Valheim tur apmēram 5 sekundes parāda signālu. Šajā laikā [[gc.kompass.compass|kompass]] to izceļ zilā krāsā ar nosaukumu un, ja vēlies, attālumu. Tāpat kā [[gc.kompass.target|mērķis]], tas parādās neatkarīgi no darbības rādiusa."
+  },
+  "gc.kompass.compass_focus_key": {
+    "title": "Taustiņš: izvēlēties mērķi",
+    "short": "Turi šo taustiņu un noklikšķini uz atzīmes lielajā kartē: tā kļūst par kompasa mērķi.",
+    "body": "Pašlaik {gc_kompass_compass_focus_key}. Turot taustiņu, klikšķis uz atzīmes lielajā kartē padara to par tavu [[gc.kompass.target|mērķi]], bet klikšķis uz mērķa vai tukšas vietas to noņem. Bez taustiņa mērķi izvēlēties nevar."
+  },
+  "gc.kompass.compass_offset": {
+    "title": "Attālums no augšas",
+    "short": "Cik tālu kompasa josla atrodas no ekrāna augšējās malas.",
+    "body": "Pašlaik {gc_kompass_compass_offset}. Priekšnieka un reida joslas augšā vidū paši pastumj [[gc.kompass.compass|kompasu]] uz leju, nevis to aizklāj; šis attālums vajadzīgs tikai tad, ja josla aizklāj kaut ko citu."
+  }
+}

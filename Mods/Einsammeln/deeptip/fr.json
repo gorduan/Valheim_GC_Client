@@ -1,0 +1,16 @@
+{
+  "$locale": "fr",
+  "gc.einsammeln": {
+    "title": "Collecte dans un véhicule (mod)",
+    "short": "Place ce que vous ramassez directement dans la charrette que vous tirez ou dans votre bateau.",
+    "body": "Le mod ajoute la [[gc.einsammeln.cartcollect|collecte dans les véhicules]] : ce que vous ramassez va dans une charrette ou un bateau proche qui transporte déjà le même matériau. Il fait partie du paquet **GC Client** ([[gc.kern.stufe|niveau]] 3 « Vanilla+ ») et ne fonctionne que de votre côté ; si un serveur n'autorise qu'un niveau inférieur, il y est désactivé.\n\nLe rayon de recherche, les bateaux, les charrettes seulement lorsqu'on les tire et une touche pour mettre en pause se règlent dans le [[gc.option|menu GC Option]] ; le mod peut être entièrement désactivé dans l'onglet [[gc.modswitch|Mods]]."
+  },
+  "gc.einsammeln.cartcollect": {
+    "title": "Collecte dans les véhicules",
+    "short": "Le matériau ramassé va dans une charrette ou un bateau proche contenant déjà le même matériau.",
+    "body": "Lorsque vous ramassez quelque chose, avec E ou automatiquement, le mod cherche dans un rayon de {gc_einsammeln_cartcollect_range} le véhicule le plus proche disposant de place libre qui, par défaut, contient déjà le même matériau : bois avec bois, pierre avec pierre. Un message indique la quantité et le véhicule.\n\nSeuls comptent les véhicules que votre jeu gère à cet instant, comme la charrette que vous tirez ou le bateau que vous pilotez. Les conteneurs ouverts, les conteneurs verrouillés pour l'automatisation et les véhicules d'autres joueurs sous Guilds_Vehicle sont exclus. L'équipement, les objets de quête et les objets dotés de données supplémentaires vont toujours dans votre inventaire.",
+    "aliases": [
+      "collecte dans un véhicule"
+    ]
+  }
+}

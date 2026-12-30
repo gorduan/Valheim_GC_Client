@@ -1,0 +1,16 @@
+{
+  "$locale": "pt-br",
+  "gc.dungeonkarte": {
+    "title": "Mapa de masmorras (mod)",
+    "short": "Um mapa para masmorras, pequeno no canto e grande com a tecla do mapa.",
+    "body": "O mod traz o [[gc.dungeonkarte.dungeonmap|mapa de masmorras]], que desenha cada sala em que você entra nas masmorras; enquanto o mapa grande está aberto, a [[gc.kompass.compass|bússola]] se oculta. Ele faz parte do pacote **GC Client** ([[gc.kern.stufe|nível]] 3 “Vanilla+”) e roda só do seu lado; se um servidor permite apenas um nível mais baixo, ele fica desligado lá.\n\nO tamanho e a escala do mapa pequeno são definidos no [[gc.option|menu GC Option]]; o mod inteiro pode ser desligado na aba [[gc.modswitch|Mods]]."
+  },
+  "gc.dungeonkarte.dungeonmap": {
+    "title": "Mapa de masmorras",
+    "short": "Dentro de masmorras, um mapa desenha cada sala em que você entra; a tecla do mapa o mostra grande.",
+    "body": "Em câmaras fúnebres, criptas, cavernas e minas, cada sala conta como explorada assim que você entra e aparece no mapa com suas passagens; outros andares ficam esmaecidos. O mapa pequeno fica no canto superior direito, com tamanho {gc_dungeonkarte_dungeonmap_size}, a {gc_dungeonkarte_dungeonmap_zoom} pixels por metro; a tecla do mapa (M) o mostra grande, e Esc o fecha.\n\nAs salas exploradas são salvas no personagem, por mundo e masmorra. Se quiser, o mod oculta o minimapa normal nas masmorras, que só mostraria o mundo acima. Em mundos sem mapa também não há mapa de masmorras.",
+    "aliases": [
+      "Mapa de masmorras"
+    ]
+  }
+}

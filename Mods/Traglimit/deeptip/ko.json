@@ -1,0 +1,21 @@
+{
+  "$locale": "ko",
+  "gc.traglimit": {
+    "title": "휴대 한계 (모드)",
+    "short": "아이템을 주울 때와 상자에서 Ctrl+클릭할 때, 아직 들 수 있는 만큼만 가져갑니다.",
+    "body": "이 모드는 [[gc.traglimit.carrylimit|휴대 한계]]를 추가합니다. 스택에서 아직 들 수 있는 만큼만 가져가고 나머지는 그 자리에 남습니다. **GC Client** 패키지([[gc.kern.stufe|레벨]] 2 “바닐라”)에 속하며 내 쪽에서만 작동합니다. 서버가 더 낮은 레벨만 허용하면 그 서버에서는 꺼집니다.\n\n[[gc.traglimit.carrylimit_mode|적용되는 때]]는 [[gc.option|GC Option 메뉴]]에서 설정하며, 모드 전체는 [[gc.modswitch|모드]] 탭에서 끌 수 있습니다."
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "휴대 한계",
+    "short": "스택에서 아직 들 수 있는 만큼만 가져가고, 나머지는 그 자리에 남습니다.",
+    "body": "바닐라에서는 E를 누르면 이후 [[valheim.status.encumbered|중량초과]] 상태가 되더라도 항상 스택 전체를 줍습니다. 휴대 한계를 켜면 내 [[valheim.stat.carryweight|최대중량]] 안에 들어가는 만큼만 인벤토리에 들어가고, 남겨진 나머지는 메시지로 알려 줍니다.\n\n바닥에서는 [[gc.traglimit.carrylimit_mode|모드]]에 따라 적용되며, 기본값은 Shift+E입니다. 상자에서는 설정해 두면 Ctrl+왼쪽 클릭이 들 수 있는 만큼만 가져가고 나머지는 상자에 남깁니다. 전환과 항상 모드에서는 자동 줍기도 너무 무거운 스택을 남겨 두는 대신 일부만 가져갈 수 있습니다.",
+    "aliases": [
+      "휴대 한계"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "활성화되는 때",
+    "short": "길게 누르기, 전환, 항상 중 하나로 휴대 한계가 줍기에 적용되는 때를 정합니다.",
+    "body": "- **길게 누르기**(기본값): 키를 누르고 있는 동안만 적용됩니다. 현재 {gc_traglimit_carrylimit_key}이며, Shift라면 Shift+E입니다.\n- **전환:** 키로 [[gc.traglimit.carrylimit|휴대 한계]]를 켜고 끕니다. Shift는 달리기에도 쓰이므로 인벤토리가 열려 있을 때만 동작합니다.\n- **항상:** 줍는 모든 경우에 휴대 한계를 지킵니다.\n\n상자에서의 Ctrl+왼쪽 클릭은 모든 모드에서 작동합니다. 자동 줍기의 일부 스택은 전환과 항상 모드에서만 가져오며, 그렇지 않으면 Shift를 누르고 달릴 때마다 일부 스택을 줍게 됩니다."
+  }
+}

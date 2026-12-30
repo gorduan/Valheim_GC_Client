@@ -1,0 +1,21 @@
+{
+  "$locale": "pt-br",
+  "gc.sortieren": {
+    "title": "Ordenação",
+    "short": "Ordena seu inventário e os baús abertos com um botão ou uma tecla.",
+    "body": "O mod traz botões de [[gc.sortieren.sort|ordenar]] ao inventário e aos baús; itens bloqueados e a barra rápida ficam onde estão. Ele faz parte do pacote **GC Client** ([[gc.kern.stufe|nível]] 2 “Vanilla”) e roda só do seu lado; se um servidor permite apenas um nível mais baixo, ele fica desligado lá.\n\nA ordem, a barra rápida, as pilhas e as teclas são definidas no [[gc.option|menu GC Option]]; o mod inteiro pode ser desligado na aba [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.sortieren.sort_mode"
+    ]
+  },
+  "gc.sortieren.sort": {
+    "title": "Ordenar",
+    "short": "Botões “Ordenar” para inventário e baús; a barra rápida e os itens bloqueados ficam no lugar.",
+    "body": "Seu inventário e todo baú aberto ganham um botão “Ordenar” e, se quiser, também uma tecla para cada um. A [[gc.sortieren.sort_mode|ordem]] pode ser escolhida; se ativado, pilhas incompletas de itens iguais são unidas em pilhas cheias.\n\nItens bloqueados mantêm seu espaço, e no inventário a barra rápida (fileira de cima) também, se você quiser. Itens com dados extras, como a magia do EpicLoot, nunca são unidos. Se o resultado não fechar exatamente, tudo permanece como estava."
+  },
+  "gc.sortieren.sort_mode": {
+    "title": "Ordenar por",
+    "short": "Ordem ao ordenar: categoria, nome, peso ou valor.",
+    "body": "- **Categoria** (padrão): armas, escudos, ferramentas e tochas, depois armaduras, joias, munição, consumíveis, peixes, materiais, troféus e todo o resto; dentro de uma categoria, por nome e qualidade.\n- **Nome:** alfabética no seu idioma, qualidade maior primeiro.\n- **Peso:** pilhas mais pesadas primeiro (peso vezes quantidade).\n- **Valor:** pilhas mais valiosas primeiro (valor vezes quantidade).\n\nPilhas de mesmo peso ou valor são ordenadas por nome."
+  }
+}

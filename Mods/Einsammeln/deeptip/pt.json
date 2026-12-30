@@ -1,0 +1,16 @@
+{
+  "$locale": "pt",
+  "gc.einsammeln": {
+    "title": "Recolher para o veículo (mod)",
+    "short": "Coloca o que apanhas diretamente na carroça que puxas ou no teu barco.",
+    "body": "A mod acrescenta a [[gc.einsammeln.cartcollect|recolha para veículos]]: o que apanhas vai para uma carroça ou barco próximo que já transporte o mesmo material. Pertence ao pacote **GC Client** ([[gc.kern.stufe|nível]] 3 “Vanilla+”) e funciona apenas do teu lado; se um servidor permitir apenas um nível inferior, fica desativada lá.\n\nO raio de pesquisa, os barcos, as carroças só ao puxar e uma tecla para pausar são definidos no [[gc.option|menu GC Option]]; a mod inteira pode ser desativada no separador [[gc.modswitch|Mods]]."
+  },
+  "gc.einsammeln.cartcollect": {
+    "title": "Recolher para veículos",
+    "short": "O material apanhado vai para uma carroça ou barco próximo que já contenha o mesmo material.",
+    "body": "Quando apanhas algo, com E ou automaticamente, a mod procura num raio de {gc_einsammeln_cartcollect_range} o veículo mais próximo com espaço livre que, por predefinição, já contenha o mesmo material: madeira com madeira, pedra com pedra. Uma mensagem indica a quantidade e o veículo.\n\nSó contam os veículos que o teu jogo está a gerir neste momento, como a carroça que puxas ou o barco que governas. Os contentores abertos, os contentores bloqueados para automatização e os veículos de outros jogadores com Guilds_Vehicle ficam de fora. O equipamento, os objetos de missão e os objetos com dados adicionais vão sempre para o teu inventário.",
+    "aliases": [
+      "Recolha para veículos"
+    ]
+  }
+}

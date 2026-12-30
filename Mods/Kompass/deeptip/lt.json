@@ -1,0 +1,40 @@
+{
+  "$locale": "lt",
+  "gc.kompass": {
+    "title": "Kompasas (modifikacija)",
+    "short": "Kompaso juosta ekrano viršuje su žemėlapio žymomis, kitais žaidėjais ir auksiniu taikiniu.",
+    "body": "Modifikacija prideda [[gc.kompass.compass|kompasą]] ekrano viršuje su jūsų [[gc.kompass.target|kompaso taikiniu]] ir kitų žaidėjų [[gc.kompass.pings|žymekliais]]. Ji priklauso paketui **GC Client** ([[gc.kern.stufe|lygis]] 1 „Labai vanilla“), keičia tik vaizdą, veikia tik pas jus, todėl galioja bet kuriame serveryje.\n\nDydį, matymo lauką, nuotolį ir tai, ką jis rodo, nustatote [[gc.option|GC Option meniu]]; visą modifikaciją galima išjungti skirtuke [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.kompass.compass_focus_key",
+      "gc.kompass.compass_offset"
+    ]
+  },
+  "gc.kompass.compass": {
+    "title": "Kompasas",
+    "short": "Juosta ekrano viršuje su pasaulio šalimis, žemėlapio žymomis, kitais žaidėjais ir jūsų taikiniu.",
+    "body": "Žvelgiama kryptimi juosta rodo pasaulio šalis ir jūsų žemėlapio žymas, taip pat prekeivius ir kitas vietas su žemėlapio piktograma bei kitus žaidėjus, kurie matomi žemėlapyje. Jūsų [[gc.kompass.target|taikinys]] ir [[gc.kompass.pings|žymekliai]] visada paryškinti; kitos žymos tolstant mažėja ir blunka, o toliau nei {gc_kompass_compass_range} jų nėra.\n\nTai, kas žemėlapio filtre išjungta, čia taip pat paslėpta, o pažymėtas žymas jis rodo tik pageidaujant. Pasauliuose be žemėlapio lieka tik pasaulio šalys. Kompasas dingsta kartu su HUD ir kol atidarytas didysis žemėlapis arba didysis [[gc.dungeonkarte.dungeonmap|požemių žemėlapis]]."
+  },
+  "gc.kompass.target": {
+    "title": "Kompaso taikinys",
+    "short": "Žemėlapio žymė, kuri žemėlapyje auksinė, o kompase visada paryškinta.",
+    "body": "Laikykite [[gc.kompass.compass_focus_key|taikinio klavišą]] (šiuo metu {gc_kompass_compass_focus_key}) ir didžiajame žemėlapyje spustelėkite žymą: ji tampa jūsų taikiniu, žemėlapyje auksine, o [[gc.kompass.compass|kompase]] visada paryškinta, net už nuotolio ribos. Jei taikinys už jūsų nugaros, jis rodomas krašte su « arba ».\n\nDar vienas spustelėjimas su klavišu ant taikinio ar tuščios vietos jį panaikina; be klavišo spustelėjimas pažymi žymą kaip įprasta. Taikinys saugomas veikėjui, atskirai kiekvienam pasauliui. Kitas žaidėjas kaip taikinys randamas pagal vardą ir laukia, kol jis neprisijungęs.",
+    "aliases": [
+      "kompaso taikinys"
+    ]
+  },
+  "gc.kompass.pings": {
+    "title": "Žymekliai",
+    "short": "Žymos, kurias žaidėjai pelės viduriniu klavišu pastato žemėlapyje; kompase mėlynos.",
+    "body": "Kai kas nors spustelėja žemėlapį viduriniu pelės klavišu, Valheim ten maždaug 5 sekundes rodo žymeklį. Tą laiką [[gc.kompass.compass|kompasas]] jį paryškina mėlynai, su vardu ir pageidaujant su atstumu. Kaip ir [[gc.kompass.target|taikinys]], jis rodomas nepriklausomai nuo nuotolio."
+  },
+  "gc.kompass.compass_focus_key": {
+    "title": "Klavišas: pasirinkti taikinį",
+    "short": "Laikykite šį klavišą ir spustelėkite žymą didžiajame žemėlapyje: ji taps kompaso taikiniu.",
+    "body": "Šiuo metu {gc_kompass_compass_focus_key}. Laikant klavišą, spustelėjimas ant žymos didžiajame žemėlapyje paverčia ją [[gc.kompass.target|taikiniu]], o spustelėjimas ant taikinio ar tuščios vietos jį panaikina. Be klavišo taikinio pasirinkti negalima."
+  },
+  "gc.kompass.compass_offset": {
+    "title": "Atstumas nuo viršaus",
+    "short": "Kaip toli kompaso juosta yra nuo viršutinio ekrano krašto.",
+    "body": "Šiuo metu {gc_kompass_compass_offset}. Boso ir antpuolio juostos viršuje viduryje pačios nustumia [[gc.kompass.compass|kompasą]] žemyn, užuot jį uždengusios; šio atstumo reikia tik jei juosta uždengia kažką kita."
+  }
+}

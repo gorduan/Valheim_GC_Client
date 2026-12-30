@@ -1,0 +1,16 @@
+{
+  "$locale": "lv",
+  "gc.einsammeln": {
+    "title": "Savākšana transportlīdzeklī (modifikācija)",
+    "short": "Ieliek paceltās mantas tieši vilktajos kravas ratos vai tavā kuģī.",
+    "body": "Modifikācija pievieno [[gc.einsammeln.cartcollect|savākšanu transportlīdzeklī]]: tas, ko tu paceli, nonāk tuvējos kravas ratos vai kuģī, kur jau ir tas pats materiāls. Tā pieder pie pakotnes **GC Client** ([[gc.kern.stufe|pakāpe]] 3 “Vanilla+”) un darbojas tikai tavā pusē; ja serveris atļauj tikai zemāku pakāpi, tur tā ir atslēgta.\n\nMeklēšanas rādiusu, kuģus, kravas ratus tikai vilkšanas laikā un pauzes taustiņu iestata [[gc.option|izvēlnē GC Option]]; visu modifikāciju var atslēgt cilnē [[gc.modswitch|Mods]]."
+  },
+  "gc.einsammeln.cartcollect": {
+    "title": "Savākšana transportlīdzeklī",
+    "short": "Paceltais materiāls nonāk tuvējos kravas ratos vai kuģī, kur jau ir tas pats materiāls.",
+    "body": "Kad tu kaut ko paceli, ar E vai automātiski, modifikācija {gc_einsammeln_cartcollect_range} rādiusā meklē tuvāko transportlīdzekli ar brīvu vietu, kurā pēc noklusējuma jau ir tas pats materiāls: koks pie koka, akmens pie akmens. Ziņojums nosauc daudzumu un transportlīdzekli.\n\nTiek ņemti vērā tikai transportlīdzekļi, ko tava spēle pašlaik apstrādā, piemēram, kravas rati, ko tu velc, vai kuģis, ko tu stūrē. Atvērti konteineri, automatizācijai slēgti konteineri un citu spēlētāju transportlīdzekļi zem Guilds_Vehicle tiek izlaisti. Ekipējums, uzdevumu mantas un mantas ar papildu datiem vienmēr nonāk tavā inventārā.",
+    "aliases": [
+      "Savākšana kravas ratos un kuģos"
+    ]
+  }
+}

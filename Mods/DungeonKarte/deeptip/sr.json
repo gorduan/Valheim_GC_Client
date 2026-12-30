@@ -1,0 +1,16 @@
+{
+  "$locale": "sr",
+  "gc.dungeonkarte": {
+    "title": "Mapa tamnice (mod)",
+    "short": "Mapa za tamnice, mala u uglu i velika tasterom za mapu.",
+    "body": "Mod dodaje [[gc.dungeonkarte.dungeonmap|mapu tamnice]], koja crta svaku prostoriju u koju uđeš u tamnicama; dok je njena velika mapa otvorena, [[gc.kompass.compass|kompas]] se sakriva. Pripada paketu **GC Client** ([[gc.kern.stufe|nivo]] 3 „Vanilla+“) i radi samo kod tebe; ako server dozvoljava samo niži nivo, tamo je isključen.\n\nVeličinu i razmeru male mape podešavaš u [[gc.option|meniju GC Option]]; ceo mod se može isključiti na kartici [[gc.modswitch|Modovi]]."
+  },
+  "gc.dungeonkarte.dungeonmap": {
+    "title": "Mapa tamnice",
+    "short": "U tamnicama mapa crta svaku prostoriju u koju uđeš; taster za mapu je prikazuje veliku.",
+    "body": "U grobnicama, kriptama, pećinama i rudnicima svaka prostorija se smatra istraženom čim uđeš u nju i pojavljuje se na mapi sa svojim prolazima; ostali spratovi su blagi. Mala mapa stoji gore desno, veličine {gc_dungeonkarte_dungeonmap_size} sa {gc_dungeonkarte_dungeonmap_zoom} piksela po metru; taster za mapu (M) prikazuje je veliku, Esc je zatvara.\n\nIstražene prostorije ostaju sačuvane na liku, po svetu i tamnici. Po želji mod u tamnici sakriva običnu mini-mapu, koja bi tamo prikazivala samo gornji svet. U svetovima bez mape nema ni mape tamnice.",
+    "aliases": [
+      "mapa tamnice"
+    ]
+  }
+}

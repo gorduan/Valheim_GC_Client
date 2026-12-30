@@ -1,0 +1,35 @@
+{
+  "$locale": "nl",
+  "gc.portalschutz": {
+    "title": "Portaalbescherming",
+    "short": "Vraagt om bevestiging voordat een portaal wordt hernoemd en onthoudt de vorige naam.",
+    "body": "De mod voegt de [[gc.portalschutz.portalguard|beveiliging van portaalnamen]] toe: een bevestiging voor het hernoemen, geen verbroken verbindingen door ongewijzigde namen en een [[gc.portalschutz.previous|vorige naam]] om te herstellen. Hij hoort bij het pakket **GC Client** ([[gc.kern.stufe|level]] 1 “Heel vanilla”), draait alleen bij jou en werkt op elke server.\n\nStel hem in via het [[gc.option|GC Option-menu]]; de hele mod kun je uitschakelen op het tabblad [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.portalschutz.portalguard_confirm",
+      "gc.portalschutz.portalguard_key"
+    ]
+  },
+  "gc.portalschutz.portalguard": {
+    "title": "Beveiliging van portaalnamen",
+    "short": "Bevestiging voor elke hernoeming van een portaal; een ongewijzigde bevestiging verbreekt geen verbinding meer.",
+    "body": "In Valheim verbreekt het al de verbinding als je het dialoogvenster voor hernoemen met een ongewijzigde naam bevestigt, en een per ongeluk ingedrukte E en Enter overschrijft de naam. Met de beveiliging heeft een ongewijzigde bevestiging geen gevolgen, en vóór elke echte hernoeming van een portaal met een naam verschijnt een [[gc.portalschutz.portalguard_confirm|bevestiging]]. Lege namen blijven toegestaan zoals in vanilla, want ook portalen zonder naam verbinden zich.\n\nHet portaal onthoudt zijn [[gc.portalschutz.previous|vorige naam]]; met de [[gc.portalschutz.portalguard_key|toets]] haal je hem terug."
+  },
+  "gc.portalschutz.previous": {
+    "title": "Vorige naam",
+    "short": "De naam die een portaal had vóór de laatste hernoeming; hij kan worden hersteld.",
+    "body": "Bij elke hernoeming onthoudt het portaal zijn oude naam, en de hovertekst toont hem. Houd de [[gc.portalschutz.portalguard_key|toets]] (nu {gc_portalschutz_portalguard_key}) ingedrukt en gebruik het portaal: een bevestiging vraagt of het weer zo moet heten.\n\nMet Guilds_Vehicle opent Shift+E bij het portaal het gildemenu ervan; de oude naam haal je dan terug via de namenlijst bij het hernoemen.",
+    "aliases": [
+      "Vorige naam"
+    ]
+  },
+  "gc.portalschutz.portalguard_confirm": {
+    "title": "Bevestigen vóór het hernoemen",
+    "short": "Bevestiging “van X naar Y hernoemen?” voordat een portaal met een naam een nieuwe naam krijgt.",
+    "body": "De bevestiging waarschuwt dat portalen met de oude naam hun verbinding verliezen. Ze verschijnt alleen bij portalen die al een naam hebben; een klik in de lijst van de mod Portaalnamen vraagt niet om bevestiging. Uit: hernoemen zonder bevestiging, ongewijzigde bevestigingen hebben nog steeds geen gevolgen."
+  },
+  "gc.portalschutz.portalguard_key": {
+    "title": "Toets: oude naam herstellen",
+    "short": "Houd deze toets ingedrukt en gebruik het portaal: je krijgt de vraag of het weer zijn vorige naam moet dragen.",
+    "body": "Nu {gc_portalschutz_portalguard_key} (standaard Shift, dus Shift+E). E alleen opent nog steeds het dialoogvenster voor hernoemen. Heeft het portaal geen [[gc.portalschutz.previous|vorige naam]], dan zegt een melding dat; in de verzegeling van een ander geldt zoals gewoonlijk de vergrendeling ervan."
+  }
+}

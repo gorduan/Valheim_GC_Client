@@ -1,0 +1,29 @@
+{
+  "$locale": "fi",
+  "gc.vergleich": {
+    "title": "Varustevertailu (modi)",
+    "short": "Näyttää työkaluvihjeen vieressä, mitä käytät ja mikä muuttuu, jos puet esineen.",
+    "body": "Modi tuo [[gc.vergleich.compare|varustevertailun]]: kun osoitat varustetta, sen viereen ilmestyy ruutu, joka näyttää, mitä käytät ja mikä muuttuu, jos puet sen. Se kuuluu **GC Client** -pakettiin ([[gc.kern.stufe|taso]] 1 ”Hyvin vanilja”), muuttaa vain näyttöä, toimii vain sinulla ja siksi jokaisella palvelimella.\n\n[[gc.option|GC Option -valikossa]] asetat lähinnä sen, [[gc.vergleich.compare_mode|milloin vertailu näkyy]]; koko modin voi kytkeä pois [[gc.modswitch|Modit]]-välilehdellä.",
+    "see": [
+      "gc.vergleich.values"
+    ]
+  },
+  "gc.vergleich.compare": {
+    "title": "Varustevertailu",
+    "short": "”Puettu”-ruutu työkaluvihjeen vieressä: mitä pukeminen korvaisi, hyöty vihreänä, tappio punaisena.",
+    "body": "Kun osoitat repussa, arkussa tai kauppiaalla asetta, kilpeä, vaatetta, korua tai ammuksia, työkaluvihjeen viereen ilmestyy ”Puettu”-ruutu, jossa on se, minkä pukeminen korvaisi. Sen yläosassa ovat [[gc.vergleich.values|erot]], hyöty vihreänä ja tappio punaisena, ja niiden alla halutessasi korvattavan esineen koko työkaluvihje.\n\nKoko varustus ennen ja jälkeen vertaillaan Valheimin sääntöjen mukaan: kahden käden ase lasketaan yhden käden aseen ja kilven yhteisarvoa vastaan, ja kotelossa olevat aseet lasketaan puetuiksi. Jos esine ei korvaa mitään, ruutua ei ole. [[gc.vergleich.compare_mode|Milloin se näkyy]], päätät itse.",
+    "aliases": [
+      "Varustevertailu"
+    ]
+  },
+  "gc.vergleich.values": {
+    "title": "Vertailtavat arvot",
+    "short": "Mitä ”Puettu”-ruutu vertaa: panssari, vahinko, torjuminen, muokkaimet, paino, setit ja tehosteet.",
+    "body": "Ruutu luettelee vain arvot, jotka muuttuvat, kun puet esineen:\n- [[valheim.combat.armor|panssari]] ja vastustus jokaista [[valheim.damage.overview|vahinkotyyppiä]] vastaan\n- vahinko tyypeittäin, myös summa, kun useampi muuttuu; lisäksi [[valheim.stat.stamina|energian]], [[valheim.stat.eitr|eitrin]] ja [[valheim.stat.health|elämän]] kustannukset, [[valheim.combat.knockback|tyrmäysvoima]] ja [[valheim.combat.backstab|selkäänpuukotus]]\n- [[valheim.combat.blockpower|torjuntapanssari]], [[valheim.combat.blockforce|torjuntavoima]] ja [[valheim.combat.parrybonus|torjuntalisä]]\n- [[valheim.item.movement|liikkumisnopeus]] ja muut varusteen muokkaimet, kuten energiankulutus, sekä eitrin palautuminen\n- paino ja [[valheim.item.durability|kestävyys]]\n- [[valheim.item.seteffect|setin tehosteet]] ja tehosteet, jotka tulevat lisää tai poistuvat\n\nLasketaan kuten pelissä. EpicLootin kanssa taikuus lasketaan mukaan, ja EpicLootin oma vertailu (vasen Ctrl) jää pois niin kauan kuin ruutu näkyy."
+  },
+  "gc.vergleich.compare_mode": {
+    "title": "Milloin näyttää",
+    "short": "Näkyykö varustevertailu aina, vain näppäintä pitäessä vai kytketäänkö se näppäimellä päälle ja pois.",
+    "body": "- **Aina** (oletus): aina kun osoitat sopivaa esinettä.\n- **Pidä pohjassa:** vain niin kauan kuin pidät näppäintä pohjassa, nyt {gc_vergleich_compare_key}.\n- **Vaihda:** näppäin kytkee [[gc.vergleich.compare|vertailun]] päälle ja pois, ja ilmoitus kertoo sen tilan.\n\nVaihtaminen onnistuu vain repun tai kauppiaan ollessa auki, koska Shift on muuten myös juoksua."
+  }
+}

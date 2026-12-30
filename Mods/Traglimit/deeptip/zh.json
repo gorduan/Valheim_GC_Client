@@ -1,0 +1,21 @@
+{
+  "$locale": "zh",
+  "gc.traglimit": {
+    "title": "负重上限（模组）",
+    "short": "捡起东西以及在宝箱中按Ctrl+点击时，只拿取你还能负担的数量。",
+    "body": "该模组添加了[[gc.traglimit.carrylimit|负重上限]]：一堆物品你只会拿走还能负担的那部分，其余留在原地。它属于**GC Client**包（[[gc.kern.stufe|等级]]2“原版”），只在你这一端运行；如果服务器只允许更低的等级，它在那里就是关闭的。\n\n[[gc.traglimit.carrylimit_mode|何时生效]]在[[gc.option|GC Option菜单]]中设置；整个模组可以在[[gc.modswitch|模组]]标签页中关闭。"
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "负重上限",
+    "short": "一堆物品只拿走你还能负担的数量，其余留在原地。",
+    "body": "原版按E总是捡起整堆物品，即使之后你会[[valheim.status.encumbered|被阻碍]]。有了负重上限，只有仍在你的[[valheim.stat.carryweight|负重]]范围内的那部分会进入物品栏；提示消息会说明留下了多少。\n\n在地面上，它会根据[[gc.traglimit.carrylimit_mode|模式]]生效，默认为Shift+E。在宝箱中，如果启用，Ctrl+鼠标左键点击只会拿走你能负担的数量，其余留在宝箱里。在切换和始终模式下，自动捡起也可以拿走部分堆叠，而不是把过重的堆叠留在原地。",
+    "aliases": [
+      "负重上限"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "何时生效",
+    "short": "按住、切换或始终：负重上限在捡起时何时生效。",
+    "body": "- **按住**（默认）：只在按住按键时生效，当前为{gc_traglimit_carrylimit_key}；使用Shift时即Shift+E。\n- **切换：**按键可开启和关闭[[gc.traglimit.carrylimit|负重上限]]，但只能在打开物品栏时操作，因为Shift同时也是奔跑键。\n- **始终：**每次捡起都遵守负重上限。\n\n宝箱中的Ctrl+鼠标左键点击在所有模式下都有效。自动捡起的部分堆叠只会出现在切换和始终模式下，否则每次按Shift奔跑都会捡起部分堆叠。"
+  }
+}

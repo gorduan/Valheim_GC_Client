@@ -1,0 +1,13 @@
+{
+  "$locale": "tr",
+  "gc.kisteleeren": {
+    "title": "Sandığı boşalt",
+    "short": "Bir sandıkta Shift+E, onu açmadan her şeyi çıkarır.",
+    "body": "Mod, [[gc.kisteleeren.quicktake|Shift+E ile boşaltmayı]] ekler: Shift'e basılı tutup bir kabı kullanırsan penceresini açmadan boşaltır. **GC Client** paketine ([[gc.kern.stufe|seviye]] 2 “Vanilla”) aittir ve yalnızca senin tarafında çalışır; bir sunucu yalnızca daha düşük bir seviyeye izin veriyorsa orada kapalıdır.\n\nTuş [[gc.option|GC Option menüsünde]] ayarlanır; modun tamamı [[gc.modswitch|Modlar]] sekmesinden kapatılabilir."
+  },
+  "gc.kisteleeren.quicktake": {
+    "title": "Sandığı Shift+E ile boşalt",
+    "short": "Shift'e basılı tutup bir sandığı, el arabasını veya gemiyi kullan: açmadan her şeyi alır.",
+    "body": "Tuşa basılı tut (şu an {gc_kisteleeren_quicktake_key}) ve bir kabı E ile kullan: pencere yerine mod, envanterine sığan her şeyi çıkarır ve kaç eşya aldığını bildirir. Tek başına E her zamanki gibi açar, E'ye basılı tutmak yığınları vanilla'daki gibi yerleştirir ve koşarak yaklaşırsan sandık normal şekilde açılır.\n\nAçma için geçerli kurallar aynen geçerlidir, örneğin nazarlıklar ve gizlilik. Kilitli eşyalar sandıkta kalır ve bağlı sandıklarda yalnızca baktığın sandık boşaltılır."
+  }
+}

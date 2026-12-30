@@ -1,0 +1,18 @@
+{
+  "$locale": "it",
+  "gc.umkreisernte": {
+    "title": "Raccolta ad area (mod)",
+    "short": "Raccoglie in un colpo le piante e tutto ciò che si può raccogliere dello stesso tipo intorno a te.",
+    "body": "La mod aggiunge la [[gc.umkreisernte.massharvest|raccolta ad area]]: tenendo premuto E raccogli più oggetti dello stesso tipo intorno a te. Fa parte del pacchetto **GC Client** ([[gc.kern.stufe|livello]] 3 “Vanilla+”) e gira solo dal tuo lato; se un server consente solo un livello inferiore, lì è disattivata.\n\nRaggio, quantità per passo e cosa viene incluso si impostano nel [[gc.option|menu GC Option]]; l'intera mod può essere disattivata nella scheda [[gc.modswitch|Mod]]."
+  },
+  "gc.umkreisernte.massharvest": {
+    "title": "Raccolta ad area",
+    "short": "Tenendo premuto E su qualcosa di raccoglibile, raccogli altri oggetti dello stesso tipo intorno.",
+    "body": "Se tieni premuto E su una pianta o su qualsiasi altra cosa raccoglibile, ogni passo di raccolta (ogni 0,2 s) prende inoltre fino a {gc_umkreisernte_massharvest_max} oggetti uguali nel raggio di {gc_umkreisernte_massharvest_radius}. Conta sempre solo lo stesso tipo: E sull'oro raccoglie solo oro, E sull'orzo solo orzo.\n\nLe colture funzionano sempre, [[gc.umkreisernte.massharvest_all|tutto il resto di raccoglibile]] solo se attivato. Finché **Solo tenendo premuto** è attivo, una singola pressione di E raccoglie un solo oggetto come in Vanilla."
+  },
+  "gc.umkreisernte.massharvest_all": {
+    "title": "Tutto ciò che è raccoglibile",
+    "short": "Non solo colture: anche cespugli, piante selvatiche, funghi, pietre, rami, tesori e oggetti a terra.",
+    "body": "Attivo: la [[gc.umkreisernte.massharvest|raccolta ad area]] prende tutto ciò che puoi raccogliere con E, compresi selce, bottino degli accampamenti e oggetti a terra, che Valheim altrimenti non raccoglie tenendo premuto E. Disattivo: solo le colture, cioè ciò che cresce da semi piantati. Conta sempre solo il tipo che prendi di mira."
+  }
+}

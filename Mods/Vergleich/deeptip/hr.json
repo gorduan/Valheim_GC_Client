@@ -1,0 +1,29 @@
+{
+  "$locale": "hr",
+  "gc.vergleich": {
+    "title": "Usporedba opreme (mod)",
+    "short": "Pokraj opisa prikazuje što trenutno nosiš i što se mijenja ako opremiš predmet.",
+    "body": "Mod dodaje [[gc.vergleich.compare|usporedbu opreme]]: kad pokažeš na opremu, pokraj nje stoji što nosiš i što se mijenja ako je opremiš. Pripada paketu **GC Client** ([[gc.kern.stufe|nivo]] 1 „Vrlo Vanilla“), mijenja samo prikaz, radi samo kod tebe i zato vrijedi na svakom poslužitelju.\n\nU [[gc.option|izborniku GC Option]] uglavnom postavljaš [[gc.vergleich.compare_mode|kada se usporedba pojavljuje]]; cijeli mod može se isključiti na kartici [[gc.modswitch|Modovi]].",
+    "see": [
+      "gc.vergleich.values"
+    ]
+  },
+  "gc.vergleich.compare": {
+    "title": "Usporedba opreme",
+    "short": "Okvir „Opremljeno“ pokraj opisa: što bi opremanje zamijenilo, dobitak zeleno, gubitak crveno.",
+    "body": "Kad u ruksaku, u škrinji ili kod trgovca pokažeš na oružje, štit, odjeću, nakit ili streljivo, pokraj opisa pojavi se okvir „Opremljeno“ s onim što bi opremanje zamijenilo. Na vrhu su [[gc.vergleich.values|razlike]], dobitak zeleno i gubitak crveno, a ispod njih po želji cijeli opis zamijenjenog predmeta.\n\nUspoređuje se cjelokupna oprema prije i poslije po Valheimovim pravilima: dvoručno oružje računa se naspram jednoručnog oružja i štita zajedno, a spremljeno oružje vrijedi kao opremljeno. Ako predmet ništa ne zamjenjuje, okvira nema. [[gc.vergleich.compare_mode|Kada se pojavljuje]] postavljaš sam.",
+    "aliases": [
+      "Usporedba opreme"
+    ]
+  },
+  "gc.vergleich.values": {
+    "title": "Uspoređene vrijednosti",
+    "short": "Što okvir „Opremljeno“ uspoređuje: oklop, šteta, blokiranje, modifikatori, težina, setovi i učinci.",
+    "body": "Okvir navodi samo vrijednosti koje se mijenjaju kad predmet opremiš:\n- [[valheim.combat.armor|oklop]] i otpornost na svaku [[valheim.damage.overview|vrstu štete]]\n- šteta po vrsti, a kad se mijenja više njih i zbroj; uz to troškovi [[valheim.stat.stamina|izdržljivosti]], [[valheim.stat.eitr|Eitra]] i [[valheim.stat.health|zdravlja]], [[valheim.combat.knockback|povratni udar]] i [[valheim.combat.backstab|napad odiza]]\n- [[valheim.combat.blockpower|oklop bloka]], [[valheim.combat.blockforce|sila bloka]] i [[valheim.combat.parrybonus|bonus odbijanja]]\n- [[valheim.item.movement|brzina kretanja]] i drugi modifikatori opreme poput potrošnje izdržljivosti, uz regeneraciju Eitra\n- težina i [[valheim.item.durability|izdržljivost]]\n- [[valheim.item.seteffect|bonusi seta]] i učinci koji se dobivaju ili gube\n\nRačuna se kao u igri. Uz EpicLoot računa se i magija, a EpicLootova vlastita usporedba (lijevi Ctrl) izostaje dok je okvir vidljiv."
+  },
+  "gc.vergleich.compare_mode": {
+    "title": "Kada prikazati",
+    "short": "Pojavljuje li se usporedba opreme uvijek, samo dok držiš tipku ili se uključuje i isključuje tipkom.",
+    "body": "- **Uvijek** (zadano): pri svakom pokazivanju na odgovarajući predmet.\n- **Drži:** samo dok držiš tipku, trenutno {gc_vergleich_compare_key}.\n- **Preklopi:** tipka uključuje i isključuje [[gc.vergleich.compare|usporedbu]], a poruka kaže u kojem je stanju.\n\nPreklapanje radi samo dok je ruksak ili trgovac otvoren, jer je Shift inače i sprint."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$locale": "no",
+  "gc.sortieren": {
+    "title": "Sortering",
+    "short": "Sorterer inventaret og åpne kister med en knapp eller en tast.",
+    "body": "Modden legger til [[gc.sortieren.sort|sorter]]-knapper i inventaret og kistene; låste gjenstander og hurtigtastlinjen blir der de er. Den hører til pakken **GC Client** ([[gc.kern.stufe|nivå]] 2 «Vanilla») og kjører bare hos deg; tillater en server bare et lavere nivå, er den av der.\n\nRekkefølge, hurtigtastlinje, stabler og taster stilles inn i [[gc.option|GC Option-menyen]]; hele modden kan slås av i fanen [[gc.modswitch|Modder]].",
+    "see": [
+      "gc.sortieren.sort_mode"
+    ]
+  },
+  "gc.sortieren.sort": {
+    "title": "Sorter",
+    "short": "«Sorter»-knapper for inventar og kister; hurtigtastlinjen og låste gjenstander blir på plass.",
+    "body": "Inventaret ditt og hver åpne kiste får en «Sorter»-knapp, og om du vil, også en tast for hver. [[gc.sortieren.sort_mode|Rekkefølgen]] kan velges; hvis det er slått på, slås delvise stabler av like gjenstander sammen til fulle stabler.\n\nLåste gjenstander beholder plassen sin, og i inventaret også hurtigtastlinjen (øverste rad) hvis du vil. Gjenstander med ekstra data som EpicLoot-magi slås aldri sammen. Går ikke resultatet opp nøyaktig, blir alt som det var."
+  },
+  "gc.sortieren.sort_mode": {
+    "title": "Sorter etter",
+    "short": "Rekkefølge ved sortering: kategori, navn, vekt eller verdi.",
+    "body": "- **Kategori** (standard): våpen, skjold, verktøy og fakler, deretter rustning, smykker, ammunisjon, forbruksgjenstander, fisk, materialer, trofeer og alt annet; innenfor en kategori etter navn og kvalitet.\n- **Navn:** alfabetisk på språket ditt, høyere kvalitet først.\n- **Vekt:** tyngste stabler først (vekt ganger antall).\n- **Verdi:** mest verdifulle stabler først (verdi ganger antall).\n\nStabler med lik vekt eller verdi ordnes etter navn."
+  }
+}

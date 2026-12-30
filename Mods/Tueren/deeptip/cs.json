@@ -1,0 +1,35 @@
+{
+  "$locale": "cs",
+  "gc.tueren": {
+    "title": "Automatické dveře (mod)",
+    "short": "Dveře se před tebou otevřou a za tebou zavřou; v nebezpečí se samy neotevřou.",
+    "body": "Mod přidává [[gc.tueren.autodoor|automatické dveře]]: dveře se otevřou, když přijdeš, a za tebou se zavřou, kromě případů [[gc.tueren.danger|nebezpečí]]. Patří do balíčku **GC Client** ([[gc.kern.stufe|úroveň]] 3 „Vanilla+“) a běží jen u tebe; pokud server povoluje jen nižší úroveň, je tam vypnutý.\n\nVzdálenosti, pravidla při nebezpečí a klávesa pro pozastavení se nastavují v [[gc.option|nabídce GC Option]]; celý mod lze vypnout na kartě [[gc.modswitch|Mody]].",
+    "see": [
+      "gc.tueren.autodoor_enemy",
+      "gc.tueren.autodoor_danger"
+    ]
+  },
+  "gc.tueren.autodoor": {
+    "title": "Automatické dveře",
+    "short": "Dveře se otevřou, když se přiblížíš, a za tebou se zavřou, kromě nebezpečí.",
+    "body": "Když se ke dveřím přiblížíš na méně než {gc_tueren_autodoor_open}, otevřou se; jakmile jsou všichni hráči dál než {gc_tueren_autodoor_close}, mod je znovu zavře, ale jen dveře, které sám otevřel. Otevírá se jako rukou, takže všichni vidí stejný stav.\n\nPři [[gc.tueren.danger|nebezpečí]] se nic samo neotevře. Dveře s klíčem, například v kryptách, dveře, které nelze zavřít, a dveře v oblasti cizího strážce mod nikdy neobsluhuje. Před teleportem, smrtí a odhlášením své otevřené dveře zavře.",
+    "aliases": [
+      "Automatické dveře"
+    ]
+  },
+  "gc.tueren.danger": {
+    "title": "Nebezpečí (dveře)",
+    "short": "Nepřítel je upozorněn nebo se poblíž odehrává nájezd: pak se žádné dveře samy neotevřou.",
+    "body": "Nebezpečí je, dokud je nepřátelské stvoření v [[gc.tueren.autodoor_enemy|nepřátelské vzdálenosti]] upozorněno nebo rozzuřeno, a během nájezdu v tvé blízkosti, pokud je zapnuto **Při nájezdech pozastavit**. Pak [[gc.tueren.autodoor|automatické dveře]] nic neotevřou. S [[gc.tueren.autodoor_danger|Zavřít při nebezpečí]] se navíc dveře otevřené modem zavřou, jakmile nikdo nestojí ve dveřích."
+  },
+  "gc.tueren.autodoor_enemy": {
+    "title": "Nepřátelská vzdálenost",
+    "short": "Žádná automatika, dokud je v tomto okruhu upozorněný nepřítel.",
+    "body": "Nyní {gc_tueren_autodoor_enemy}. Počítají se jen nepřátelská stvoření, která jsou upozorněna nebo rozzuřena; ochočená zvířata a zvířata, která jen utíkají, jako jeleni a zajíci, se nepočítají nikdy. 0 vypne kontrolu nepřátel, nájezdy se pak přesto počítají, pokud je zapnuto **Při nájezdech pozastavit**."
+  },
+  "gc.tueren.autodoor_danger": {
+    "title": "Zavřít při nebezpečí",
+    "short": "Při nebezpečí se dveře otevřené modem zavřou, jakmile nikdo nestojí ve dveřích.",
+    "body": "Ve dveřích stojí ten, kdo je blíž než 1,2 m ke dveřím; pro něj zůstanou otevřené. Dveře, které jsi otevřel ručně, zůstanou, jak jsou. Vypnuto: při [[gc.tueren.danger|nebezpečí]] se sice nic dalšího neotevře, ale otevřené dveře se zavřou, teprve až jsou všichni dál než {gc_tueren_autodoor_close}."
+  }
+}

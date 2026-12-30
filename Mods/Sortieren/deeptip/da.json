@@ -1,0 +1,21 @@
+{
+  "$locale": "da",
+  "gc.sortieren": {
+    "title": "Sortering",
+    "short": "Sorterer din oppakning og åbne kister med en knap eller en tast.",
+    "body": "Modden tilføjer [[gc.sortieren.sort|sortér]]-knapper til oppakningen og kisterne; låste genstande og hurtiglinjen bliver, hvor de er. Den hører til pakken **GC Client** ([[gc.kern.stufe|niveau]] 2 “Vanilla”) og kører kun hos dig; hvis en server kun tillader et lavere niveau, er den slået fra dér.\n\nRækkefølge, hurtiglinje, stakke og taster indstiller du i [[gc.option|GC Option-menuen]]; hele modden kan slås fra under fanen [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.sortieren.sort_mode"
+    ]
+  },
+  "gc.sortieren.sort": {
+    "title": "Sortér",
+    "short": "“Sortér”-knapper til oppakning og kister; hurtiglinjen og låste genstande bliver på plads.",
+    "body": "Din oppakning og hver åben kiste får en “Sortér”-knap og, hvis du vil, også en tast til hver. [[gc.sortieren.sort_mode|Rækkefølgen]] kan vælges; hvis det er slået til, slås ufuldstændige stakke af ens genstande sammen til fulde stakke.\n\nLåste genstande beholder deres plads, og i oppakningen også hurtiglinjen (øverste række), hvis du vil. Genstande med ekstra data som EpicLoot-magi slås aldrig sammen. Hvis resultatet ikke går præcist op, bliver alt, som det var."
+  },
+  "gc.sortieren.sort_mode": {
+    "title": "Sortér efter",
+    "short": "Rækkefølge ved sortering: kategori, navn, vægt eller værdi.",
+    "body": "- **Kategori** (standard): våben, skjolde, værktøj og fakler, derefter rustning, smykker, ammunition, forbrugsvarer, fisk, materialer, trofæer og alt andet; inden for en kategori efter navn og kvalitet.\n- **Navn:** alfabetisk på dit sprog, højere kvalitet først.\n- **Vægt:** tungeste stakke først (vægt gange antal).\n- **Værdi:** mest værdifulde stakke først (værdi gange antal).\n\nStakke med samme vægt eller værdi ordnes efter navn."
+  }
+}

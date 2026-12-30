@@ -1,0 +1,40 @@
+{
+  "$locale": "zh",
+  "gc.kompass": {
+    "title": "指南针（模组）",
+    "short": "屏幕顶部的指南针条，显示地图标记点、其他玩家和一个金色目标。",
+    "body": "该模组在屏幕顶部添加了[[gc.kompass.compass|指南针]]，其中显示你的[[gc.kompass.target|指南针目标]]和其他玩家的[[gc.kompass.pings|Ping标记]]。它属于**GC Client**包（[[gc.kern.stufe|等级]]1“极原版”），只改变显示效果，只在你这一端运行，因此在任何服务器上都有效。\n\n大小、视野范围、探测距离以及显示的内容都在[[gc.option|GC Option菜单]]中设置；整个模组可以在[[gc.modswitch|模组]]标签页中关闭。",
+    "see": [
+      "gc.kompass.compass_focus_key",
+      "gc.kompass.compass_offset"
+    ]
+  },
+  "gc.kompass.compass": {
+    "title": "指南针",
+    "short": "屏幕顶部的指南针条，显示方位、地图标记点、其他玩家和你的目标。",
+    "body": "指南针条会按你的视线方向显示方位和你地图上的标记点，也包括商人和其他带有地图图标的地点，以及在地图上可见的其他玩家。你的[[gc.kompass.target|目标]]和[[gc.kompass.pings|Ping标记]]始终高亮显示；其他标记点会随距离变远而变小、变淡，超出{gc_kompass_compass_range}后就隐藏。\n\n在地图分类筛选中关闭的内容，这里也不会显示；已勾选的标记点只在你需要时才显示。在没有地图的世界中，只会保留方位。指南针会随HUD一起消失，在打开大地图或大的[[gc.dungeonkarte.dungeonmap|地下城地图]]时也会隐藏。"
+  },
+  "gc.kompass.target": {
+    "title": "指南针目标",
+    "short": "一个地图标记点，在地图上为金色，并在指南针上始终高亮显示。",
+    "body": "按住[[gc.kompass.compass_focus_key|目标键]]（当前为{gc_kompass_compass_focus_key}）并点击大地图上的一个标记点：它就会成为你的目标，在地图上为金色，在[[gc.kompass.compass|指南针]]上始终高亮显示，即使超出范围也是如此。如果目标在你身后，它会停在边缘，并以«或»表示。\n\n再次按住该键点击目标或空白处，即可取消它；不按该键时，点击会像平常一样勾选该标记点。目标保存在角色上，按世界分别记录。将其他玩家设为目标时，会通过他的名字找到他，并在他离线期间保持等待。",
+    "aliases": [
+      "指南针目标"
+    ]
+  },
+  "gc.kompass.pings": {
+    "title": "Ping标记",
+    "short": "玩家在地图上用鼠标中键设置的标记；在指南针上显示为蓝色。",
+    "body": "有人用鼠标中键点击地图时，Valheim会在那里显示约5秒钟的Ping标记。在这段时间里，[[gc.kompass.compass|指南针]]会以蓝色将其高亮显示，并显示其名称，如果你愿意，还会显示距离。和[[gc.kompass.target|目标]]一样，它的出现与范围无关。"
+  },
+  "gc.kompass.compass_focus_key": {
+    "title": "按键：选择目标",
+    "short": "按住此键并点击大地图上的一个标记点：它就会成为你的指南针目标。",
+    "body": "当前为{gc_kompass_compass_focus_key}。按住该键时，点击大地图上的标记点会将其设为你的[[gc.kompass.target|目标]]，点击目标或空白处则取消目标。没有设置按键时，无法选择目标。"
+  },
+  "gc.kompass.compass_offset": {
+    "title": "与顶部的距离",
+    "short": "指南针条与屏幕上边缘之间的距离。",
+    "body": "当前为{gc_kompass_compass_offset}。顶部中央的首领条和袭击条会自动把[[gc.kompass.compass|指南针]]向下推，而不是遮住它；只有当指南针条挡住了其他东西时，你才需要用到这个距离。"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$locale": "cs",
+  "gc.kisteleeren": {
+    "title": "Vyprázdnit truhlu",
+    "short": "Shift+E u truhly vyndá vše, aniž by ji otevřel.",
+    "body": "Mod přidává [[gc.kisteleeren.quicktake|vyprazdňování pomocí Shift+E]]: podrž Shift a použij kontejner, aby se vyprázdnil, aniž by se otevřelo jeho okno. Patří do balíčku **GC Client** ([[gc.kern.stufe|úroveň]] 2 „Vanilla“) a běží jen u tebe; pokud server povoluje jen nižší úroveň, je tam vypnutý.\n\nKlávesa se nastavuje v [[gc.option|nabídce GC Option]]; celý mod lze vypnout na kartě [[gc.modswitch|Mody]]."
+  },
+  "gc.kisteleeren.quicktake": {
+    "title": "Vyprázdnit truhlu pomocí Shift+E",
+    "short": "Podrž Shift a použij truhlu, vozík nebo loď: vyndá vše, aniž by ji otevřel.",
+    "body": "Podrž klávesu (právě {gc_kisteleeren_quicktake_key}) a použij kontejner klávesou E: místo okna mod vyndá vše, co se vejde do tvého inventáře, a ohlásí, kolik předmětů to bylo. Samotné E otevře jako obvykle, podržení E ukládá stohy jako ve Vanille, a když dorazíš ve sprintu, otevře se normálně.\n\nPlatí stejná pravidla jako při otevírání, například strážci a soukromí. Zamčené předměty zůstanou v truhle a u propojených truhel se vyprázdní jen ta, na kterou se díváš."
+  }
+}

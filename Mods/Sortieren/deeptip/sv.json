@@ -1,0 +1,21 @@
+{
+  "$locale": "sv",
+  "gc.sortieren": {
+    "title": "Sortering",
+    "short": "Sorterar ditt inventarium och öppna kistor med en knapp eller en tangent.",
+    "body": "Modden lägger till [[gc.sortieren.sort|sorteringsknappar]] i inventariet och kistor; låsta föremål och snabbfältet stannar där de är. Den tillhör paketet **GC Client** ([[gc.kern.stufe|nivå]] 2 ”Vanilla”) och körs bara hos dig; om en server bara tillåter en lägre nivå är den av där.\n\nOrdning, snabbfält, staplar och tangenter ställs in i [[gc.option|menyn GC Option]]; hela modden kan stängas av i fliken [[gc.modswitch|Moddar]].",
+    "see": [
+      "gc.sortieren.sort_mode"
+    ]
+  },
+  "gc.sortieren.sort": {
+    "title": "Sortera",
+    "short": "Knappar för ”Sortera” i inventarium och kistor; snabbfält och låsta föremål stannar på plats.",
+    "body": "Ditt inventarium och varje öppen kista får en ”Sortera”-knapp, och om du vill även en tangent för vardera. [[gc.sortieren.sort_mode|Ordningen]] kan väljas; om det är aktiverat slås ofullständiga staplar av lika föremål ihop till fulla staplar.\n\nLåsta föremål behåller sin plats, och i inventariet även snabbfältet (översta raden) om du vill. Föremål med extra data som EpicLoot-magi slås aldrig ihop. Om resultatet inte går ihop exakt förblir allt som det var."
+  },
+  "gc.sortieren.sort_mode": {
+    "title": "Sortera efter",
+    "short": "Ordning vid sortering: kategori, namn, vikt eller värde.",
+    "body": "- **Kategori** (standard): vapen, sköldar, verktyg och facklor, sedan rustning, smycken, ammunition, förbrukningsvaror, fisk, material, troféer och allt annat; inom en kategori efter namn och kvalitet.\n- **Namn:** alfabetiskt på ditt språk, högre kvalitet först.\n- **Vikt:** tyngsta staplarna först (vikt gånger antal).\n- **Värde:** mest värdefulla staplarna först (värde gånger antal).\n\nStaplar med lika vikt eller värde ordnas efter namn."
+  }
+}

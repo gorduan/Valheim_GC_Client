@@ -1,0 +1,21 @@
+{
+  "$locale": "cs",
+  "gc.sortieren": {
+    "title": "Třídění (mod)",
+    "short": "Třídí tvůj inventář a otevřené truhly tlačítkem nebo klávesou.",
+    "body": "Mod přidává do inventáře a truhel tlačítka pro [[gc.sortieren.sort|třídění]]; zamčené předměty a rychlá lišta zůstávají, kde jsou. Patří do balíčku **GC Client** ([[gc.kern.stufe|úroveň]] 2 „Vanilla“) a běží jen u tebe; pokud server povoluje jen nižší úroveň, je tam vypnutý.\n\nPořadí, rychlá lišta, hromady a klávesy se nastavují v [[gc.option|nabídce GC Option]]; celý mod lze vypnout na kartě [[gc.modswitch|Mody]].",
+    "see": [
+      "gc.sortieren.sort_mode"
+    ]
+  },
+  "gc.sortieren.sort": {
+    "title": "Třídit",
+    "short": "Tlačítka „Třídit“ pro inventář a truhly; rychlá lišta a zamčené předměty zůstanou na místě.",
+    "body": "Tvůj inventář a každá otevřená truhla dostanou tlačítko „Třídit“ a na přání také klávesu pro každé z nich. [[gc.sortieren.sort_mode|Pořadí]] lze zvolit; je-li to zapnuté, rozdělané hromady stejných předmětů se slučují do plných hromad.\n\nZamčené předměty si drží své místo a v inventáři na přání také rychlá lišta (horní řada). Předměty s dodatečnými daty, například magie z EpicLoot, se nikdy neslučují. Pokud výsledek přesně nevychází, vše zůstane tak, jak to bylo."
+  },
+  "gc.sortieren.sort_mode": {
+    "title": "Třídit podle",
+    "short": "Pořadí při třídění: kategorie, název, váha nebo hodnota.",
+    "body": "- **Kategorie** (výchozí): zbraně, štíty, nástroje a pochodně, potom zbroj, šperky, munice, spotřební předměty, ryby, materiály, trofeje a vše ostatní; v rámci kategorie podle názvu a kvality.\n- **Název:** abecedně ve tvém jazyce, vyšší kvalita první.\n- **Váha:** nejtěžší hromady první (váha krát množství).\n- **Hodnota:** nejcennější hromady první (hodnota krát množství).\n\nHromady se stejnou váhou nebo hodnotou jsou seřazeny podle názvu."
+  }
+}

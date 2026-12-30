@@ -1,0 +1,35 @@
+{
+  "$locale": "zh",
+  "gc.portalschutz": {
+    "title": "传送门保护",
+    "short": "重命名传送门前会先询问，并记住它之前的名称。",
+    "body": "该模组添加了[[gc.portalschutz.portalguard|传送门名称保护]]：重命名前会先确认，名称未改变时不会断开连接，还有一个可以恢复的[[gc.portalschutz.previous|旧名称]]。它属于**GC Client**包（[[gc.kern.stufe|等级]]1“极原版”），只在你这一端运行，在任何服务器上都有效。\n\n请在[[gc.option|GC Option菜单]]中进行设置；整个模组可以在[[gc.modswitch|模组]]标签页中关闭。",
+    "see": [
+      "gc.portalschutz.portalguard_confirm",
+      "gc.portalschutz.portalguard_key"
+    ]
+  },
+  "gc.portalschutz.portalguard": {
+    "title": "传送门名称保护",
+    "short": "每次重命名传送门前都会确认；确认未改变的名称不再断开连接。",
+    "body": "在Valheim中，只要用未改变的名称确认重命名对话框，就会断开连接，而不小心按下E和回车就会覆盖名称。有了这项保护，未改变的确认不会产生任何后果，并且在对已有名称的传送门进行任何真正的重命名前，都会出现[[gc.portalschutz.portalguard_confirm|确认提示]]。与原版一样，仍允许使用空名称，因为没有名称的传送门之间也会相互连接。\n\n传送门会记住它的[[gc.portalschutz.previous|旧名称]]；用[[gc.portalschutz.portalguard_key|按键]]可以把它找回来。"
+  },
+  "gc.portalschutz.previous": {
+    "title": "旧名称",
+    "short": "传送门在上次重命名之前使用的名称；可以恢复。",
+    "body": "每次重命名时，传送门都会记住它原来的名称，并在悬停文字中显示出来。按住[[gc.portalschutz.portalguard_key|按键]]（当前为{gc_portalschutz_portalguard_key}）并使用传送门，会弹出确认提示，询问是否让它重新使用该名称。\n\n使用Guilds_Vehicle时，在传送门处按Shift+E会打开它的公会菜单；此时你可以在重命名时通过名称列表恢复旧名称。",
+    "aliases": [
+      "旧名称"
+    ]
+  },
+  "gc.portalschutz.portalguard_confirm": {
+    "title": "重命名前询问",
+    "short": "给已有名称的传送门改名前，先弹出“从X重命名为Y？”的确认提示。",
+    "body": "该确认提示会警告：使用旧名称的传送门将失去连接。它只会出现在已经有名称的传送门上；在传送门名称模组的列表中点击则不会询问。关闭：重命名时不确认，但未改变的确认仍然不会产生任何后果。"
+  },
+  "gc.portalschutz.portalguard_key": {
+    "title": "按键：恢复旧名称",
+    "short": "按住此键并使用传送门：会询问是否让它重新使用之前的名称。",
+    "body": "当前为{gc_portalschutz_portalguard_key}（默认为Shift，即Shift+E）。单按E仍会打开重命名对话框。如果传送门没有[[gc.portalschutz.previous|旧名称]]，会有一条提示消息说明；在他人的守护石范围内，仍然照常适用守护石的锁定。"
+  }
+}

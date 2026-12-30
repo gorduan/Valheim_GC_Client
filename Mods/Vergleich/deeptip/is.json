@@ -1,0 +1,29 @@
+{
+  "$locale": "is",
+  "gc.vergleich": {
+    "title": "Búnaðarsamanburður (mod)",
+    "short": "Sýnir við hlið ábendingarinnar hvað þú klæðist og hvað breytist ef þú setur hlutinn á.",
+    "body": "Modið bætir við [[gc.vergleich.compare|búnaðarsamanburði]]: þegar þú bendir á búnað sýnir kassi við hlið hans hvað þú klæðist og hvað breytist ef þú setur hann á. Það tilheyrir pakkanum **GC Client** ([[gc.kern.stufe|stig]] 1 „Mjög vanilla“), breytir aðeins birtingunni, keyrir aðeins hjá þér og virkar því á hverjum netþjóni.\n\nÍ [[gc.option|GC Option valmyndinni]] stillirðu aðallega [[gc.vergleich.compare_mode|hvenær samanburðurinn birtist]]; hægt er að slökkva á öllu modinu á flipanum [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.vergleich.values"
+    ]
+  },
+  "gc.vergleich.compare": {
+    "title": "Búnaðarsamanburður",
+    "short": "Kassinn „Klæðist“ við hlið ábendingarinnar: hverju það myndi skipta út, ávinningur grænn, tap rautt.",
+    "body": "Þegar þú bendir á vopn, skjöld, fatnað, skartgrip eða skotfæri í eignaskránni, í kistu eða hjá kaupmanni birtist kassinn „Klæðist“ við hlið ábendingarinnar með því sem það myndi skipta út. Efst í honum eru [[gc.vergleich.values|munirnir]], ávinningur grænn og tap rautt, og fyrir neðan þá, ef þú vilt, full ábending hlutarins sem er skipt út.\n\nHeildarbúnaðurinn fyrir og eftir er borinn saman eftir reglum Valheim: tvíhendis vopn telst á móti einhendis vopni og skildi saman, og vopn í slíðri teljast sem sett á. Ef hluturinn skiptir engu út kemur enginn kassi. [[gc.vergleich.compare_mode|Hvenær hann birtist]] er undir þér komið.",
+    "aliases": [
+      "búnaðarsamanburður"
+    ]
+  },
+  "gc.vergleich.values": {
+    "title": "Samanburðartölur",
+    "short": "Það sem kassinn „Klæðist“ ber saman: brynja, skaði, vörn, stuðlar, þyngd, sett og áhrif.",
+    "body": "Kassinn telur aðeins upp gildi sem breytast þegar þú setur hlutinn á:\n- [[valheim.combat.armor|brynja]] og viðnám gegn hverri [[valheim.damage.overview|skaðategund]]\n- skaði eftir tegund, samtals líka þegar nokkrar breytast; auk kostnaðar í [[valheim.stat.stamina|þoli]], [[valheim.stat.eitr|seiði]] og [[valheim.stat.health|lífskrafti]], [[valheim.combat.knockback|afturkasts]] og [[valheim.combat.backstab|bakstungu]]\n- [[valheim.combat.blockpower|varnarbrynja]], [[valheim.combat.blockforce|varnarkraftur]] og [[valheim.combat.parrybonus|fráslagsstyrkur]]\n- [[valheim.item.movement|hraði]] og aðrir búnaðarstuðlar eins og þolnotkun, auk seiðendurnýjunar\n- þyngd og [[valheim.item.durability|ending]]\n- [[valheim.item.seteffect|settáhrif]] og áhrif sem vinnast eða tapast\n\nAllt er reiknað eins og í leiknum. Með EpicLoot teljast galdrarnir með, og eigin samanburður EpicLoot (vinstri Ctrl) er sleppt meðan kassinn er sýndur."
+  },
+  "gc.vergleich.compare_mode": {
+    "title": "Hvenær sýna",
+    "short": "Hvort búnaðarsamanburðurinn birtist alltaf, aðeins meðan lykill er haldinn eða er kveiktur og slökktur með lykli.",
+    "body": "- **Alltaf** (sjálfgefið): hvenær sem þú bendir á viðeigandi hlut.\n- **Haltu inni:** aðeins meðan þú heldur lyklinum inni, núna {gc_vergleich_compare_key}.\n- **Víxla:** lykillinn kveikir og slekkur á [[gc.vergleich.compare|samanburðinum]], og skilaboð segja þér stöðuna.\n\nVíxlun virkar aðeins meðan eignaskráin eða kaupmaður er opinn, því Shift er líka að hlaupa."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$locale": "tr",
+  "gc.sortieren": {
+    "title": "Sıralama",
+    "short": "Envanterini ve açık sandıkları bir düğmeyle veya bir tuşla sıralar.",
+    "body": "Mod, envantere ve sandıklara [[gc.sortieren.sort|sırala]] düğmeleri ekler; kilitli eşyalar ve arayüz çubuğu olduğu yerde kalır. **GC Client** paketine ([[gc.kern.stufe|seviye]] 2 “Vanilla”) aittir ve yalnızca senin tarafında çalışır; bir sunucu yalnızca daha düşük bir seviyeye izin veriyorsa orada kapalıdır.\n\nSıra, arayüz çubuğu, yığınlar ve tuşlar [[gc.option|GC Option menüsünde]] ayarlanır; modun tamamı [[gc.modswitch|Modlar]] sekmesinden kapatılabilir.",
+    "see": [
+      "gc.sortieren.sort_mode"
+    ]
+  },
+  "gc.sortieren.sort": {
+    "title": "Sırala",
+    "short": "Envanter ve sandıklar için “Sırala” düğmeleri; arayüz çubuğu ve kilitli eşyalar yerinde kalır.",
+    "body": "Envanterin ve açık her sandık bir “Sırala” düğmesi alır, istersen her biri için bir tuş da. [[gc.sortieren.sort_mode|Sıra]] seçilebilir; etkinse aynı eşyaların kısmi yığınları dolu yığınlarda birleştirilir.\n\nKilitli eşyalar yuvalarını korur ve envanterde istersen arayüz çubuğu (üst satır) da. EpicLoot büyüsü gibi ek veri taşıyan eşyalar asla birleştirilmez. Sonuç tam olarak tutmazsa her şey olduğu gibi kalır."
+  },
+  "gc.sortieren.sort_mode": {
+    "title": "Sıralama ölçütü",
+    "short": "Sıralarken düzen: kategori, ad, ağırlık veya değer.",
+    "body": "- **Kategori** (varsayılan): silahlar, kalkanlar, aletler ve meşaleler, sonra zırh, takılar, cephane, tüketilebilir eşyalar, balıklar, malzemeler, av ganimetleri ve geri kalan her şey; bir kategorinin içinde ada ve kaliteye göre.\n- **Ad:** dilinde alfabetik, yüksek kalite önce.\n- **Ağırlık:** en ağır yığınlar önce (ağırlık çarpı miktar).\n- **Değer:** en değerli yığınlar önce (değer çarpı miktar).\n\nEşit ağırlıktaki veya değerdeki yığınlar ada göre sıralanır."
+  }
+}

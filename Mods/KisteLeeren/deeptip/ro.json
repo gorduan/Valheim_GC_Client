@@ -1,0 +1,13 @@
+{
+  "$locale": "ro",
+  "gc.kisteleeren": {
+    "title": "Golește cufărul",
+    "short": "Shift+E la un cufăr scoate tot din el, fără să-l deschizi.",
+    "body": "Modul adaugă [[gc.kisteleeren.quicktake|golirea cu Shift+E]]: ține apăsat Shift și folosește un container ca să-l golești fără să-i deschizi fereastra. Face parte din pachetul **GC Client** ([[gc.kern.stufe|nivel]] 2 „Vanilla”) și funcționează doar la tine; dacă un server permite doar un nivel mai mic, acolo este oprit.\n\nTasta o setezi în [[gc.option|meniul GC Option]]; întregul mod poate fi oprit din fila [[gc.modswitch|Mods]]."
+  },
+  "gc.kisteleeren.quicktake": {
+    "title": "Golește un cufăr cu Shift+E",
+    "short": "Ține apăsat Shift și folosește un cufăr, o căruță sau o navă: ia tot, fără să deschidă.",
+    "body": "Ține apăsată tasta (acum {gc_kisteleeren_quicktake_key}) și folosește un container cu E: în loc de fereastră, modul scoate tot ce încape în inventarul tău și raportează câte obiecte a luat. E singur deschide ca de obicei, E ținut apăsat așază stack-uri ca în vanilla, iar dacă ajungi alergând în sprint, cufărul se deschide normal.\n\nSe aplică aceleași reguli ca la deschidere, de exemplu barierele și confidențialitatea. Obiectele blocate rămân în cufăr, iar la cufere conectate se golește doar cel la care te uiți."
+  }
+}

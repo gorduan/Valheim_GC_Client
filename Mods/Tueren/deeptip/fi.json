@@ -1,0 +1,35 @@
+{
+  "$locale": "fi",
+  "gc.tueren": {
+    "title": "Automaattiovet (modi)",
+    "short": "Ovet aukeavat edessäsi ja sulkeutuvat takanasi; vaarassa mikään ei aukea itsestään.",
+    "body": "Modi tuo [[gc.tueren.autodoor|automaattiovet]]: ovet aukeavat, kun tulet, ja sulkeutuvat takanasi, paitsi [[gc.tueren.danger|vaarassa]]. Se kuuluu **GC Client** -pakettiin ([[gc.kern.stufe|taso]] 3 ”Vanilja+”) ja toimii vain sinulla; jos palvelin sallii vain alemman tason, se on siellä pois päältä.\n\nEtäisyydet, vaaran säännöt ja taukonäppäimen asetat [[gc.option|GC Option -valikossa]]; koko modin voi kytkeä pois [[gc.modswitch|Modit]]-välilehdellä.",
+    "see": [
+      "gc.tueren.autodoor_enemy",
+      "gc.tueren.autodoor_danger"
+    ]
+  },
+  "gc.tueren.autodoor": {
+    "title": "Automaattiovet",
+    "short": "Ovet aukeavat, kun tulet lähemmäs, ja sulkeutuvat takanasi, paitsi vaarassa.",
+    "body": "Kun tulet ovea lähemmäs kuin {gc_tueren_autodoor_open}, se aukeaa; kun kaikki pelaajat ovat kauempana kuin {gc_tueren_autodoor_close}, modi sulkee sen taas, mutta vain ovet, jotka se avasi itse. Ovet avataan kuin käsin, joten kaikki näkevät saman tilan.\n\n[[gc.tueren.danger|Vaarassa]] mikään ei aukea itsestään. Avaimellisia ovia, kuten krypteissä, ovia, joita ei voi sulkea, ja ovia muiden suojeluskivien alueella se ei koskaan käytä. Ennen teleportausta, kuolemaa ja uloskirjautumista se sulkee avaamansa ovet.",
+    "aliases": [
+      "Automaattiovet"
+    ]
+  },
+  "gc.tueren.danger": {
+    "title": "Vaara (ovet)",
+    "short": "Vihollinen on hälytystilassa tai hyökkäys on käynnissä lähelläsi: silloin mikään ovi ei aukea itsestään.",
+    "body": "Vaara vallitsee niin kauan kuin vihamielinen olento [[gc.tueren.autodoor_enemy|vihollisetäisyyden]] sisällä on hälytystilassa tai raivostunut, sekä lähelläsi käynnissä olevan hyökkäyksen aikana, jos **Keskeytä hyökkäysten aikana** on päällä. Silloin [[gc.tueren.autodoor|automaattiovet]] eivät avaa mitään. [[gc.tueren.autodoor_danger|Sulje vaarassa]] -asetuksella myös modin avaamat ovet sulkeutuvat heti, kun kukaan ei seiso oviaukossa."
+  },
+  "gc.tueren.autodoor_enemy": {
+    "title": "Vihollisetäisyys",
+    "short": "Ei automatiikkaa, niin kauan kuin hälytystilassa oleva vihollinen on tällä säteellä.",
+    "body": "Nyt {gc_tueren_autodoor_enemy}. Vain vihamieliset olennot, jotka ovat hälytystilassa tai raivostuneita, lasketaan; kesyjä eläimiä ja eläimiä, jotka vain pakenevat, kuten peuroja ja jäniksiä, ei lasketa koskaan. 0 kytkee vihollistarkistuksen pois; hyökkäykset lasketaan silti, jos **Keskeytä hyökkäysten aikana** on päällä."
+  },
+  "gc.tueren.autodoor_danger": {
+    "title": "Sulje vaarassa",
+    "short": "Vaarassa modin avaamat ovet sulkeutuvat heti, kun kukaan ei seiso oviaukossa.",
+    "body": "Ovella seisoo se, joka on lähempänä kuin 1,2 m ovea; hänelle se pysyy auki. Ovet, jotka avasit käsin, pysyvät sellaisina kuin ovat. Pois päältä: [[gc.tueren.danger|vaarassa]] mikään ei enää aukea, mutta avoimet ovet sulkeutuvat vasta, kun kaikki ovat kauempana kuin {gc_tueren_autodoor_close}."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$locale": "zh",
+  "gc.umkreisernte": {
+    "title": "范围收割（模组）",
+    "short": "一次性收割你周围的植物以及同种类的所有可采集物。",
+    "body": "该模组添加了[[gc.umkreisernte.massharvest|范围收割]]：按住E会收集你周围更多同种类的东西。它属于**GC Client**包（[[gc.kern.stufe|等级]]3“原版+”），只在你这一端运行；如果服务器只允许更低的等级，它在那里就是关闭的。\n\n半径、每一步的数量以及包含哪些东西，都在[[gc.option|GC Option菜单]]中设置；整个模组可以在[[gc.modswitch|模组]]标签页中关闭。"
+  },
+  "gc.umkreisernte.massharvest": {
+    "title": "范围收割",
+    "short": "对着可采集的东西按住E，会收集周围更多同种类的东西。",
+    "body": "如果你对着植物或其他可采集的东西按住E，每个收割步骤（每0.2秒）还会在{gc_umkreisernte_massharvest_radius}范围内额外收集最多{gc_umkreisernte_massharvest_max}个相同的物体。只有同种类才会计入：对黄金按E只会收集黄金，对大麦按E只会收集大麦。\n\n农作物始终可用，[[gc.umkreisernte.massharvest_all|其他所有可采集的东西]]只有在开启时才可用。当**仅在按住时**开启时，单次按下E就像原版一样只收割一个物体。"
+  },
+  "gc.umkreisernte.massharvest_all": {
+    "title": "所有可采集物",
+    "short": "不只是农作物：还包括灌木、野生植物、蘑菇、石头、树枝、宝藏和地上的物品。",
+    "body": "开启：[[gc.umkreisernte.massharvest|范围收割]]会带走所有可以用E收集的东西，包括燧石、营地里的战利品和地上的物品，这些东西在按住E时Valheim原本不会捡起。关闭：只有农作物，也就是由种下的种子长出来的东西。始终只计入你瞄准的那一种。"
+  }
+}

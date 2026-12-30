@@ -1,0 +1,13 @@
+{
+  "$locale": "hr",
+  "gc.kisteleeren": {
+    "title": "Isprazni škrinju",
+    "short": "Shift+E na škrinji vadi sve van bez otvaranja.",
+    "body": "Mod dodaje [[gc.kisteleeren.quicktake|pražnjenje s Shift+E]]: drži Shift i koristi spremnik da ga isprazniš bez otvaranja prozora. Pripada paketu **GC Client** ([[gc.kern.stufe|nivo]] 2 „Vanilla“) i radi samo kod tebe; ako poslužitelj dopušta samo niži nivo, tamo je isključen.\n\nTipku postavljaš u [[gc.option|izborniku GC Option]]; cijeli mod može se isključiti na kartici [[gc.modswitch|Modovi]]."
+  },
+  "gc.kisteleeren.quicktake": {
+    "title": "Isprazni škrinju s Shift+E",
+    "short": "Drži Shift i koristi škrinju, kolica ili brod: uzima sve bez otvaranja.",
+    "body": "Drži tipku (trenutno {gc_kisteleeren_quicktake_key}) i koristi spremnik s E: umjesto prozora mod vadi sve što stane u tvoj ruksak i javlja koliko je predmeta uzeo. Samo E otvara kao i inače, držanje E odlaže hrpe kao u Vanilli, a ako dođeš u sprintu, škrinja se otvara normalno.\n\nVrijede ista pravila kao pri otvaranju, npr. stražarski kamenovi i privatnost. Zaključani predmeti ostaju u škrinji, a kod povezanih škrinja prazni se samo ona na koju gledaš."
+  }
+}

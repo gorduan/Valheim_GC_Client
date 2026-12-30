@@ -1,0 +1,35 @@
+{
+  "$locale": "it",
+  "gc.portalschutz": {
+    "title": "Protezione dei portali",
+    "short": "Chiede conferma prima di rinominare un portale e ricorda il nome precedente.",
+    "body": "La mod aggiunge la [[gc.portalschutz.portalguard|protezione del nome dei portali]]: una conferma prima di rinominare, nessun collegamento spezzato da nomi invariati e un [[gc.portalschutz.previous|nome precedente]] da ripristinare. Fa parte del pacchetto **GC Client** ([[gc.kern.stufe|livello]] 1 “Molto Vanilla”), gira solo dal tuo lato e funziona su qualsiasi server.\n\nImpostala nel [[gc.option|menu GC Option]]; l'intera mod può essere disattivata nella scheda [[gc.modswitch|Mod]].",
+    "see": [
+      "gc.portalschutz.portalguard_confirm",
+      "gc.portalschutz.portalguard_key"
+    ]
+  },
+  "gc.portalschutz.portalguard": {
+    "title": "Protezione del nome dei portali",
+    "short": "Conferma prima di ogni rinomina di un portale; confermare un nome invariato non spezza più un collegamento.",
+    "body": "In Valheim basta già confermare la finestra di rinomina con un nome invariato per spezzare il collegamento e una E e Invio accidentali sovrascrivono il nome. Con la protezione una conferma invariata non ha conseguenze e prima di ogni vera rinomina di un portale con un nome compare una [[gc.portalschutz.portalguard_confirm|conferma]]. I nomi vuoti restano consentiti come in Vanilla, perché anche i portali senza nome si collegano.\n\nIl portale ricorda il suo [[gc.portalschutz.previous|nome precedente]]; con il [[gc.portalschutz.portalguard_key|tasto]] lo riporti indietro."
+  },
+  "gc.portalschutz.previous": {
+    "title": "Nome precedente",
+    "short": "Il nome che un portale aveva prima dell'ultima rinomina; si può ripristinare.",
+    "body": "A ogni rinomina il portale ricorda il suo vecchio nome e il suo testo al passaggio del cursore lo mostra. Tieni premuto il [[gc.portalschutz.portalguard_key|tasto]] (attualmente {gc_portalschutz_portalguard_key}) e usa il portale: una conferma chiede se debba tornare a chiamarsi così.\n\nCon Guilds_Vehicle, Shift+E sul portale apre il suo menu della gilda; il vecchio nome lo ripristini allora dall'elenco dei nomi durante la rinomina.",
+    "aliases": [
+      "Nome precedente"
+    ]
+  },
+  "gc.portalschutz.portalguard_confirm": {
+    "title": "Chiedi prima di rinominare",
+    "short": "Conferma “rinominare da X a Y?” prima che un portale con un nome riceva un nuovo nome.",
+    "body": "La conferma avverte che i portali con il vecchio nome perdono il collegamento. Compare solo per i portali che hanno già un nome; un clic nell'elenco della mod Nomi dei portali non chiede nulla. Disattivo: rinomina senza conferma, mentre le conferme invariate continuano a non avere conseguenze."
+  },
+  "gc.portalschutz.portalguard_key": {
+    "title": "Tasto: ripristina il vecchio nome",
+    "short": "Tieni premuto questo tasto e usa il portale: ti viene chiesto se debba riprendere il nome precedente.",
+    "body": "Attualmente {gc_portalschutz_portalguard_key} (predefinito Shift, quindi Shift+E). E da solo apre ancora la finestra di rinomina. Se il portale non ha un [[gc.portalschutz.previous|nome precedente]], un messaggio lo segnala; nella zona della pietra guardiana di un altro vale come al solito il suo blocco."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "$locale": "lt",
+  "gc.tueren": {
+    "title": "Automatinės durys (modifikacija)",
+    "short": "Durys atsidaro prieš jus ir užsidaro už jūsų; pavojaus metu nieko pačios neatidaro.",
+    "body": "Modifikacija prideda [[gc.tueren.autodoor|automatines duris]]: durys atsidaro jums artėjant ir užsidaro už jūsų, išskyrus [[gc.tueren.danger|pavojaus]] metu. Ji priklauso paketui **GC Client** ([[gc.kern.stufe|lygis]] 3 „Vanilla+“) ir veikia tik pas jus; jei serveris leidžia tik žemesnį lygį, ten ji išjungta.\n\nAtstumus, taisykles pavojaus metu ir pauzės klavišą nustatote [[gc.option|GC Option meniu]]; visą modifikaciją galima išjungti skirtuke [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.tueren.autodoor_enemy",
+      "gc.tueren.autodoor_danger"
+    ]
+  },
+  "gc.tueren.autodoor": {
+    "title": "Automatinės durys",
+    "short": "Durys atsidaro jums artėjant ir užsidaro už jūsų, išskyrus pavojaus metu.",
+    "body": "Kai prie durų priartėjate arčiau nei {gc_tueren_autodoor_open}, jos atsidaro; kai visi žaidėjai nutolsta toliau nei {gc_tueren_autodoor_close}, modifikacija jas vėl uždaro, bet tik tas duris, kurias pati atidarė. Atidaroma kaip ranka, todėl visi mato tą pačią būseną.\n\n[[gc.tueren.danger|Pavojaus]] metu nieko pačios neatidaro. Durų su raktu, pavyzdžiui, kriptose, durų, kurių negalima uždaryti, ir durų svetimuose apsauginiuose akmenyse ji niekada nenaudoja. Prieš teleportaciją, mirtį ir atsijungimą ji uždaro savo atidarytas duris.",
+    "aliases": [
+      "automatinės durys"
+    ]
+  },
+  "gc.tueren.danger": {
+    "title": "Pavojus (durys)",
+    "short": "Priešas sujaudintas arba šalia vyksta antpuolis: tada jokios durys pačios neatsidaro.",
+    "body": "Pavojus yra tol, kol priešiška būtybė nustatytu [[gc.tueren.autodoor_enemy|atstumu iki priešo]] yra sujaudinta ar supykdyta, ir antpuolio šalia jūsų metu, jei įjungta **Pauzė antpuolių metu**. Tada [[gc.tueren.autodoor|automatinės durys]] nieko neatidaro. Su [[gc.tueren.autodoor_danger|Uždaryti pavojaus metu]] modifikacijos atidarytos durys taip pat užsidaro, vos niekas nebestovi tarpdury."
+  },
+  "gc.tueren.autodoor_enemy": {
+    "title": "Atstumas iki priešo",
+    "short": "Jokios automatikos, kol šiame spinduliu yra sujaudintas priešas.",
+    "body": "Šiuo metu {gc_tueren_autodoor_enemy}. Skaičiuojamos tik priešiškos būtybės, kurios sujaudintos ar supykdytos; prijaukinti gyvūnai ir gyvūnai, kurie tik bėga, pavyzdžiui, elniai ir kiškiai, neskaičiuojami niekada. 0 išjungia priešų patikrą; antpuoliai vis tiek skaičiuojami, jei įjungta **Pauzė antpuolių metu**."
+  },
+  "gc.tueren.autodoor_danger": {
+    "title": "Uždaryti pavojaus metu",
+    "short": "Pavojaus metu modifikacijos atidarytos durys užsidaro, vos niekas nebestovi tarpdury.",
+    "body": "Kas arčiau nei 1,2 m nuo durų, stovi tarpdury, ir jam jos lieka atviros. Rankomis atidarytos durys lieka tokios, kokios yra. Išjungta: [[gc.tueren.danger|pavojaus]] metu nieko daugiau neatsidaro, bet atviros durys užsidaro tik tada, kai visi nutolsta toliau nei {gc_tueren_autodoor_close}."
+  }
+}

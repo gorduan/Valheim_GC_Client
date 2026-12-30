@@ -1,0 +1,18 @@
+{
+  "$locale": "no",
+  "gc.umkreisernte": {
+    "title": "Områdehøsting (modd)",
+    "short": "Høster planter og alt som kan samles av samme sort rundt deg på en gang.",
+    "body": "Modden legger til [[gc.umkreisernte.massharvest|områdehøsting]]: å holde inne E samler mer av samme sort rundt deg. Den hører til pakken **GC Client** ([[gc.kern.stufe|nivå]] 3 «Vanilla+») og kjører bare hos deg; tillater en server bare et lavere nivå, er den av der.\n\nRadius, mengde per trinn og hva som er med, stilles inn i [[gc.option|GC Option-menyen]]; hele modden kan slås av i fanen [[gc.modswitch|Modder]]."
+  },
+  "gc.umkreisernte.massharvest": {
+    "title": "Områdehøsting",
+    "short": "Å holde inne E over noe som kan samles inn, samler mer av samme sort rundt det.",
+    "body": "Holder du inne E over en plante eller noe annet som kan samles inn, tar hvert innhøstingstrinn (hvert 0,2 s) også opptil {gc_umkreisernte_massharvest_max} like objekter innenfor {gc_umkreisernte_massharvest_radius}. Bare samme sort teller: E på gull samler bare gull, E på bygg bare bygg.\n\nAvlinger virker alltid, [[gc.umkreisernte.massharvest_all|alt annet som kan samles]] bare hvis det er slått på. Mens **Bare mens tasten holdes inne** er på, høster ett enkelt trykk på E bare ett objekt som i vanilla."
+  },
+  "gc.umkreisernte.massharvest_all": {
+    "title": "Alt som kan samles",
+    "short": "Ikke bare avlinger: også busker, ville planter, sopp, steiner, grener, skatter og gjenstander på bakken.",
+    "body": "På: [[gc.umkreisernte.massharvest|områdehøstingen]] tar alt du kan samle med E, inkludert flint, bytte fra leire og gjenstander på bakken, som Valheim ellers ikke plukker opp mens E holdes inne. Av: bare avlinger, altså det som vokser av plantede frø. Bare sorten du sikter på, teller."
+  }
+}

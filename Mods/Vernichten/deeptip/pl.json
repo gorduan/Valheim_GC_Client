@@ -1,0 +1,13 @@
+{
+  "$locale": "pl",
+  "gc.vernichten": {
+    "title": "Niszczenie",
+    "short": "Niszczy przedmioty przyciskiem przy ekwipunku lub klawiszem, po potwierdzeniu.",
+    "body": "Mod dodaje przy ekwipunku przycisk do [[gc.vernichten.trash|niszczenia przedmiotów]] i klawisz do tego; założone i zablokowane przedmioty są chronione. Należy do pakietu **GC Client** ([[gc.kern.stufe|poziom]] 2 „Vanilla”) i działa tylko po twojej stronie; jeśli serwer dopuszcza tylko niższy poziom, jest tam wyłączony.\n\nPotwierdzenie, przycisk i klawisz ustawiasz w [[gc.option|menu GC Option]]; cały mod można wyłączyć w zakładce [[gc.modswitch|Mody]]."
+  },
+  "gc.vernichten.trash": {
+    "title": "Niszczenie przedmiotów",
+    "short": "Przycisk „Zniszcz” przy ekwipunku i klawisz nad przedmiotem; nigdy założone ani zablokowane przedmioty.",
+    "body": "Podnieś przedmiot myszą i kliknij przycisk „Zniszcz” przy ekwipunku albo wskaż przedmiot w ekwipunku lub w otwartej skrzyni i naciśnij klawisz (domyślnie Delete, obecnie {gc_vernichten_trash_key}). Przycisk niszczy podniesioną ilość, klawisz cały stos.\n\nDomyślnie najpierw pojawia się potwierdzenie, ponieważ zniszczone przedmioty znikają na zawsze. Założone przedmioty najpierw zdejmij; zablokowanych przedmiotów nie da się zniszczyć nigdy."
+  }
+}

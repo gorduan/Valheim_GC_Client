@@ -1,0 +1,18 @@
+{
+  "$locale": "nl",
+  "gc.umkreisernte": {
+    "title": "Oogsten in de omgeving (mod)",
+    "short": "Oogst planten en alles wat oppakbaar is van dezelfde soort in je omgeving in één keer.",
+    "body": "De mod voegt het [[gc.umkreisernte.massharvest|oogsten in de omgeving]] toe: E ingedrukt houden verzamelt in je omgeving meer van dezelfde soort. Hij hoort bij het pakket **GC Client** ([[gc.kern.stufe|level]] 3 “Vanilla+”) en draait alleen bij jou; staat een server alleen een lager level toe, dan is hij daar uit.\n\nStraal, hoeveelheid per stap en wat er allemaal wordt meegenomen stel je in het [[gc.option|GC Option-menu]] in; de hele mod kun je uitschakelen op het tabblad [[gc.modswitch|Mods]]."
+  },
+  "gc.umkreisernte.massharvest": {
+    "title": "Oogsten in de omgeving",
+    "short": "E ingedrukt houden boven iets oppakbaars verzamelt in de omgeving meer van dezelfde soort.",
+    "body": "Houd je E ingedrukt boven een plant of iets anders wat je kunt oppakken, dan neemt elke oogststap (elke 0,2 s) ook maximaal {gc_umkreisernte_massharvest_max} gelijke objecten binnen {gc_umkreisernte_massharvest_radius} mee. Alleen dezelfde soort telt: E op goud verzamelt alleen goud, E op gerst alleen gerst.\n\nGewassen werken altijd, [[gc.umkreisernte.massharvest_all|al het andere oppakbare]] alleen als het is ingeschakeld. Zolang **Alleen tijdens ingedrukt houden** aan staat, oogst een enkele druk op E net als in vanilla maar één object."
+  },
+  "gc.umkreisernte.massharvest_all": {
+    "title": "Alles wat oppakbaar is",
+    "short": "Niet alleen gewassen: ook struiken, wilde planten, paddenstoelen, stenen, takken, schatten en items op de grond.",
+    "body": "Aan: het [[gc.umkreisernte.massharvest|oogsten in de omgeving]] neemt alles mee wat je met E kunt oppakken, ook vuursteen, buit in kampen en items op de grond, die Valheim anders niet oppakt zolang je E ingedrukt houdt. Uit: alleen gewassen, dus wat groeit uit geplante zaden. Alleen de soort waar je op richt, telt."
+  }
+}

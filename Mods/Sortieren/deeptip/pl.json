@@ -1,0 +1,21 @@
+{
+  "$locale": "pl",
+  "gc.sortieren": {
+    "title": "Sortowanie",
+    "short": "Sortuje ekwipunek i otwarte skrzynie przyciskiem lub klawiszem.",
+    "body": "Mod dodaje do ekwipunku i skrzyń przyciski [[gc.sortieren.sort|sortowania]]; zablokowane przedmioty i pasek szybkiego wyboru pozostają na swoich miejscach. Należy do pakietu **GC Client** ([[gc.kern.stufe|poziom]] 2 „Vanilla”) i działa tylko po twojej stronie; jeśli serwer dopuszcza tylko niższy poziom, jest tam wyłączony.\n\nKolejność, pasek szybkiego wyboru, stosy i klawisze ustawiasz w [[gc.option|menu GC Option]]; cały mod można wyłączyć w zakładce [[gc.modswitch|Mody]].",
+    "see": [
+      "gc.sortieren.sort_mode"
+    ]
+  },
+  "gc.sortieren.sort": {
+    "title": "Sortuj",
+    "short": "Przyciski „Sortuj” w ekwipunku i skrzyniach; pasek szybkiego wyboru i zablokowane przedmioty zostają na miejscu.",
+    "body": "Twój ekwipunek i każda otwarta skrzynia mają przycisk „Sortuj”, a jeśli chcesz, także osobny klawisz. [[gc.sortieren.sort_mode|Kolejność]] można wybrać; jeśli jest to włączone, niepełne stosy takich samych przedmiotów są łączone w pełne stosy.\n\nZablokowane przedmioty zachowują swoje miejsce, a w ekwipunku, jeśli chcesz, także pasek szybkiego wyboru (górny rząd). Przedmioty z dodatkowymi danymi, takie jak magia EpicLoot, nigdy nie są łączone. Jeśli wynik nie zgadza się dokładnie, wszystko zostaje tak, jak było."
+  },
+  "gc.sortieren.sort_mode": {
+    "title": "Sortuj według",
+    "short": "Kolejność przy sortowaniu: kategoria, nazwa, ciężar lub wartość.",
+    "body": "- **Kategoria** (domyślnie): broń, tarcze, narzędzia i pochodnie, potem pancerz, biżuteria, amunicja, zużywalne, ryby, materiały, trofea i reszta; w obrębie kategorii według nazwy i jakości.\n- **Nazwa:** alfabetycznie w twoim języku, wyższa jakość najpierw.\n- **Ciężar:** najcięższe stosy najpierw (ciężar razy ilość).\n- **Wartość:** najcenniejsze stosy najpierw (wartość razy ilość).\n\nStosy o takim samym ciężarze lub wartości są ułożone według nazwy."
+  }
+}

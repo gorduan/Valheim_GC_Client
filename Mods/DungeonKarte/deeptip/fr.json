@@ -1,0 +1,16 @@
+{
+  "$locale": "fr",
+  "gc.dungeonkarte": {
+    "title": "Carte du donjon (mod)",
+    "short": "Une carte pour les donjons, petite dans le coin et grande avec la touche de la carte.",
+    "body": "Le mod ajoute la [[gc.dungeonkarte.dungeonmap|carte du donjon]], qui dessine chaque salle où vous entrez dans les donjons ; tant que sa grande carte est ouverte, la [[gc.kompass.compass|boussole]] disparaît. Il fait partie du paquet **GC Client** ([[gc.kern.stufe|niveau]] 3 « Vanilla+ ») et ne fonctionne que de votre côté ; si un serveur n'autorise qu'un niveau inférieur, il y est désactivé.\n\nLa taille et l'échelle de la petite carte se règlent dans le [[gc.option|menu GC Option]] ; le mod peut être entièrement désactivé dans l'onglet [[gc.modswitch|Mods]]."
+  },
+  "gc.dungeonkarte.dungeonmap": {
+    "title": "Carte du donjon",
+    "short": "Dans les donjons, une carte dessine chaque salle où vous entrez ; la touche de la carte l'affiche en grand.",
+    "body": "Dans les chambres funéraires, les cryptes, les grottes et les mines, chaque salle est considérée comme explorée dès que vous y entrez et apparaît sur la carte avec ses passages ; les autres étages sont estompés. En petit, elle se trouve en haut à droite, de taille {gc_dungeonkarte_dungeonmap_size} avec {gc_dungeonkarte_dungeonmap_zoom} pixels par mètre ; la touche de la carte (M) l'affiche en grand, Échap la ferme.\n\nLes salles explorées sont enregistrées sur le personnage, par monde et par donjon. Si vous le souhaitez, le mod masque la minicarte normale dans les donjons, qui n'y montrerait que le monde en surface. Dans les mondes sans carte, il n'y a pas non plus de carte du donjon.",
+    "aliases": [
+      "carte du donjon"
+    ]
+  }
+}

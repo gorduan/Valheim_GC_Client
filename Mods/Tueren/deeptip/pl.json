@@ -1,0 +1,35 @@
+{
+  "$locale": "pl",
+  "gc.tueren": {
+    "title": "Drzwi automatyczne (mod)",
+    "short": "Drzwi otwierają się przed tobą i zamykają za tobą; w niebezpieczeństwie nic nie otwiera się samo.",
+    "body": "Mod dodaje [[gc.tueren.autodoor|drzwi automatyczne]]: drzwi otwierają się, gdy podchodzisz, i zamykają się za tobą, z wyjątkiem [[gc.tueren.danger|niebezpieczeństwa]]. Należy do pakietu **GC Client** ([[gc.kern.stufe|poziom]] 3 „Vanilla+”) i działa tylko po twojej stronie; jeśli serwer dopuszcza tylko niższy poziom, jest tam wyłączony.\n\nOdległości, zasady w niebezpieczeństwie i klawisz do wstrzymania ustawiasz w [[gc.option|menu GC Option]]; cały mod można wyłączyć w zakładce [[gc.modswitch|Mody]].",
+    "see": [
+      "gc.tueren.autodoor_enemy",
+      "gc.tueren.autodoor_danger"
+    ]
+  },
+  "gc.tueren.autodoor": {
+    "title": "Drzwi automatyczne",
+    "short": "Drzwi otwierają się, gdy podchodzisz bliżej, i zamykają za tobą, z wyjątkiem niebezpieczeństwa.",
+    "body": "Gdy zbliżysz się do drzwi na mniej niż {gc_tueren_autodoor_open}, otwierają się; gdy wszyscy gracze są dalej niż {gc_tueren_autodoor_close}, mod zamyka je z powrotem, ale tylko drzwi, które sam otworzył. Drzwi otwierane są jak ręcznie, więc wszyscy widzą ten sam stan.\n\nW [[gc.tueren.danger|niebezpieczeństwie]] nic nie otwiera się samo. Drzwi z kluczem, na przykład w kryptach, drzwi, których nie da się zamknąć, oraz drzwi w cudzych kamieniach strażniczych nigdy nie są obsługiwane. Przed teleportacją, śmiercią i wylogowaniem mod zamyka swoje otwarte drzwi.",
+    "aliases": [
+      "Drzwi automatyczne"
+    ]
+  },
+  "gc.tueren.danger": {
+    "title": "Niebezpieczeństwo (drzwi)",
+    "short": "Przeciwnik jest zaalarmowany lub w pobliżu trwa najazd: wtedy żadne drzwi nie otwierają się same.",
+    "body": "Niebezpieczeństwo trwa, dopóki wrogie stworzenie w [[gc.tueren.autodoor_enemy|odległości od przeciwnika]] jest zaalarmowane lub rozjuszone, oraz podczas najazdu w twoim pobliżu, jeśli włączone jest **Wstrzymaj podczas najazdów**. Wtedy [[gc.tueren.autodoor|drzwi automatyczne]] niczego nie otwierają. Z [[gc.tueren.autodoor_danger|Zamykaj w niebezpieczeństwie]] drzwi otwarte przez mod zamykają się też, gdy tylko nikt nie stoi w przejściu."
+  },
+  "gc.tueren.autodoor_enemy": {
+    "title": "Odległość od przeciwnika",
+    "short": "Brak automatyki, dopóki zaalarmowany przeciwnik jest w tym promieniu.",
+    "body": "Obecnie {gc_tueren_autodoor_enemy}. Liczą się tylko wrogie stworzenia, które są zaalarmowane lub rozjuszone; oswojone zwierzęta oraz zwierzęta, które tylko uciekają, jak jelenie i zające, nigdy się nie liczą. 0 wyłącza sprawdzanie przeciwników, najazdy nadal się liczą, jeśli włączone jest **Wstrzymaj podczas najazdów**."
+  },
+  "gc.tueren.autodoor_danger": {
+    "title": "Zamykaj w niebezpieczeństwie",
+    "short": "W niebezpieczeństwie drzwi otwarte przez mod zamykają się, gdy tylko nikt nie stoi w przejściu.",
+    "body": "W przejściu stoi ten, kto jest bliżej drzwi niż 1,2 m; dla niego pozostają otwarte. Drzwi otwarte ręcznie zostają takie, jakie są. Wył.: w [[gc.tueren.danger|niebezpieczeństwie]] nic się już nie otwiera, ale otwarte drzwi zamykają się dopiero, gdy wszyscy są dalej niż {gc_tueren_autodoor_close}."
+  }
+}

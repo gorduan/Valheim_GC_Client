@@ -1,0 +1,16 @@
+{
+  "$locale": "is",
+  "gc.dungeonkarte": {
+    "title": "Dýflissukort (mod)",
+    "short": "Kort fyrir dýflissur, lítið í horninu og stórt með kortalyklinum.",
+    "body": "Modið bætir við [[gc.dungeonkarte.dungeonmap|dýflissukorti]] sem teiknar hvert herbergi sem þú ferð inn í í dýflissum; meðan stóra kortið er opið felur [[gc.kompass.compass|áttavitinn]] sig. Það tilheyrir pakkanum **GC Client** ([[gc.kern.stufe|stig]] 3 „Vanilla+“) og keyrir aðeins hjá þér; ef netþjónn leyfir aðeins lægra stig er slökkt á því þar.\n\nStærð og mælikvarði litla kortsins eru stillt í [[gc.option|GC Option valmyndinni]]; hægt er að slökkva á öllu modinu á flipanum [[gc.modswitch|Mods]]."
+  },
+  "gc.dungeonkarte.dungeonmap": {
+    "title": "Dýflissukort",
+    "short": "Inni í dýflissum teiknar kort hvert herbergi sem þú ferð inn í; kortalykillinn sýnir það stórt.",
+    "body": "Í grafarhólfum, grafhvelfingum, hellum og námum telst hvert herbergi kannað um leið og þú ferð inn í það og birtist á kortinu með göngum sínum; aðrar hæðir eru daufar. Litla kortið er efst til hægri, {gc_dungeonkarte_dungeonmap_size} að stærð með {gc_dungeonkarte_dungeonmap_zoom} díla á hvern metra; kortalykillinn (M) sýnir það stórt, Esc lokar því.\n\nKönnuð herbergi eru vistuð á persónunni, fyrir hvern heim og dýflissu. Ef þú vilt felur modið venjulega smákortið í dýflissum, sem myndi aðeins sýna heiminn fyrir ofan. Í heimum án korts er heldur ekkert dýflissukort.",
+    "aliases": [
+      "dýflissukort"
+    ]
+  }
+}

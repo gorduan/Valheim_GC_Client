@@ -1,0 +1,13 @@
+{
+  "$locale": "lv",
+  "gc.kisteleeren": {
+    "title": "Kastes iztukšošana",
+    "short": "Shift+E pie kastes izņem visu, to neatverot.",
+    "body": "Modifikācija pievieno [[gc.kisteleeren.quicktake|iztukšošanu ar Shift+E]]: turot Shift un izmantojot konteineru, tas tiek iztukšots, neatverot tā logu. Tā pieder pie pakotnes **GC Client** ([[gc.kern.stufe|pakāpe]] 2 “Vanilla”) un darbojas tikai tavā pusē; ja serveris atļauj tikai zemāku pakāpi, tur tā ir atslēgta.\n\nTaustiņu iestata [[gc.option|izvēlnē GC Option]]; visu modifikāciju var atslēgt cilnē [[gc.modswitch|Mods]]."
+  },
+  "gc.kisteleeren.quicktake": {
+    "title": "Kastes iztukšošana ar Shift+E",
+    "short": "Turi Shift un izmanto kasti, kravas ratus vai kuģi: paņem visu, neatverot.",
+    "body": "Turi taustiņu (pašlaik {gc_kisteleeren_quicktake_key}) un izmanto konteineru ar E: loga vietā modifikācija izņem visu, kas ietilpst tavā inventārā, un ziņo, cik mantu paņēma. Tikai E atver kā ierasts, turot E, kaudzes tiek novietotas kā vanilla spēlē, un, ja tu pienāc sprintējot, kaste atveras kā parasti.\n\nDarbojas tie paši noteikumi kā atverot, piemēram, sargs un privātums. Fiksētās mantas paliek kastē, un ar savienotām kastēm tiek iztukšota tikai tā, uz kuru tu skaties."
+  }
+}

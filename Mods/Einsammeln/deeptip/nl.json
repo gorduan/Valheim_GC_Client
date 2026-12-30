@@ -1,0 +1,16 @@
+{
+  "$locale": "nl",
+  "gc.einsammeln": {
+    "title": "Oppakken in voertuig (mod)",
+    "short": "Stopt wat je oppakt direct in de kar die je trekt of in je schip.",
+    "body": "De mod voegt [[gc.einsammeln.cartcollect|oppakken in voertuigen]] toe: wat je oppakt, gaat in een kar of schip in de buurt waar al hetzelfde materiaal in ligt. Hij hoort bij het pakket **GC Client** ([[gc.kern.stufe|level]] 3 “Vanilla+”) en draait alleen bij jou; staat een server alleen een lager level toe, dan is hij daar uit.\n\nZoekradius, schepen, karren alleen tijdens het trekken en een toets om te pauzeren stel je in het [[gc.option|GC Option-menu]] in; de hele mod kun je uitschakelen op het tabblad [[gc.modswitch|Mods]]."
+  },
+  "gc.einsammeln.cartcollect": {
+    "title": "Oppakken in voertuigen",
+    "short": "Opgepakt materiaal gaat in een kar of schip in de buurt waar al hetzelfde materiaal in ligt.",
+    "body": "Pak je iets op, met E of automatisch, dan zoekt de mod binnen {gc_einsammeln_cartcollect_range} het dichtstbijzijnde voertuig met vrije ruimte dat standaard al hetzelfde materiaal bevat: hout bij hout, steen bij steen. Een melding noemt de hoeveelheid en het voertuig.\n\nAlleen voertuigen die jouw spel op dat moment beheert, tellen mee, zoals de kar die je trekt of het schip dat je bestuurt. Geopende containers, voor automatisering vergrendelde containers en voertuigen van andere spelers onder Guilds_Vehicle blijven buiten beschouwing. Uitrusting, questitems en items met extra gegevens gaan altijd in je inventaris.",
+    "aliases": [
+      "Oppakken in voertuig"
+    ]
+  }
+}

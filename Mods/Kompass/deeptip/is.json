@@ -1,0 +1,40 @@
+{
+  "$locale": "is",
+  "gc.kompass": {
+    "title": "Áttaviti (mod)",
+    "short": "Áttavitastika efst á skjánum með kortamerkjum, öðrum spilurum og gullnu marki.",
+    "body": "Modið bætir við [[gc.kompass.compass|áttavita]] efst á skjánum, með [[gc.kompass.target|áttavitamarkinu]] þínu og [[gc.kompass.pings|merkingum]] annarra spilara. Það tilheyrir pakkanum **GC Client** ([[gc.kern.stufe|stig]] 1 „Mjög vanilla“), breytir aðeins birtingunni, keyrir aðeins hjá þér og virkar því á hverjum netþjóni.\n\nStærð, sjónsvið, drægni og hvað hann sýnir eru stillt í [[gc.option|GC Option valmyndinni]]; hægt er að slökkva á öllu modinu á flipanum [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.kompass.compass_focus_key",
+      "gc.kompass.compass_offset"
+    ]
+  },
+  "gc.kompass.compass": {
+    "title": "Áttaviti",
+    "short": "Stika efst á skjánum með höfuðáttum, kortamerkjum, öðrum spilurum og markinu þínu.",
+    "body": "Í þá átt sem þú horfir sýnir stikan höfuðáttirnar og merki kortsins þíns, líka kaupmenn og aðra staði með kortatákn, og aðra spilara sem sjást á kortinu. [[gc.kompass.target|Markið]] þitt og [[gc.kompass.pings|merkingar]] eru alltaf auðkennd; önnur merki verða minni og daufari með fjarlægð og eru falin handan {gc_kompass_compass_range}.\n\nÞað sem er slökkt á í kortasíunni er líka falið hér, og merkt merki sjást aðeins ef þú vilt. Í heimum án korts eru aðeins áttirnar eftir. Áttavitinn hverfur með HUD og meðan stóra kortið eða stóra [[gc.dungeonkarte.dungeonmap|dýflissukortið]] er opið."
+  },
+  "gc.kompass.target": {
+    "title": "Áttavitamark",
+    "short": "Kortamerki sem er gullið á kortinu og alltaf auðkennt á áttavitanum.",
+    "body": "Haltu [[gc.kompass.compass_focus_key|marklyklinum]] inni (núna {gc_kompass_compass_focus_key}) og smelltu á merki á stóra kortinu: það verður markið þitt, gullið á kortinu og alltaf auðkennt á [[gc.kompass.compass|áttavitanum]], líka handan drægninnar. Ef markið er fyrir aftan þig stendur það á brúninni með « eða ».\n\nAnnar smellur með lyklinum á markið eða á autt svæði fjarlægir það; án lykilsins merkir smellur merkið eins og venjulega. Markið er vistað á persónunni, sérstaklega fyrir hvern heim. Annar spilari sem mark er fundinn eftir nafni og bíður meðan hann er ótengdur.",
+    "aliases": [
+      "áttavitamark"
+    ]
+  },
+  "gc.kompass.pings": {
+    "title": "Merkingar",
+    "short": "Merki sem spilarar setja með miðjuhnappi músar á kortið; blá á áttavitanum.",
+    "body": "Þegar einhver smellir á kortið með miðjuhnappi músar sýnir Valheim merkingu þar í um 5 sekúndur. Þann tíma auðkennir [[gc.kompass.compass|áttavitinn]] hana í bláu, með nafni hennar og, ef þú vilt, fjarlægð. Eins og [[gc.kompass.target|markið]] birtist hún óháð drægninni."
+  },
+  "gc.kompass.compass_focus_key": {
+    "title": "Lykill: velja mark",
+    "short": "Haltu þessum lykli inni og smelltu á merki á stóra kortinu: það verður áttavitamarkið þitt.",
+    "body": "Núna {gc_kompass_compass_focus_key}. Með lykilinn haldinn gerir smellur á merki á stóra kortinu það að [[gc.kompass.target|markinu]] þínu, og smellur á markið eða autt svæði fjarlægir það. Án lykils er ekki hægt að velja mark."
+  },
+  "gc.kompass.compass_offset": {
+    "title": "Fjarlægð frá toppi",
+    "short": "Hversu langt áttavitastikan er frá efri brún skjásins.",
+    "body": "Núna {gc_kompass_compass_offset}. Yfirmanna- og áhlaupastikurnar efst í miðju ýta [[gc.kompass.compass|áttavitanum]] niður sjálfar í stað þess að hylja hann; þú þarft aðeins þessa fjarlægð ef stikan hylur eitthvað annað."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$locale": "es",
+  "gc.kisteleeren": {
+    "title": "Vaciar cofre",
+    "short": "Mayús+E en un cofre saca todo sin abrirlo.",
+    "body": "El mod añade el [[gc.kisteleeren.quicktake|vaciado con Mayús+E]]: mantén Mayús y usa un contenedor para vaciarlo sin abrir su ventana. Pertenece al paquete **GC Client** ([[gc.kern.stufe|nivel]] 2 “Vanilla”) y solo se ejecuta en tu lado; si un servidor solo permite un nivel inferior, allí está desactivado.\n\nLa tecla se ajusta en el [[gc.option|menú GC Option]]; el mod entero se puede desactivar en la pestaña [[gc.modswitch|Mods]]."
+  },
+  "gc.kisteleeren.quicktake": {
+    "title": "Vaciar un cofre con Mayús+E",
+    "short": "Mantén Mayús y usa un cofre, un carro o un barco: lo saca todo sin abrirlo.",
+    "body": "Mantén la tecla (ahora {gc_kisteleeren_quicktake_key}) y usa un contenedor con E: en lugar de la ventana, el mod saca todo lo que cabe en tu inventario e informa de cuántos objetos ha cogido. E a secas abre como siempre, mantener E coloca pilas como en vanilla, y si llegas corriendo, el cofre se abre con normalidad.\n\nSe aplican las mismas reglas que al abrir, como las estatuas guardianas y la privacidad. Los objetos bloqueados se quedan en el cofre, y con cofres enlazados solo se vacía el que estás mirando."
+  }
+}

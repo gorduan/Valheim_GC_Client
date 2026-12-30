@@ -1,0 +1,16 @@
+{
+  "$locale": "pl",
+  "gc.einsammeln": {
+    "title": "Zbieranie do pojazdu (mod)",
+    "short": "Wkłada to, co podnosisz, prosto do ciągniętego wózka lub twojego statku.",
+    "body": "Mod dodaje [[gc.einsammeln.cartcollect|zbieranie do pojazdów]]: to, co podniesiesz, ląduje w pobliskim wózku lub statku, który ma już załadowany ten sam materiał. Należy do pakietu **GC Client** ([[gc.kern.stufe|poziom]] 3 „Vanilla+”) i działa tylko po twojej stronie; jeśli serwer dopuszcza tylko niższy poziom, jest tam wyłączony.\n\nPromień wyszukiwania, statki, wózki tylko podczas ciągnięcia oraz klawisz do wstrzymania ustawiasz w [[gc.option|menu GC Option]]; cały mod można wyłączyć w zakładce [[gc.modswitch|Mody]]."
+  },
+  "gc.einsammeln.cartcollect": {
+    "title": "Zbieranie do pojazdów",
+    "short": "Podniesiony materiał trafia do pobliskiego wózka lub statku, w którym leży już ten sam materiał.",
+    "body": "Gdy coś podnosisz, klawiszem E lub automatycznie, mod szuka w promieniu {gc_einsammeln_cartcollect_range} najbliższego pojazdu z wolnym miejscem, który domyślnie zawiera już ten sam materiał: drewno do drewna, kamień do kamienia. Komunikat podaje ilość i pojazd.\n\nLiczą się tylko pojazdy, którymi twoja gra aktualnie zarządza, na przykład wózek, który ciągniesz, lub statek, którym sterujesz. Pomijane są otwarte pojemniki, pojemniki zablokowane dla automatyki oraz pojazdy innych graczy w Guilds_Vehicle. Wyposażenie, przedmioty zadań i przedmioty z dodatkowymi danymi zawsze trafiają do ekwipunku.",
+    "aliases": [
+      "zbieranie do wózka lub statku"
+    ]
+  }
+}

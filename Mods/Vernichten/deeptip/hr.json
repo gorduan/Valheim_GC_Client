@@ -1,0 +1,13 @@
+{
+  "$locale": "hr",
+  "gc.vernichten": {
+    "title": "Uništavanje",
+    "short": "Uništava predmete gumbom uz ruksak ili tipkom, nakon potvrde.",
+    "body": "Mod dodaje gumb za [[gc.vernichten.trash|uništavanje predmeta]] uz ruksak i tipku za to; opremljeni i zaključani predmeti su zaštićeni. Pripada paketu **GC Client** ([[gc.kern.stufe|nivo]] 2 „Vanilla“) i radi samo kod tebe; ako poslužitelj dopušta samo niži nivo, tamo je isključen.\n\nPotvrdu, gumb i tipku postavljaš u [[gc.option|izborniku GC Option]]; cijeli mod može se isključiti na kartici [[gc.modswitch|Modovi]]."
+  },
+  "gc.vernichten.trash": {
+    "title": "Uništi predmete",
+    "short": "Gumb „Uništi“ uz ruksak i tipka nad predmetom; nikad opremljeni ili zaključani predmeti.",
+    "body": "Podigni predmet mišem i klikni gumb „Uništi“ uz ruksak, ili pokaži na predmet u ruksaku ili otvorenoj škrinji i pritisni tipku (zadano Delete, trenutno {gc_vernichten_trash_key}). Gumb uništava podignutu količinu, a tipka cijelu hrpu.\n\nZadano prvo dolazi potvrda, jer su uništeni predmeti zauvijek nestali. Opremljene predmete prvo skini; zaključani predmeti ne mogu se nikad uništiti."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "$locale": "fi",
+  "gc.dungeonkarte": {
+    "title": "Luolastokartta (modi)",
+    "short": "Kartta luolastoihin, pieni kulmassa ja suuri karttanäppäimellä.",
+    "body": "Modi tuo [[gc.dungeonkarte.dungeonmap]]n, joka piirtää luolastoissa jokaisen huoneen, johon astut; niin kauan kuin sen suuri kartta on auki, [[gc.kompass.compass|kompassi]] piiloutuu. Se kuuluu **GC Client** -pakettiin ([[gc.kern.stufe|taso]] 3 ”Vanilja+”) ja toimii vain sinulla; jos palvelin sallii vain alemman tason, se on siellä pois päältä.\n\nPienen kartan koon ja mittakaavan asetat [[gc.option|GC Option -valikossa]]; koko modin voi kytkeä pois [[gc.modswitch|Modit]]-välilehdellä."
+  },
+  "gc.dungeonkarte.dungeonmap": {
+    "title": "Luolastokartta",
+    "short": "Luolastoissa kartta piirtää jokaisen huoneen, johon astut; karttanäppäin näyttää sen suurena.",
+    "body": "Hautakammioissa, krypteissä, luolissa ja kaivoksissa jokainen huone katsotaan tutkituksi heti kun astut sinne, ja se ilmestyy kartalle käytävineen; muut kerrokset ovat himmeitä. Pieni kartta on oikealla ylhäällä, kooltaan {gc_dungeonkarte_dungeonmap_size}, {gc_dungeonkarte_dungeonmap_zoom} pikseliä metriä kohti; karttanäppäin (M) näyttää sen suurena, Esc sulkee sen.\n\nTutkitut huoneet tallentuvat hahmoon, maailma- ja luolastokohtaisesti. Halutessasi modi piilottaa luolastoissa tavallisen minikartan, joka näyttäisi siellä vain yläpuolella olevan maailman. Maailmoissa ilman karttaa ei ole myöskään luolastokarttaa.",
+    "aliases": [
+      "Luolastokartta"
+    ]
+  }
+}

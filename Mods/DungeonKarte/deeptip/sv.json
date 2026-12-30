@@ -1,0 +1,16 @@
+{
+  "$locale": "sv",
+  "gc.dungeonkarte": {
+    "title": "Kryptakarta (mod)",
+    "short": "En karta för kryptor, liten i hörnet och stor med kartknappen.",
+    "body": "Modden lägger till [[gc.dungeonkarte.dungeonmap|kryptakartan]], som ritar upp varje rum du kommer in i när du är i kryptor; medan dess stora karta är öppen döljs [[gc.kompass.compass|kompassen]]. Den tillhör paketet **GC Client** ([[gc.kern.stufe|nivå]] 3 ”Vanilla+”) och körs bara hos dig; om en server bara tillåter en lägre nivå är den av där.\n\nStorlek och skala på den lilla kartan ställs in i [[gc.option|menyn GC Option]]; hela modden kan stängas av i fliken [[gc.modswitch|Moddar]]."
+  },
+  "gc.dungeonkarte.dungeonmap": {
+    "title": "Kryptakarta",
+    "short": "Inne i kryptor ritar en karta upp varje rum du går in i; kartknappen visar den stor.",
+    "body": "I gravkammare, kryptor, grottor och gruvor räknas varje rum som utforskat så fort du går in i det och syns på kartan med sina gångar; andra våningar ritas svagt. Den lilla kartan sitter uppe till höger, {gc_dungeonkarte_dungeonmap_size} stor med {gc_dungeonkarte_dungeonmap_zoom} pixlar per meter; kartknappen (M) visar den stor, Esc stänger den.\n\nUtforskade rum sparas på karaktären, per värld och krypta. Om du vill döljer modden den vanliga minikartan i kryptor, som bara skulle visa världen ovanför. I världar utan karta finns ingen kryptakarta heller.",
+    "aliases": [
+      "Kryptakarta"
+    ]
+  }
+}

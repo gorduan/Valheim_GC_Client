@@ -1,0 +1,29 @@
+{
+  "$locale": "pt-br",
+  "gc.vergleich": {
+    "title": "Comparação de equipamento (mod)",
+    "short": "Mostra ao lado da dica o que você está vestindo e o que muda se você equipar o item.",
+    "body": "O mod traz a [[gc.vergleich.compare|comparação de equipamento]]: quando você aponta para um equipamento, uma caixa ao lado mostra o que você veste e o que muda se você o equipar. Ele faz parte do pacote **GC Client** ([[gc.kern.stufe|nível]] 1 “Muito vanilla”), só altera a exibição, roda só do seu lado e por isso funciona em qualquer servidor.\n\nNo [[gc.option|menu GC Option]], você define principalmente [[gc.vergleich.compare_mode|quando a comparação aparece]]; o mod inteiro pode ser desligado na aba [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.vergleich.values"
+    ]
+  },
+  "gc.vergleich.compare": {
+    "title": "Comparação de equipamento",
+    "short": "Uma caixa “Equipado” ao lado da dica: o que equipar substituiria, ganhos em verde, perdas em vermelho.",
+    "body": "Quando você aponta para uma arma, escudo, roupa, joia ou munição no seu inventário, em um baú ou em um comerciante, uma caixa “Equipado” aparece ao lado da dica com o que equipar o item substituiria. No topo ficam as [[gc.vergleich.values|diferenças]], ganhos em verde e perdas em vermelho, e abaixo delas, se você quiser, a dica completa do item substituído.\n\nO equipamento inteiro antes e depois é comparado pelas regras de Valheim: uma arma de duas mãos conta contra a arma de uma mão e o escudo juntos, e armas guardadas contam como equipadas. Se o item não substitui nada, não há caixa. [[gc.vergleich.compare_mode|Quando ela aparece]] fica por sua conta.",
+    "aliases": [
+      "Comparação de equipamento"
+    ]
+  },
+  "gc.vergleich.values": {
+    "title": "Atributos comparados",
+    "short": "O que a caixa “Equipado” compara: armadura, dano, bloqueio, modificadores, peso, conjuntos e efeitos.",
+    "body": "A caixa lista apenas valores que mudam quando você equipa o item:\n- [[valheim.combat.armor|armadura]] e resistência a cada [[valheim.damage.overview|tipo de dano]]\n- dano por tipo, o total também quando vários mudam; além de custos de [[valheim.stat.stamina|vigor]], [[valheim.stat.eitr|éter]] e [[valheim.stat.health|vida]], [[valheim.combat.knockback|empurrar]] e [[valheim.combat.backstab|facada nas costas]]\n- [[valheim.combat.blockpower|armadura de bloqueio]], [[valheim.combat.blockforce|bloqueio de força]] e [[valheim.combat.parrybonus|bônus de aparo]]\n- [[valheim.item.movement|velocidade de movimento]] e outros modificadores do equipamento, como o uso de vigor, além da regeneração de éter\n- peso e [[valheim.item.durability|durabilidade]]\n- [[valheim.item.seteffect|efeitos de conjunto]] e efeitos que são ganhos ou perdidos\n\nTudo é calculado como no jogo. Com o EpicLoot, a magia também conta, e a comparação própria do EpicLoot (Ctrl esquerdo) é ignorada enquanto a caixa é exibida."
+  },
+  "gc.vergleich.compare_mode": {
+    "title": "Quando mostrar",
+    "short": "Se a comparação de equipamento sempre aparece, só com uma tecla pressionada, ou é ligada e desligada com uma tecla.",
+    "body": "- **Sempre** (padrão): sempre que você aponta para um item adequado.\n- **Segurar:** somente enquanto você mantém a tecla pressionada, atualmente {gc_vergleich_compare_key}.\n- **Alternar:** a tecla liga e desliga a [[gc.vergleich.compare|comparação]], e uma mensagem informa o estado dela.\n\nAlternar só funciona com o inventário ou um comerciante aberto, porque Shift também é correr."
+  }
+}

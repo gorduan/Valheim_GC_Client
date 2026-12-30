@@ -1,0 +1,18 @@
+{
+  "$locale": "hr",
+  "gc.umkreisernte": {
+    "title": "Žetva u krugu (mod)",
+    "short": "Žanje biljke i sve što se može skupljati iste vrste oko tebe odjednom.",
+    "body": "Mod dodaje [[gc.umkreisernte.massharvest|žetvu u krugu]]: držanje E skuplja više iste vrste oko tebe. Pripada paketu **GC Client** ([[gc.kern.stufe|nivo]] 3 „Vanilla+“) i radi samo kod tebe; ako poslužitelj dopušta samo niži nivo, tamo je isključen.\n\nRadijus, količinu po koraku i što sve ulazi postavljaš u [[gc.option|izborniku GC Option]]; cijeli mod može se isključiti na kartici [[gc.modswitch|Modovi]]."
+  },
+  "gc.umkreisernte.massharvest": {
+    "title": "Žetva u krugu",
+    "short": "Držanje E nad nečim što se može skupljati skuplja više iste vrste oko toga.",
+    "body": "Ako držiš E nad biljkom ili nečim drugim što se može skupljati, svaki korak žetve (svakih 0,2 s) uzima i do {gc_umkreisernte_massharvest_max} istih objekata u krugu od {gc_umkreisernte_massharvest_radius}. Računa se samo ista vrsta: E na zlatu skuplja samo zlato, E na ječmu samo ječam.\n\nUsjevi uvijek rade, [[gc.umkreisernte.massharvest_all|sve ostalo što se može skupljati]] samo ako je uključeno. Dok je **Samo uz držanje** uključeno, jedan pritisak na E bere samo jedan objekt kao u Vanilli."
+  },
+  "gc.umkreisernte.massharvest_all": {
+    "title": "Sve što se može skupljati",
+    "short": "Ne samo usjevi: i grmlje, divlje biljke, gljive, kamenje, grane, blaga i predmeti na tlu.",
+    "body": "Uključeno: [[gc.umkreisernte.massharvest|žetva u krugu]] uzima sve što možeš skupiti s E, uključujući kremen, plijen u logorima i predmete na tlu, koje Valheim inače ne podiže dok držiš E. Isključeno: samo usjevi, dakle ono što raste iz posađenog sjemena. Računa se samo vrsta na koju ciljaš."
+  }
+}

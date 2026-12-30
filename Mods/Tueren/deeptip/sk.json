@@ -1,0 +1,35 @@
+{
+  "$locale": "sk",
+  "gc.tueren": {
+    "title": "Automatické dvere (mod)",
+    "short": "Dvere sa otvoria pred tebou a zatvoria za tebou; pri nebezpečenstve sa nič neotvorí samo.",
+    "body": "Mod pridáva [[gc.tueren.autodoor|automatické dvere]]: dvere sa otvoria, keď prídeš, a zatvoria sa za tebou, okrem [[gc.tueren.danger|nebezpečenstva]]. Patrí do balíka **GC Client** ([[gc.kern.stufe|úroveň]] 3 „Vanilla+“) a beží len u teba; ak server povoľuje len nižšiu úroveň, je tam vypnutý.\n\nVzdialenosti, pravidlá pri nebezpečenstve a kláves na pozastavenie nastavíš v [[gc.option|menu GC Option]]; celý mod sa dá vypnúť na karte [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.tueren.autodoor_enemy",
+      "gc.tueren.autodoor_danger"
+    ]
+  },
+  "gc.tueren.autodoor": {
+    "title": "Automatické dvere",
+    "short": "Dvere sa otvoria, keď sa priblížiš, a zatvoria sa za tebou, okrem nebezpečenstva.",
+    "body": "Keď sa k dverám priblížiš na menej než {gc_tueren_autodoor_open}, otvoria sa; keď sú všetci hráči ďalej než {gc_tueren_autodoor_close}, mod ich opäť zatvorí, ale len dvere, ktoré sám otvoril. Otvára sa ako rukou, takže všetci vidia ten istý stav.\n\nPri [[gc.tueren.danger|nebezpečenstve]] sa nič neotvorí samo. Dvere s kľúčom ako v kryptách, dvere, ktoré sa nedajú zatvoriť, a dvere v cudzích strážnych kameňoch nikdy neovláda. Pred teleportom, smrťou a odhlásením zatvorí svoje otvorené dvere.",
+    "aliases": [
+      "Automatické dvere"
+    ]
+  },
+  "gc.tueren.danger": {
+    "title": "Nebezpečenstvo (dvere)",
+    "short": "Nepriateľ je v pozore alebo blízko teba beží nájazd: vtedy sa žiadne dvere neotvoria samy.",
+    "body": "Nebezpečenstvo je, kým je nepriateľské stvorenie v [[gc.tueren.autodoor_enemy|vzdialenosti nepriateľa]] v pozore alebo nahnevané, a počas nájazdu v tvojej blízkosti, ak je zapnuté **Pri nájazdoch pozastaviť**. Vtedy [[gc.tueren.autodoor|automatické dvere]] nič neotvoria. Pri [[gc.tueren.autodoor_danger|Zatvoriť pri nebezpečenstve]] sa navyše dvere otvorené modom zatvoria, hneď ako v priechode nikto nestojí."
+  },
+  "gc.tueren.autodoor_enemy": {
+    "title": "Vzdialenosť nepriateľa",
+    "short": "Žiadna automatika, kým je v tomto okruhu nepriateľ v pozore.",
+    "body": "Momentálne {gc_tueren_autodoor_enemy}. Počítajú sa len nepriateľské stvorenia, ktoré sú v pozore alebo nahnevané; ochočené zvieratá a zvieratá, ktoré len utekajú, ako jelene a zajace, sa nepočítajú nikdy. 0 vypne kontrolu nepriateľov, nájazdy sa počítajú aj tak, ak je zapnuté **Pri nájazdoch pozastaviť**."
+  },
+  "gc.tueren.autodoor_danger": {
+    "title": "Zatvoriť pri nebezpečenstve",
+    "short": "Pri nebezpečenstve sa dvere otvorené modom zatvoria, hneď ako v priechode nikto nestojí.",
+    "body": "V priechode stojí ten, kto je k dverám bližšie než 1,2 m; pre neho zostanú otvorené. Dvere, ktoré si otvoril rukou, zostanú, ako sú. Vyp.: pri [[gc.tueren.danger|nebezpečenstve]] sa síce už nič neotvorí, ale otvorené dvere sa zatvoria, až keď sú všetci ďalej než {gc_tueren_autodoor_close}."
+  }
+}

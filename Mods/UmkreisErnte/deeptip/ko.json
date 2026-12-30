@@ -1,0 +1,18 @@
+{
+  "$locale": "ko",
+  "gc.umkreisernte": {
+    "title": "범위 수확 (모드)",
+    "short": "주변에 있는 같은 종류의 식물과 수집 가능한 모든 것을 한꺼번에 수확합니다.",
+    "body": "이 모드는 [[gc.umkreisernte.massharvest|범위 수확]]을 추가합니다. E를 길게 누르면 주변에 있는 같은 종류를 더 많이 거둬들입니다. **GC Client** 패키지([[gc.kern.stufe|레벨]] 3 “바닐라+”)에 속하며 내 쪽에서만 작동합니다. 서버가 더 낮은 레벨만 허용하면 그 서버에서는 꺼집니다.\n\n반경, 한 단계당 수량, 포함 대상은 [[gc.option|GC Option 메뉴]]에서 설정하며, 모드 전체는 [[gc.modswitch|모드]] 탭에서 끌 수 있습니다."
+  },
+  "gc.umkreisernte.massharvest": {
+    "title": "범위 수확",
+    "short": "수집 가능한 것 위에서 E를 길게 누르면 주변의 같은 종류를 더 많이 거둬들입니다.",
+    "body": "식물이나 수집 가능한 다른 것 위에서 E를 길게 누르면, 수확 단계마다(0.2초마다) {gc_umkreisernte_massharvest_radius} 이내의 같은 오브젝트를 최대 {gc_umkreisernte_massharvest_max}개 더 가져옵니다. 항상 같은 종류만 해당합니다. 금에서 E를 누르면 금만, 보리에서 누르면 보리만 모읍니다.\n\n농작물은 항상 가능하며, [[gc.umkreisernte.massharvest_all|그 밖의 수집 가능한 것]]은 켜 두었을 때만 가능합니다. **길게 누르는 동안만**이 켜져 있으면, E를 한 번 누르는 것은 바닐라처럼 오브젝트 하나만 수확합니다."
+  },
+  "gc.umkreisernte.massharvest_all": {
+    "title": "수집 가능한 모든 것",
+    "short": "농작물뿐 아니라 덤불, 야생 식물, 버섯, 돌, 나뭇가지, 보물, 바닥에 놓인 아이템도 해당합니다.",
+    "body": "켜면: [[gc.umkreisernte.massharvest|범위 수확]]이 E로 수집할 수 있는 모든 것을 가져옵니다. 부싯돌, 야영지의 드롭 아이템, 바닥의 아이템도 포함되며, 이런 것들은 Valheim이 E를 길게 누르는 동안에는 원래 줍지 않습니다. 끄면: 농작물만, 즉 심은 씨앗에서 자라는 것만 해당합니다. 항상 내가 조준한 종류만 계산됩니다."
+  }
+}

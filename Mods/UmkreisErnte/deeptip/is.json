@@ -1,0 +1,18 @@
+{
+  "$locale": "is",
+  "gc.umkreisernte": {
+    "title": "Svæðisuppskera (mod)",
+    "short": "Uppskerur plöntur og allt sem hægt er að taka af sömu gerð í kringum þig í einu.",
+    "body": "Modið bætir við [[gc.umkreisernte.massharvest|svæðisuppskeru]]: að halda E inni safnar fleiri af sömu gerð í kringum þig. Það tilheyrir pakkanum **GC Client** ([[gc.kern.stufe|stig]] 3 „Vanilla+“) og keyrir aðeins hjá þér; ef netþjónn leyfir aðeins lægra stig er slökkt á því þar.\n\nRadíus, magn í hverju skrefi og hvað er með eru stillt í [[gc.option|GC Option valmyndinni]]; hægt er að slökkva á öllu modinu á flipanum [[gc.modswitch|Mods]]."
+  },
+  "gc.umkreisernte.massharvest": {
+    "title": "Svæðisuppskera",
+    "short": "Að halda E inni yfir einhverju sem hægt er að taka safnar fleiri af sömu gerð í kringum það.",
+    "body": "Ef þú heldur E inni yfir plöntu eða öðru sem hægt er að taka, tekur hvert uppskeruskref (á 0,2 s fresti) líka allt að {gc_umkreisernte_massharvest_max} eins hluti innan {gc_umkreisernte_massharvest_radius}. Aðeins sama gerð telur: E á gull safnar aðeins gulli, E á bygg aðeins byggi.\n\nNytjaplöntur virka alltaf, [[gc.umkreisernte.massharvest_all|allt annað sem hægt er að taka]] aðeins ef kveikt er á því. Meðan kveikt er á **Aðeins meðan haldið er inni** uppskerur stakur ýtur á E aðeins einn hlut eins og í vanilla."
+  },
+  "gc.umkreisernte.massharvest_all": {
+    "title": "Allt sem hægt er að taka",
+    "short": "Ekki aðeins nytjaplöntur: líka runnar, villtar plöntur, sveppir, steinar, greinar, fjársjóðir og hlutir á jörðinni.",
+    "body": "Kveikt: [[gc.umkreisernte.massharvest|svæðisuppskeran]] tekur allt sem þú getur tekið með E, þar á meðal tinnustein, ránsfeng í búðum og hluti á jörðinni, sem Valheim tekur annars ekki upp meðan E er haldið inni. Slökkt: aðeins nytjaplöntur, það er það sem vex úr gróðursettum fræjum. Aðeins sú gerð sem þú miðar á telur."
+  }
+}

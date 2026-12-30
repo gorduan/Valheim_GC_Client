@@ -1,0 +1,13 @@
+{
+  "$locale": "sk",
+  "gc.vernichten": {
+    "title": "Ničenie (mod)",
+    "short": "Ničí predmety tlačidlom pri inventári alebo klávesom, s potvrdením.",
+    "body": "Mod pridáva pri inventári tlačidlo [[gc.vernichten.trash|Zničiť predmety]] a kláves pre ne; nasadené a zafixované predmety sú chránené. Patrí do balíka **GC Client** ([[gc.kern.stufe|úroveň]] 2 „Vanilla“) a beží len u teba; ak server povoľuje len nižšiu úroveň, je tam vypnutý.\n\nPotvrdenie, tlačidlo a kláves nastavíš v [[gc.option|menu GC Option]]; celý mod sa dá vypnúť na karte [[gc.modswitch|Mods]]."
+  },
+  "gc.vernichten.trash": {
+    "title": "Zničiť predmety",
+    "short": "Tlačidlo „Zničiť“ pri inventári a kláves nad predmetom; nikdy nie nasadené ani zafixované predmety.",
+    "body": "Zober predmet myšou a klikni na tlačidlo „Zničiť“ pri inventári, alebo namieri na predmet v inventári či otvorenej truhle a stlač kláves (predvolene Delete, momentálne {gc_vernichten_trash_key}). Tlačidlo zničí množstvo, ktoré držíš, kláves celý stoh.\n\nPredvolene príde najprv potvrdenie, pretože zničené predmety sú preč natrvalo. Nasadené predmety najprv zloz; zafixované predmety sa zničiť nedajú nikdy."
+  }
+}

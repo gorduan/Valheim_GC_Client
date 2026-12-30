@@ -1,0 +1,35 @@
+{
+  "$locale": "fr",
+  "gc.portalschutz": {
+    "title": "Protection des portails",
+    "short": "Demande confirmation avant le renommage d'un portail et retient son nom précédent.",
+    "body": "Le mod ajoute la [[gc.portalschutz.portalguard|protection des noms de portails]] : une confirmation avant de renommer, aucune connexion rompue par des noms inchangés et un [[gc.portalschutz.previous|nom précédent]] à restaurer. Il fait partie du paquet **GC Client** ([[gc.kern.stufe|niveau]] 1 « Très vanilla »), ne fonctionne que de votre côté et s'applique sur n'importe quel serveur.\n\nRéglez-le dans le [[gc.option|menu GC Option]] ; le mod peut être entièrement désactivé dans l'onglet [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.portalschutz.portalguard_confirm",
+      "gc.portalschutz.portalguard_key"
+    ]
+  },
+  "gc.portalschutz.portalguard": {
+    "title": "Protection des noms de portails",
+    "short": "Confirmation avant chaque renommage de portail ; confirmer un nom inchangé ne rompt plus de connexion.",
+    "body": "Dans Valheim, le simple fait de confirmer la fenêtre de renommage avec un nom inchangé rompt la connexion, et un E puis Entrée par mégarde écrase le nom. Avec la protection, une confirmation sans changement ne fait rien, et une [[gc.portalschutz.portalguard_confirm|confirmation]] apparaît avant chaque véritable renommage d'un portail nommé. Les noms vides restent autorisés comme dans Vanilla, car les portails sans nom se connectent aussi.\n\nLe portail retient son [[gc.portalschutz.previous|nom précédent]] ; la [[gc.portalschutz.portalguard_key|touche]] le ramène."
+  },
+  "gc.portalschutz.previous": {
+    "title": "Nom précédent",
+    "short": "Le nom qu'un portail portait avant son dernier renommage ; il peut être restauré.",
+    "body": "À chaque renommage, le portail retient son ancien nom, et son texte de survol l'affiche. Maintenez la [[gc.portalschutz.portalguard_key|touche]] (actuellement {gc_portalschutz_portalguard_key}) et utilisez le portail : une confirmation demande s'il doit de nouveau porter ce nom.\n\nAvec Guilds_Vehicle, Maj+E sur le portail ouvre son menu de guilde ; vous ramenez alors l'ancien nom depuis la liste de noms lors du renommage.",
+    "aliases": [
+      "nom précédent"
+    ]
+  },
+  "gc.portalschutz.portalguard_confirm": {
+    "title": "Demander avant de renommer",
+    "short": "Confirmation « renommer X en Y ? » avant qu'un portail nommé reçoive un nouveau nom.",
+    "body": "La confirmation avertit que les portails portant l'ancien nom perdent leur connexion. Elle n'apparaît que pour les portails qui ont déjà un nom ; un clic dans la liste du mod Noms de portails ne demande rien. Désactivé : renommage sans confirmation, tandis que les confirmations sans changement ne font toujours rien."
+  },
+  "gc.portalschutz.portalguard_key": {
+    "title": "Touche : restaurer l'ancien nom",
+    "short": "Maintenez cette touche et utilisez le portail : on vous demande s'il doit reprendre son nom précédent.",
+    "body": "Actuellement {gc_portalschutz_portalguard_key} (par défaut Maj, donc Maj+E). E seul ouvre toujours la fenêtre de renommage. Si le portail n'a pas de [[gc.portalschutz.previous|nom précédent]], un message l'indique ; dans la zone d'une balise appartenant à quelqu'un d'autre, son verrouillage s'applique comme d'habitude."
+  }
+}

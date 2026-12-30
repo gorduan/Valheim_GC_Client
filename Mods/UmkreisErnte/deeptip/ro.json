@@ -1,0 +1,18 @@
+{
+  "$locale": "ro",
+  "gc.umkreisernte": {
+    "title": "Recoltare în zonă (mod)",
+    "short": "Recoltează dintr-odată plantele și tot ce se poate colecta de același fel din jurul tău.",
+    "body": "Modul adaugă [[gc.umkreisernte.massharvest|recoltarea în zonă]]: ținând apăsat E, strângi mai multe de același fel din jurul tău. Face parte din pachetul **GC Client** ([[gc.kern.stufe|nivel]] 3 „Vanilla+”) și funcționează doar la tine; dacă un server permite doar un nivel mai mic, acolo este oprit.\n\nRaza, cantitatea pe pas și ce este inclus se setează în [[gc.option|meniul GC Option]]; întregul mod poate fi oprit din fila [[gc.modswitch|Mods]]."
+  },
+  "gc.umkreisernte.massharvest": {
+    "title": "Recoltare în zonă",
+    "short": "Ținând apăsat E peste ceva ce se poate colecta, strângi mai multe de același fel din jur.",
+    "body": "Dacă ții apăsat E peste o plantă sau orice altceva colectabil, fiecare pas de recoltare (la fiecare 0,2 s) ia și până la {gc_umkreisernte_massharvest_max} obiecte identice aflate în raza de {gc_umkreisernte_massharvest_radius}. Contează doar același fel: E pe aur strânge doar aur, E pe orz doar orz.\n\nCulturile funcționează mereu, [[gc.umkreisernte.massharvest_all|tot ce se mai poate colecta]] doar dacă este activat. Cât timp **Doar cât ții apăsat** este pornit, o singură apăsare pe E recoltează un singur obiect, ca în vanilla."
+  },
+  "gc.umkreisernte.massharvest_all": {
+    "title": "Tot ce se poate colecta",
+    "short": "Nu doar culturi: și tufișuri, plante sălbatice, ciuperci, pietre, ramuri, comori și obiecte de pe jos.",
+    "body": "Pornit: [[gc.umkreisernte.massharvest|recoltarea în zonă]] ia tot ce poți colecta cu E, inclusiv cremene, prada din tabere și obiectele de pe jos, pe care Valheim altfel nu le adună cât timp ții apăsat E. Oprit: doar culturile, adică ce crește din semințe plantate. Contează doar felul pe care îl vizezi."
+  }
+}

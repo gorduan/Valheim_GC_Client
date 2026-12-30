@@ -1,0 +1,40 @@
+{
+  "$locale": "es",
+  "gc.kompass": {
+    "title": "Brújula (mod)",
+    "short": "Barra de brújula en la parte superior de la pantalla con marcadores del mapa, otros jugadores y un objetivo dorado.",
+    "body": "El mod añade la [[gc.kompass.compass|brújula]] en la parte superior de la pantalla, con tu [[gc.kompass.target|objetivo de brújula]] y las [[gc.kompass.pings|señales]] de otros jugadores. Pertenece al paquete **GC Client** ([[gc.kern.stufe|nivel]] 1 “Muy vanilla”), solo cambia la visualización, se ejecuta únicamente en tu lado y por eso funciona en cualquier servidor.\n\nEl tamaño, el campo de visión, el alcance y lo que muestra se ajustan en el [[gc.option|menú GC Option]]; el mod entero se puede desactivar en la pestaña [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.kompass.compass_focus_key",
+      "gc.kompass.compass_offset"
+    ]
+  },
+  "gc.kompass.compass": {
+    "title": "Brújula",
+    "short": "Barra en la parte superior de la pantalla con puntos cardinales, marcadores del mapa, otros jugadores y tu objetivo.",
+    "body": "En la dirección en la que miras, la barra muestra los puntos cardinales y los marcadores de tu mapa, también comerciantes y otros lugares con un icono en el mapa, y otros jugadores que se ven en el mapa. Tu [[gc.kompass.target|objetivo]] y las [[gc.kompass.pings|señales]] siempre aparecen resaltados; los demás marcadores se hacen más pequeños y tenues con la distancia y se ocultan más allá de {gc_kompass_compass_range}.\n\nLo que está desactivado en el filtro del mapa también se oculta aquí, y los marcadores tachados solo se muestran si lo quieres. En mundos sin mapa solo quedan los puntos cardinales. La brújula desaparece con el HUD y mientras está abierto el mapa grande o el [[gc.dungeonkarte.dungeonmap|mapa de mazmorras]] grande."
+  },
+  "gc.kompass.target": {
+    "title": "Objetivo de brújula",
+    "short": "Un marcador del mapa que aparece dorado en el mapa y siempre resaltado en la brújula.",
+    "body": "Mantén la [[gc.kompass.compass_focus_key|tecla de objetivo]] (ahora {gc_kompass_compass_focus_key}) y haz clic en un marcador del mapa grande: se convierte en tu objetivo, dorado en el mapa y siempre resaltado en la [[gc.kompass.compass|brújula]], incluso más allá del alcance. Si el objetivo está detrás de ti, aparece en el borde con « o ».\n\nOtro clic con la tecla sobre el objetivo o sobre un punto vacío lo elimina; sin la tecla, un clic tacha el marcador como siempre. El objetivo se guarda en el personaje, por separado para cada mundo. Otro jugador como objetivo se encuentra por su nombre y espera mientras no está conectado.",
+    "aliases": [
+      "Objetivo de brújula"
+    ]
+  },
+  "gc.kompass.pings": {
+    "title": "Señales",
+    "short": "Marcadores que los jugadores colocan con el botón central del ratón en el mapa; azules en la brújula.",
+    "body": "Cuando alguien hace clic en el mapa con el botón central del ratón, Valheim muestra allí una señal durante unos 5 segundos. Durante ese tiempo, la [[gc.kompass.compass|brújula]] la resalta en azul, con su nombre y, si quieres, su distancia. Igual que el [[gc.kompass.target|objetivo]], aparece sin importar el alcance."
+  },
+  "gc.kompass.compass_focus_key": {
+    "title": "Tecla: elegir objetivo",
+    "short": "Mantén esta tecla y haz clic en un marcador del mapa grande: se convierte en tu objetivo de brújula.",
+    "body": "Ahora mismo {gc_kompass_compass_focus_key}. Con la tecla mantenida, un clic en un marcador del mapa grande lo convierte en tu [[gc.kompass.target|objetivo]], y un clic en el objetivo o en un punto vacío lo elimina. Sin tecla no se puede elegir ningún objetivo."
+  },
+  "gc.kompass.compass_offset": {
+    "title": "Distancia al borde superior",
+    "short": "A qué distancia del borde superior de la pantalla está la barra de la brújula.",
+    "body": "Ahora mismo {gc_kompass_compass_offset}. Las barras de jefe y de ataque en la parte central superior empujan la [[gc.kompass.compass|brújula]] hacia abajo por sí solas en lugar de taparla; solo necesitas esta distancia si la barra tapa otra cosa."
+  }
+}

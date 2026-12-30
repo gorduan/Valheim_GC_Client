@@ -1,0 +1,21 @@
+{
+  "$locale": "ro",
+  "gc.sortieren": {
+    "title": "Sortare",
+    "short": "Sortează inventarul și cuferele deschise cu un buton sau o tastă.",
+    "body": "Modul adaugă butoane de [[gc.sortieren.sort|sortare]] la inventar și la cufere; obiectele blocate și bara rapidă rămân unde sunt. Face parte din pachetul **GC Client** ([[gc.kern.stufe|nivel]] 2 „Vanilla”) și funcționează doar la tine; dacă un server permite doar un nivel mai mic, acolo este oprit.\n\nOrdinea, bara rapidă, teancurile și tastele se setează în [[gc.option|meniul GC Option]]; întregul mod poate fi oprit din fila [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.sortieren.sort_mode"
+    ]
+  },
+  "gc.sortieren.sort": {
+    "title": "Sortează",
+    "short": "Butoane „Sortează” pentru inventar și cufere; bara rapidă și obiectele blocate rămân pe loc.",
+    "body": "Inventarul tău și fiecare cufăr deschis primesc un buton „Sortează” și, dacă dorești, câte o tastă pentru fiecare. [[gc.sortieren.sort_mode|Ordinea]] poate fi aleasă; dacă este activat, teancurile parțiale de obiecte identice sunt unite în teancuri pline.\n\nObiectele blocate își păstrează locul, iar în inventar la fel și bara rapidă (rândul de sus), dacă dorești. Obiectele cu date suplimentare, cum este magia EpicLoot, nu sunt niciodată unite. Dacă rezultatul nu iese exact la socoteală, totul rămâne cum a fost."
+  },
+  "gc.sortieren.sort_mode": {
+    "title": "Sortează după",
+    "short": "Ordinea la sortare: categorie, nume, greutate sau valoare.",
+    "body": "- **Categorie** (implicit): arme, scuturi, unelte și torțe, apoi armuri, bijuterii, muniție, consumabile, pește, materiale, trofee și restul; în cadrul unei categorii după nume și calitate.\n- **Nume:** alfabetic în limba ta, calitatea mai mare întâi.\n- **Greutate:** teancurile cele mai grele întâi (greutate înmulțită cu cantitate).\n- **Valoare:** teancurile cele mai valoroase întâi (valoare înmulțită cu cantitate).\n\nTeancurile cu aceeași greutate sau valoare sunt ordonate după nume."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "$locale": "ro",
+  "gc.portalschutz": {
+    "title": "Protecția portalurilor",
+    "short": "Întreabă înainte ca un portal să fie redenumit și își amintește numele anterior.",
+    "body": "Modul adaugă [[gc.portalschutz.portalguard|protecția numelor de portaluri]]: o confirmare înainte de redenumire, nicio conexiune stricată de nume neschimbate și un [[gc.portalschutz.previous|nume anterior]] de restaurat. Face parte din pachetul **GC Client** ([[gc.kern.stufe|nivel]] 1 „Foarte vanilla”), funcționează doar la tine și merge pe orice server.\n\nÎl setezi în [[gc.option|meniul GC Option]]; întregul mod poate fi oprit din fila [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.portalschutz.portalguard_confirm",
+      "gc.portalschutz.portalguard_key"
+    ]
+  },
+  "gc.portalschutz.portalguard": {
+    "title": "Protecția numelor de portaluri",
+    "short": "Confirmare înainte de fiecare redenumire a unui portal; confirmarea unui nume neschimbat nu mai strică o conexiune.",
+    "body": "În Valheim, simpla confirmare a dialogului de redenumire cu un nume neschimbat strică conexiunea, iar un E și Enter apăsate din greșeală suprascriu numele. Cu protecția, o confirmare fără modificare nu face nimic, iar o [[gc.portalschutz.portalguard_confirm|confirmare]] apare înaintea oricărei redenumiri reale a unui portal cu nume. Numele goale rămân permise ca în vanilla, fiindcă și portalurile fără nume se conectează.\n\nPortalul își amintește [[gc.portalschutz.previous|numele anterior]]; [[gc.portalschutz.portalguard_key|tasta]] îl readuce."
+  },
+  "gc.portalschutz.previous": {
+    "title": "Nume anterior",
+    "short": "Numele pe care l-a avut un portal înainte de ultima redenumire; poate fi restabilit.",
+    "body": "La fiecare redenumire, portalul își amintește vechiul nume, iar textul afișat la trecerea cursorului îl arată. Ține apăsată [[gc.portalschutz.portalguard_key|tasta]] (acum {gc_portalschutz_portalguard_key}) și folosește portalul: o confirmare întreabă dacă ar trebui să poarte din nou acel nume.\n\nCu Guilds_Vehicle, Shift+E la portal deschide meniul lui de gildă; atunci restabilești vechiul nume din lista de nume în timpul redenumirii.",
+    "aliases": [
+      "Nume anterior"
+    ]
+  },
+  "gc.portalschutz.portalguard_confirm": {
+    "title": "Întreabă înainte de redenumire",
+    "short": "Confirmare „redenumești din X în Y?” înainte ca un portal cu nume să primească un nume nou.",
+    "body": "Confirmarea avertizează că portalurile cu vechiul nume își pierd conexiunea. Apare doar pentru portalurile care au deja un nume; un clic în lista modului Nume de portaluri nu întreabă. Oprit: redenumire fără confirmare, în timp ce confirmările neschimbate tot nu fac nimic."
+  },
+  "gc.portalschutz.portalguard_key": {
+    "title": "Tastă: restabilește vechiul nume",
+    "short": "Ține apăsată această tastă și folosește portalul: ești întrebat dacă ar trebui să poarte din nou numele anterior.",
+    "body": "Acum {gc_portalschutz_portalguard_key} (implicit Shift, deci Shift+E). E singur deschide în continuare dialogul de redenumire. Dacă portalul nu are un [[gc.portalschutz.previous|nume anterior]], un mesaj spune asta; în bariera altcuiva se aplică ca de obicei blocarea ei."
+  }
+}

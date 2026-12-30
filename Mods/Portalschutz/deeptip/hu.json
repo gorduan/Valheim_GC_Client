@@ -1,0 +1,35 @@
+{
+  "$locale": "hu",
+  "gc.portalschutz": {
+    "title": "Portálvédelem",
+    "short": "Rákérdez, mielőtt átneveznének egy portált, és megjegyzi a korábbi nevét.",
+    "body": "A mod hozzáadja a [[gc.portalschutz.portalguard|portálnév-védelmet]]: megerősítést átnevezés előtt, nem szakítja meg a kapcsolatokat változatlan nevekkel, és egy visszaállítható [[gc.portalschutz.previous|korábbi nevet]]. A **GC Client** csomaghoz tartozik ([[gc.kern.stufe|szint]] 1 „Nagyon vanilla”), csak nálad fut, és minden szerveren működik.\n\nA [[gc.option|GC Option menüben]] állíthatod be; az egész mod a [[gc.modswitch|Modok]] lapon kapcsolható ki.",
+    "see": [
+      "gc.portalschutz.portalguard_confirm",
+      "gc.portalschutz.portalguard_key"
+    ]
+  },
+  "gc.portalschutz.portalguard": {
+    "title": "Portálnév-védelem",
+    "short": "Megerősítés minden portál-átnevezés előtt; egy változatlan név megerősítése már nem szakít meg kapcsolatot.",
+    "body": "A Valheimben az átnevezési ablak puszta megerősítése változatlan névvel megszakítja a kapcsolatot, és egy véletlen E és Enter felülírja a nevet. A védelemmel egy változatlan megerősítés nem csinál semmit, és minden névvel rendelkező portál valódi átnevezése előtt [[gc.portalschutz.portalguard_confirm|megerősítés]] jelenik meg. Az üres nevek a vanillához hasonlóan megengedettek maradnak, mivel a név nélküli portálok is összekapcsolódnak.\n\nA portál megjegyzi a [[gc.portalschutz.previous|korábbi nevét]]; a [[gc.portalschutz.portalguard_key|billentyű]] visszahozza."
+  },
+  "gc.portalschutz.previous": {
+    "title": "Korábbi név",
+    "short": "A név, amelyet egy portál az utolsó átnevezése előtt viselt; visszaállítható.",
+    "body": "Minden átnevezésnél a portál megjegyzi a régi nevét, és a mutatószövege mutatja. Tartsd nyomva a [[gc.portalschutz.portalguard_key|billentyűt]] (jelenleg {gc_portalschutz_portalguard_key}), és használd a portált: egy megerősítés megkérdezi, hogy újra azt a nevet viselje-e.\n\nA Guilds_Vehicle esetén a Shift+E a portálnál megnyitja a gildamenüjét; ekkor a régi nevet az átnevezés közben a névlistából állítod vissza.",
+    "aliases": [
+      "Korábbi név"
+    ]
+  },
+  "gc.portalschutz.portalguard_confirm": {
+    "title": "Rákérdezés átnevezés előtt",
+    "short": "Megerősítés („Átnevezed X-ről Y-ra?”), mielőtt egy nevesített portál új nevet kap.",
+    "body": "A megerősítés figyelmeztet, hogy a régi nevű portálok elvesztik a kapcsolatukat. Csak olyan portáloknál jelenik meg, amelyeknek már van nevük; a Portálnevek mod listájában egy kattintás nem kérdez rá. Ki: átnevezés megerősítés nélkül, miközben a változatlan megerősítések továbbra sem csinálnak semmit."
+  },
+  "gc.portalschutz.portalguard_key": {
+    "title": "Billentyű: a régi név visszaállítása",
+    "short": "Tartsd nyomva ezt a billentyűt, és használd a portált: megkérdezi, viselje-e újra a korábbi nevét.",
+    "body": "Jelenleg {gc_portalschutz_portalguard_key} (alapértelmezés a Shift, tehát Shift+E). Az E önmagában továbbra is megnyitja az átnevezési ablakot. Ha a portálnak nincs [[gc.portalschutz.previous|korábbi neve]], egy üzenet ezt jelzi; valaki más védőkövében annak zárolása a szokott módon érvényes."
+  }
+}

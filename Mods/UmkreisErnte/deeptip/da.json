@@ -1,0 +1,18 @@
+{
+  "$locale": "da",
+  "gc.umkreisernte": {
+    "title": "Områdehøst (mod)",
+    "short": "Høster planter og alt, der kan samles op, af samme slags rundt om dig på én gang.",
+    "body": "Modden tilføjer [[gc.umkreisernte.massharvest|områdehøst]]: Når du holder E nede, samles mere af samme slags rundt om dig. Den hører til pakken **GC Client** ([[gc.kern.stufe|niveau]] 3 “Vanilla+”) og kører kun hos dig; hvis en server kun tillader et lavere niveau, er den slået fra dér.\n\nRadius, mængde pr. trin og hvad der er med, indstilles i [[gc.option|GC Option-menuen]]; hele modden kan slås fra under fanen [[gc.modswitch|Mods]]."
+  },
+  "gc.umkreisernte.massharvest": {
+    "title": "Områdehøst",
+    "short": "Hold E nede over noget, der kan samles op: samler mere af samme slags omkring det.",
+    "body": "Hvis du holder E nede over en plante eller andet, der kan samles op, tager hvert høsttrin (hvert 0,2 s) også op til {gc_umkreisernte_massharvest_max} ens objekter inden for {gc_umkreisernte_massharvest_radius}. Kun samme slags tæller: E på guld samler kun guld, E på byg kun byg.\n\nAfgrøder virker altid, [[gc.umkreisernte.massharvest_all|alt andet, der kan samles op]], kun hvis det er slået til. Mens **Kun når du holder nede** er slået til, høster et enkelt tryk på E kun ét objekt som i vanilla."
+  },
+  "gc.umkreisernte.massharvest_all": {
+    "title": "Alt, der kan samles op",
+    "short": "Ikke kun afgrøder: også buske, vilde planter, svampe, sten, grene, skatte og genstande på jorden.",
+    "body": "Til: [[gc.umkreisernte.massharvest|områdehøsten]] tager alt, du kan samle op med E, også flint, lejrbytte og genstande på jorden, som Valheim ellers ikke samler op, mens E holdes nede. Fra: kun afgrøder, altså det, der vokser af plantede frø. Kun den slags, du sigter på, tæller."
+  }
+}

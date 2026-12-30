@@ -1,0 +1,35 @@
+{
+  "$locale": "ko",
+  "gc.portalschutz": {
+    "title": "포탈 보호",
+    "short": "포탈 이름을 바꾸기 전에 확인을 묻고, 이전 이름을 기억해 둡니다.",
+    "body": "이 모드는 [[gc.portalschutz.portalguard|포탈 이름 보호]]를 추가합니다. 이름을 바꾸기 전에 확인을 묻고, 변경되지 않은 이름 때문에 연결이 끊기는 일을 막으며, 되돌릴 수 있는 [[gc.portalschutz.previous|이전 이름]]을 저장합니다. **GC Client** 패키지([[gc.kern.stufe|레벨]] 1 “매우 바닐라”)에 속하며 내 쪽에서만 작동하고 모든 서버에서 쓸 수 있습니다.\n\n설정은 [[gc.option|GC Option 메뉴]]에서 하며, 모드 전체는 [[gc.modswitch|모드]] 탭에서 끌 수 있습니다.",
+    "see": [
+      "gc.portalschutz.portalguard_confirm",
+      "gc.portalschutz.portalguard_key"
+    ]
+  },
+  "gc.portalschutz.portalguard": {
+    "title": "포탈 이름 보호",
+    "short": "포탈 이름을 바꿀 때마다 확인을 묻고, 이름이 같은 채로 확인해도 연결이 끊기지 않습니다.",
+    "body": "Valheim에서는 이름이 그대로인 채로 이름 변경 창에서 확인만 눌러도 연결이 끊기고, 실수로 E와 엔터를 누르면 이름이 덮어써집니다. 이 보호 기능을 쓰면 이름이 그대로일 때의 확인은 아무 영향이 없고, 이름이 있는 포탈의 이름을 실제로 바꾸기 전에는 매번 [[gc.portalschutz.portalguard_confirm|확인 창]]이 나타납니다. 이름이 비어 있는 것은 바닐라처럼 계속 허용되는데, 이름이 없는 포탈끼리도 연결되기 때문입니다.\n\n포탈은 [[gc.portalschutz.previous|이전 이름]]을 기억하며, [[gc.portalschutz.portalguard_key|키]]로 이전 이름을 되돌릴 수 있습니다."
+  },
+  "gc.portalschutz.previous": {
+    "title": "이전 이름",
+    "short": "포탈이 마지막 이름 변경 전에 가졌던 이름으로, 되돌릴 수 있습니다.",
+    "body": "포탈은 이름을 바꿀 때마다 이전 이름을 기억하며, 호버 텍스트에 표시합니다. [[gc.portalschutz.portalguard_key|키]](현재 {gc_portalschutz_portalguard_key})를 누른 채 포탈을 사용하면, 다시 그 이름으로 되돌릴지 묻는 확인 창이 나타납니다.\n\nGuilds_Vehicle이 있으면 포탈에서 Shift+E를 눌러 길드 메뉴가 열립니다. 이때는 이름을 바꾸는 동안 이름 목록에서 이전 이름을 되돌립니다.",
+    "aliases": [
+      "이전 이름"
+    ]
+  },
+  "gc.portalschutz.portalguard_confirm": {
+    "title": "이름 변경 전 확인",
+    "short": "이름이 있는 포탈의 이름을 바꾸기 전에 “X에서 Y로 이름을 바꿀까요?”라고 묻습니다.",
+    "body": "이 확인 창은 예전 이름을 가진 포탈들이 연결을 잃는다고 경고합니다. 이미 이름이 있는 포탈에서만 나타나며, 포탈 이름 모드의 목록에서 클릭할 때는 묻지 않습니다. 끄면 확인 없이 이름이 바뀌지만, 이름이 그대로일 때의 확인은 여전히 아무 영향이 없습니다."
+  },
+  "gc.portalschutz.portalguard_key": {
+    "title": "키: 이전 이름 되돌리기",
+    "short": "이 키를 누른 채 포탈을 사용하면, 이전 이름으로 되돌릴지 묻습니다.",
+    "body": "현재 {gc_portalschutz_portalguard_key}입니다(기본값 Shift이므로 Shift+E). E만 누르면 여전히 이름 변경 창이 열립니다. 포탈에 [[gc.portalschutz.previous|이전 이름]]이 없으면 메시지로 알려 주며, 다른 사람의 경비석 안에서는 평소처럼 그 경비석의 잠금이 적용됩니다."
+  }
+}

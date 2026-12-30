@@ -1,0 +1,21 @@
+{
+  "$locale": "fi",
+  "gc.sortieren": {
+    "title": "Lajittelu (modi)",
+    "short": "Lajittelee reppusi ja avoimet arkut painikkeella tai näppäimellä.",
+    "body": "Modi tuo reppuun ja arkkuihin [[gc.sortieren.sort|lajittelupainikkeet]]; lukitut esineet ja pikapalkki pysyvät paikoillaan. Se kuuluu **GC Client** -pakettiin ([[gc.kern.stufe|taso]] 2 ”Vanilja”) ja toimii vain sinulla; jos palvelin sallii vain alemman tason, se on siellä pois päältä.\n\nJärjestyksen, pikapalkin, pinot ja näppäimet asetat [[gc.option|GC Option -valikossa]]; koko modin voi kytkeä pois [[gc.modswitch|Modit]]-välilehdellä.",
+    "see": [
+      "gc.sortieren.sort_mode"
+    ]
+  },
+  "gc.sortieren.sort": {
+    "title": "Lajittele",
+    "short": "”Lajittele”-painikkeet reppuun ja arkkuihin; pikapalkki ja lukitut esineet pysyvät paikoillaan.",
+    "body": "Reppusi ja jokainen avoin arkku saavat ”Lajittele”-painikkeen, ja halutessasi myös näppäimen kummallekin. [[gc.sortieren.sort_mode|Järjestyksen]] voi valita; jos asetus on päällä, samanlaisten esineiden vajaat pinot yhdistetään täysiksi pinoiksi.\n\nLukitut esineet pitävät paikkansa, ja repussa halutessasi myös pikapalkki (ylin rivi). Esineitä, joilla on lisätietoja, kuten EpicLootin taikuutta, ei koskaan yhdistetä. Jos lopputulos ei mene tasan, kaikki jää ennalleen."
+  },
+  "gc.sortieren.sort_mode": {
+    "title": "Lajitteluperuste",
+    "short": "Järjestys lajiteltaessa: luokka, nimi, paino tai arvo.",
+    "body": "- **Luokka** (oletus): aseet, kilvet, työkalut ja soihdut, sitten panssarit, korut, ammukset, kulutettavat, kalat, materiaalit, trofeet ja kaikki muu; luokan sisällä nimen ja laadun mukaan.\n- **Nimi:** aakkosjärjestyksessä kielelläsi, parempi laatu ensin.\n- **Paino:** raskaimmat pinot ensin (paino kertaa määrä).\n- **Arvo:** arvokkaimmat pinot ensin (arvo kertaa määrä).\n\nYhtä painavat tai yhtä arvokkaat pinot järjestetään nimen mukaan."
+  }
+}

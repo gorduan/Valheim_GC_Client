@@ -1,0 +1,13 @@
+{
+  "$locale": "sv",
+  "gc.vernichten": {
+    "title": "Papperskorg",
+    "short": "Förstör föremål med en knapp vid inventariet eller en tangent, efter en bekräftelse.",
+    "body": "Modden lägger till en knapp för att [[gc.vernichten.trash|förstöra föremål]] vid inventariet och en tangent för det; utrustade och låsta föremål är skyddade. Den tillhör paketet **GC Client** ([[gc.kern.stufe|nivå]] 2 ”Vanilla”) och körs bara hos dig; om en server bara tillåter en lägre nivå är den av där.\n\nBekräftelse, knapp och tangent ställs in i [[gc.option|menyn GC Option]]; hela modden kan stängas av i fliken [[gc.modswitch|Moddar]]."
+  },
+  "gc.vernichten.trash": {
+    "title": "Förstör föremål",
+    "short": "Knappen ”Förstör” vid inventariet och en tangent över ett föremål; aldrig utrustade eller låsta föremål.",
+    "body": "Ta upp ett föremål med musen och klicka på knappen ”Förstör” vid inventariet, eller peka på ett föremål i ditt inventarium eller i en öppen kista och tryck på tangenten (standard Delete, just nu {gc_vernichten_trash_key}). Knappen förstör mängden du tog upp, tangenten hela högen.\n\nSom standard kommer först en bekräftelse, eftersom förstörda föremål är borta för gott. Ta av utrustade föremål först; låsta föremål kan aldrig förstöras."
+  }
+}

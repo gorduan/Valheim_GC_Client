@@ -1,0 +1,29 @@
+{
+  "$locale": "nl",
+  "gc.vergleich": {
+    "title": "Uitrustingsvergelijking (mod)",
+    "short": "Toont naast de tooltip wat je draagt en wat er verandert als je het item uitrust.",
+    "body": "De mod voegt de [[gc.vergleich.compare|uitrustingsvergelijking]] toe: wijs je naar uitrusting, dan staat ernaast wat je draagt en wat er verandert als je het uitrust. Hij hoort bij het pakket **GC Client** ([[gc.kern.stufe|level]] 1 “Heel vanilla”), verandert alleen de weergave, draait alleen bij jou en werkt daarom op elke server.\n\nIn het [[gc.option|GC Option-menu]] stel je vooral in [[gc.vergleich.compare_mode|wanneer de vergelijking verschijnt]]; de hele mod kun je uitschakelen op het tabblad [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.vergleich.values"
+    ]
+  },
+  "gc.vergleich.compare": {
+    "title": "Uitrustingsvergelijking",
+    "short": "Een vak “Uitgerust” naast de tooltip: wat uitrusten zou vervangen, winst groen, verlies rood.",
+    "body": "Wijs je in je inventaris, in een kist of bij een handelaar naar een wapen, schild, kleding, sieraad of munitie, dan verschijnt naast de tooltip het vak “Uitgerust” met wat uitrusten zou vervangen. Bovenaan staan de [[gc.vergleich.values|verschillen]], winst groen en verlies rood, en daaronder, als je wilt, de volledige tooltip van het vervangen item.\n\nDe hele uitrusting voor en na wordt vergeleken volgens de regels van Valheim: een tweehandig wapen telt tegen een eenhandig wapen en schild samen, en weggestoken wapens gelden als uitgerust. Vervangt het item niets, dan is er geen vak. [[gc.vergleich.compare_mode|Wanneer het verschijnt]], bepaal je zelf.",
+    "aliases": [
+      "Uitrustingsvergelijking"
+    ]
+  },
+  "gc.vergleich.values": {
+    "title": "Vergeleken waarden",
+    "short": "Wat het vak “Uitgerust” vergelijkt: harnas, schade, blokkeren, modificatoren, gewicht, sets en effecten.",
+    "body": "Het vak noemt alleen waarden die veranderen als je het item uitrust:\n- [[valheim.combat.armor|harnas]] en weerstand tegen elke [[valheim.damage.overview|schadesoort]]\n- schade per soort, bij meerdere veranderingen ook het totaal; daarbij de kosten aan [[valheim.stat.stamina|conditie]], [[valheim.stat.eitr|eitr]] en [[valheim.stat.health|gezondheid]], [[valheim.combat.knockback|duweffect]] en [[valheim.combat.backstab|ruggensteek]]\n- [[valheim.combat.blockpower|blokkeerpantser]], [[valheim.combat.blockforce|blokkeersterkte]] en [[valheim.combat.parrybonus|pareerbonus]]\n- [[valheim.item.movement|bewegingssnelheid]] en andere modificatoren van de uitrusting, zoals het conditieverbruik, plus eitr-herstel\n- gewicht en [[valheim.item.durability|duurzaamheid]]\n- [[valheim.item.seteffect|effecten van sets]] en effecten die erbij komen of wegvallen\n\nHet wordt berekend zoals in het spel. Met EpicLoot telt de magie mee, en de eigen vergelijking van EpicLoot (linker Ctrl) vervalt zolang het vak te zien is."
+  },
+  "gc.vergleich.compare_mode": {
+    "title": "Wanneer tonen",
+    "short": "Of de uitrustingsvergelijking altijd verschijnt, alleen bij een ingedrukte toets of met een toets aan- en uitgezet wordt.",
+    "body": "- **Altijd** (standaard): telkens als je naar een passend item wijst.\n- **Ingedrukt houden:** alleen zolang je de toets ingedrukt houdt, nu {gc_vergleich_compare_key}.\n- **Schakelen:** de toets schakelt de [[gc.vergleich.compare|vergelijking]] in en uit, en een melding vertelt hoe het staat.\n\nSchakelen werkt alleen bij een geopende inventaris of handelaar, want Shift is ook rennen."
+  }
+}

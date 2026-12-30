@@ -1,0 +1,21 @@
+{
+  "$locale": "pt-br",
+  "gc.traglimit": {
+    "title": "Limite de carga (mod)",
+    "short": "Pega só o que você ainda consegue carregar ao pegar itens e com Ctrl+clique em baús.",
+    "body": "O mod traz o [[gc.traglimit.carrylimit|limite de carga]]: de uma pilha, você pega só o quanto ainda consegue carregar, e o resto fica onde está. Ele faz parte do pacote **GC Client** ([[gc.kern.stufe|nível]] 2 “Vanilla”) e roda só do seu lado; se um servidor permite apenas um nível mais baixo, ele fica desligado lá.\n\n[[gc.traglimit.carrylimit_mode|Quando ele vale]] é definido no [[gc.option|menu GC Option]]; o mod inteiro pode ser desligado na aba [[gc.modswitch|Mods]]."
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "Limite de carga",
+    "short": "Pega de uma pilha só o quanto você ainda consegue carregar; o resto fica onde está.",
+    "body": "O vanilla sempre pega a pilha inteira com E, mesmo que depois você fique [[valheim.status.encumbered|sobrecarregado]]. Com o limite de carga, só a parte que ainda cabe na sua [[valheim.stat.carryweight|capacidade de carga]] vai para o inventário; uma mensagem indica o resto que ficou para trás.\n\nNo chão ele vale conforme o [[gc.traglimit.carrylimit_mode|modo]], por padrão com Shift+E. Em baús, Ctrl+clique esquerdo pega, se ativado, só o quanto você consegue carregar e deixa o resto no baú. Nos modos Alternar e Sempre, a coleta automática também pode pegar pilhas parciais em vez de deixar pilhas pesadas demais.",
+    "aliases": [
+      "Limite de carga"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "Quando ativo",
+    "short": "Segurar, Alternar ou Sempre: quando o limite de carga vale ao pegar itens.",
+    "body": "- **Segurar** (padrão): somente enquanto a tecla está pressionada, atualmente {gc_traglimit_carrylimit_key}; com Shift, isso significa Shift+E.\n- **Alternar:** a tecla liga e desliga o [[gc.traglimit.carrylimit|limite de carga]], mas só com o inventário aberto, porque Shift também é correr.\n- **Sempre:** toda coleta respeita o limite de carga.\n\nCtrl+clique esquerdo em baús funciona em todos os modos. Pilhas parciais da coleta automática só ocorrem nos modos Alternar e Sempre; caso contrário, toda corrida com Shift pegaria pilhas parciais."
+  }
+}

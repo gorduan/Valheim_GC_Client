@@ -1,0 +1,13 @@
+{
+  "$locale": "cs",
+  "gc.vernichten": {
+    "title": "Koš",
+    "short": "Ničí předměty tlačítkem u inventáře nebo klávesou, po potvrzení.",
+    "body": "Mod přidává u inventáře tlačítko [[gc.vernichten.trash|Zničit předměty]] a pro to klávesu; vybavené a zamčené předměty jsou chráněné. Patří do balíčku **GC Client** ([[gc.kern.stufe|úroveň]] 2 „Vanilla“) a běží jen u tebe; pokud server povoluje jen nižší úroveň, je tam vypnutý.\n\nPotvrzení, tlačítko a klávesa se nastavují v [[gc.option|nabídce GC Option]]; celý mod lze vypnout na kartě [[gc.modswitch|Mody]]."
+  },
+  "gc.vernichten.trash": {
+    "title": "Zničit předměty",
+    "short": "Tlačítko „Zničit“ u inventáře a klávesa nad předmětem; vybavené nebo zamčené předměty nikdy.",
+    "body": "Vezmi předmět myší a klikni na tlačítko „Zničit“ u inventáře, nebo ukaž na předmět v inventáři či v otevřené truhle a stiskni klávesu (výchozí Delete, právě {gc_vernichten_trash_key}). Tlačítko zničí množství, které jsi vzal, klávesa celou hromadu.\n\nVe výchozím nastavení předem přijde potvrzení, protože zničené předměty jsou nadobro pryč. Vybavené předměty nejdřív sundej; zamčené předměty nelze zničit nikdy."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$locale": "sr",
+  "gc.umkreisernte": {
+    "title": "Berba u krugu (mod)",
+    "short": "Odjednom bere biljke i sve što se može pokupiti iste vrste oko tebe.",
+    "body": "Mod dodaje [[gc.umkreisernte.massharvest|berbu u krugu]]: držanje E skuplja više iste vrste oko tebe. Pripada paketu **GC Client** ([[gc.kern.stufe|nivo]] 3 „Vanilla+“) i radi samo kod tebe; ako server dozvoljava samo niži nivo, tamo je isključen.\n\nPolumer, količinu po koraku i šta sve ulazi podešavaš u [[gc.option|meniju GC Option]]; ceo mod se može isključiti na kartici [[gc.modswitch|Modovi]]."
+  },
+  "gc.umkreisernte.massharvest": {
+    "title": "Berba u krugu",
+    "short": "Držanje E iznad nečega što se može pokupiti skuplja više iste vrste oko toga.",
+    "body": "Ako držiš E iznad biljke ili bilo čega drugog što se može pokupiti, svaki korak berbe (na svakih 0,2 s) uzima dodatno do {gc_umkreisernte_massharvest_max} istih objekata u krugu od {gc_umkreisernte_massharvest_radius}. Računa se samo ista vrsta: E na zlatu skuplja samo zlato, E na ječmu samo ječam.\n\nUsevi uvek rade, [[gc.umkreisernte.massharvest_all|sve ostalo što se može pokupiti]] samo ako je uključeno. Dok je uključeno **Samo uz držanje**, jedan pritisak na E bere samo jedan objekat kao u vanilli."
+  },
+  "gc.umkreisernte.massharvest_all": {
+    "title": "Sve što se može pokupiti",
+    "short": "Ne samo usevi: i žbunje, divlje biljke, pečurke, kamenje, grane, blago i predmeti na tlu.",
+    "body": "Uključeno: [[gc.umkreisernte.massharvest|berba u krugu]] uzima sve što možeš da skupiš sa E, uključujući kremen, plen iz logora i predmete na tlu, koje Valheim inače ne pokupi dok se drži E. Isključeno: samo usevi, to jest ono što raste iz posađenog semena. Računa se samo vrsta na koju ciljaš."
+  }
+}

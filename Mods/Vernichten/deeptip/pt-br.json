@@ -1,0 +1,13 @@
+{
+  "$locale": "pt-br",
+  "gc.vernichten": {
+    "title": "Lixeira",
+    "short": "Destrói itens com um botão no inventário ou uma tecla, após uma confirmação.",
+    "body": "O mod traz um botão para [[gc.vernichten.trash|destruir itens]] no inventário e uma tecla para isso; itens equipados e bloqueados ficam protegidos. Ele faz parte do pacote **GC Client** ([[gc.kern.stufe|nível]] 2 “Vanilla”) e roda só do seu lado; se um servidor permite apenas um nível mais baixo, ele fica desligado lá.\n\nA confirmação, o botão e a tecla são definidos no [[gc.option|menu GC Option]]; o mod inteiro pode ser desligado na aba [[gc.modswitch|Mods]]."
+  },
+  "gc.vernichten.trash": {
+    "title": "Destruir itens",
+    "short": "Botão “Destruir” no inventário e uma tecla sobre um item; nunca itens equipados ou bloqueados.",
+    "body": "Pegue um item com o mouse e clique no botão “Destruir” no inventário, ou aponte para um item no seu inventário ou em um baú aberto e pressione a tecla (padrão Delete, atualmente {gc_vernichten_trash_key}). O botão destrói a quantidade que você pegou, a tecla a pilha inteira.\n\nPor padrão, uma confirmação vem antes, porque itens destruídos somem para sempre. Desequipe primeiro os itens equipados; itens bloqueados nunca podem ser destruídos."
+  }
+}

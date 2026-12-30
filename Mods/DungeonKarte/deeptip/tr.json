@@ -1,0 +1,16 @@
+{
+  "$locale": "tr",
+  "gc.dungeonkarte": {
+    "title": "Zindan haritası (mod)",
+    "short": "Zindanlar için bir harita; köşede küçük, harita tuşuyla büyük.",
+    "body": "Mod, zindanlarda girdiğin her odayı çizen [[gc.dungeonkarte.dungeonmap|zindan haritasını]] ekler; büyük haritası açıkken [[gc.kompass.compass|pusula]] gizlenir. **GC Client** paketine ([[gc.kern.stufe|seviye]] 3 “Vanilla+”) aittir ve yalnızca senin tarafında çalışır; bir sunucu yalnızca daha düşük bir seviyeye izin veriyorsa orada kapalıdır.\n\nKüçük haritanın boyutu ve ölçeği [[gc.option|GC Option menüsünde]] ayarlanır; modun tamamı [[gc.modswitch|Modlar]] sekmesinden kapatılabilir."
+  },
+  "gc.dungeonkarte.dungeonmap": {
+    "title": "Zindan haritası",
+    "short": "Zindanların içinde bir harita girdiğin her odayı çizer; harita tuşu onu büyük gösterir.",
+    "body": "Defin odalarında, batık mezarlarda, mağaralarda ve madenlerde girdiğin her oda girer girmez keşfedilmiş sayılır ve koridorlarıyla birlikte haritada görünür; diğer katlar soluktur. Küçük harita sağ üstte durur, boyutu {gc_dungeonkarte_dungeonmap_size}, metre başına {gc_dungeonkarte_dungeonmap_zoom} piksel; harita tuşu (M) onu büyük gösterir, Esc kapatır.\n\nKeşfedilen odalar dünya ve zindan başına karakterde kaydedilir. İstersen mod, zindanlarda normal mini haritayı gizler; o yalnızca yukarıdaki dünyayı gösterirdi. Haritası olmayan dünyalarda zindan haritası da yoktur.",
+    "aliases": [
+      "zindan haritası"
+    ]
+  }
+}

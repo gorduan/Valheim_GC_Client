@@ -1,0 +1,29 @@
+{
+  "$locale": "sv",
+  "gc.vergleich": {
+    "title": "Utrustningsjämförelse (mod)",
+    "short": "Visar bredvid tooltipen vad du bär och vad som ändras om du rustar på föremålet.",
+    "body": "Modden lägger till [[gc.vergleich.compare|utrustningsjämförelsen]]: när du pekar på utrustning visar en ruta bredvid den vad du bär och vad som ändras om du rustar på den. Den tillhör paketet **GC Client** ([[gc.kern.stufe|nivå]] 1 ”Mycket vanilla”), ändrar bara visningen, körs bara hos dig och fungerar därför på varje server.\n\nI [[gc.option|menyn GC Option]] ställer du främst in [[gc.vergleich.compare_mode|när jämförelsen visas]]; hela modden kan stängas av i fliken [[gc.modswitch|Moddar]].",
+    "see": [
+      "gc.vergleich.values"
+    ]
+  },
+  "gc.vergleich.compare": {
+    "title": "Utrustningsjämförelse",
+    "short": "En ruta ”Rustad” bredvid tooltipen: vad det skulle ersätta, vinster gröna, förluster röda.",
+    "body": "När du pekar på ett vapen, en sköld, kläder, smycken eller ammunition i ditt inventarium, i en kista eller hos en handlare visas en ruta ”Rustad” bredvid tooltipen med det som föremålet skulle ersätta. Överst står [[gc.vergleich.values|skillnaderna]], vinster gröna och förluster röda, och under dem, om du vill, hela tooltipen för det ersatta föremålet.\n\nHela utrustningen före och efter jämförs enligt Valheims regler: ett tvåhandsvapen räknas mot enhandsvapen och sköld tillsammans, och undanstoppade vapen räknas som rustade. Om föremålet inte ersätter något visas ingen ruta. [[gc.vergleich.compare_mode|När den visas]] bestämmer du själv.",
+    "aliases": [
+      "Utrustningsjämförelse"
+    ]
+  },
+  "gc.vergleich.values": {
+    "title": "Jämförda värden",
+    "short": "Vad rutan ”Rustad” jämför: skydd, skada, blockering, modifierare, vikt, uppsättningar och effekter.",
+    "body": "Rutan listar bara värden som ändras när du rustar på föremålet:\n- [[valheim.combat.armor|skydd]] och motstånd mot varje [[valheim.damage.overview|skadetyp]]\n- skada per typ, även totalen när flera ändras; plus kostnader i [[valheim.stat.stamina|uthållighet]], [[valheim.stat.eitr|eter]] och [[valheim.stat.health|hälsa]], [[valheim.combat.knockback|knuff]] och [[valheim.combat.backstab|rygghugg]]\n- [[valheim.combat.blockpower|skyddsnivå vid blockering]], [[valheim.combat.blockforce|deflektionskraft]] och [[valheim.combat.parrybonus|pareringsbonus]]\n- [[valheim.item.movement|rörelsehastighet]] och andra utrustningsmodifierare som uthållighetsåtgång, plus eteråterhämtning\n- vikt och [[valheim.item.durability|varaktighet]]\n- [[valheim.item.seteffect|uppsättningsbonusar]] och effekter som vinns eller förloras\n\nAllt räknas som i spelet. Med EpicLoot räknas magin också, och EpicLoots egen jämförelse (vänster Ctrl) hoppas över medan rutan visas."
+  },
+  "gc.vergleich.compare_mode": {
+    "title": "När den visas",
+    "short": "Om utrustningsjämförelsen alltid visas, bara medan en tangent hålls eller slås på och av med en tangent.",
+    "body": "- **Alltid** (standard): varje gång du pekar på ett lämpligt föremål.\n- **Håll:** bara medan du håller tangenten, just nu {gc_vergleich_compare_key}.\n- **Växla:** tangenten slår på och av [[gc.vergleich.compare|jämförelsen]], och ett meddelande berättar vilket läge den har.\n\nAtt växla fungerar bara medan inventariet eller en handlare är öppen, eftersom Skift också är att springa."
+  }
+}

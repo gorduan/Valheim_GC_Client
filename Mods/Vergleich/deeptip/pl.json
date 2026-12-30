@@ -1,0 +1,29 @@
+{
+  "$locale": "pl",
+  "gc.vergleich": {
+    "title": "Porównanie wyposażenia (mod)",
+    "short": "Pokazuje obok opisu, co masz na sobie i co się zmieni po założeniu przedmiotu.",
+    "body": "Mod dodaje [[gc.vergleich.compare|porównanie wyposażenia]]: gdy wskażesz wyposażenie, obok pojawia się to, co nosisz, i to, co zmieni się po założeniu. Należy do pakietu **GC Client** ([[gc.kern.stufe|poziom]] 1 „Bardzo vanilla”), zmienia tylko wyświetlanie, działa wyłącznie po twojej stronie i dlatego sprawdza się na każdym serwerze.\n\nW [[gc.option|menu GC Option]] ustawiasz przede wszystkim, [[gc.vergleich.compare_mode|kiedy pojawia się porównanie]]; cały mod można wyłączyć w zakładce [[gc.modswitch|Mody]].",
+    "see": [
+      "gc.vergleich.values"
+    ]
+  },
+  "gc.vergleich.compare": {
+    "title": "Porównanie wyposażenia",
+    "short": "Pole „Założone” obok opisu: co zostałoby zastąpione po założeniu, zysk na zielono, strata na czerwono.",
+    "body": "Gdy w ekwipunku, w skrzyni lub u kupca wskażesz broń, tarczę, ubranie, biżuterię lub amunicję, obok opisu pojawia się pole „Założone” z tym, co zostałoby zastąpione po założeniu. U góry widać [[gc.vergleich.values|różnice]], zysk na zielono i stratę na czerwono, a pod nimi, jeśli chcesz, pełny opis zastępowanego przedmiotu.\n\nPorównywane jest całe wyposażenie przed i po według zasad Valheima: broń dwuręczna liczy się wobec broni jednoręcznej i tarczy razem, a schowana broń liczy się jako założona. Jeśli przedmiot niczego nie zastępuje, pola nie ma. [[gc.vergleich.compare_mode|Kiedy się pojawia]], ustawiasz sam.",
+    "aliases": [
+      "Porównanie wyposażenia"
+    ]
+  },
+  "gc.vergleich.values": {
+    "title": "Porównywane wartości",
+    "short": "Co porównuje pole „Założone”: pancerz, obrażenia, blokowanie, modyfikatory, ciężar, zestawy i efekty.",
+    "body": "Pole wymienia tylko wartości, które zmieniają się po założeniu:\n- [[valheim.combat.armor|pancerz]] i odporność na każdy [[valheim.damage.overview|rodzaj obrażeń]]\n- obrażenia każdego rodzaju, a gdy zmienia się kilka, także suma; do tego koszty [[valheim.stat.stamina|kondycji]], [[valheim.stat.eitr|Eitru]] i [[valheim.stat.health|życia]], [[valheim.combat.knockback|odrzut]] i [[valheim.combat.backstab|dźgnięcie w plecy]]\n- [[valheim.combat.blockpower|pancerz bloku]], [[valheim.combat.blockforce|siła bloku]] i [[valheim.combat.parrybonus|premia za parowanie]]\n- [[valheim.item.movement|prędkość ruchu]] i inne modyfikatory wyposażenia, takie jak zużycie kondycji, a także regeneracja Eitru\n- ciężar i [[valheim.item.durability|wytrzymałość]]\n- [[valheim.item.seteffect|bonusy zestawu]] i efekty, które dochodzą lub odpadają\n\nObliczenia są takie jak w grze. Z EpicLoot liczy się też magia, a własne porównanie EpicLoot (lewy Ctrl) jest pomijane, dopóki widać to pole."
+  },
+  "gc.vergleich.compare_mode": {
+    "title": "Kiedy pokazywać",
+    "short": "Czy porównanie wyposażenia pojawia się zawsze, tylko przy przytrzymanym klawiszu, czy jest włączane i wyłączane klawiszem.",
+    "body": "- **Zawsze** (domyślnie): przy każdym wskazaniu pasującego przedmiotu.\n- **Przytrzymanie:** tylko dopóki trzymasz klawisz, obecnie {gc_vergleich_compare_key}.\n- **Przełączanie:** klawisz włącza i wyłącza [[gc.vergleich.compare|porównanie]], a komunikat informuje, w jakim jest stanie.\n\nPrzełączać można tylko przy otwartym ekwipunku lub u kupca, ponieważ Shift to poza tym także sprint."
+  }
+}

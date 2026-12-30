@@ -1,0 +1,16 @@
+{
+  "$locale": "lt",
+  "gc.dungeonkarte": {
+    "title": "Požemių žemėlapis (modifikacija)",
+    "short": "Požemių žemėlapis: mažas kampe ir didelis su žemėlapio klavišu.",
+    "body": "Modifikacija prideda [[gc.dungeonkarte.dungeonmap|požemių žemėlapį]], kuris nubraižo kiekvieną požemiuose įeitą kambarį; kol atidarytas didysis žemėlapis, [[gc.kompass.compass|kompasas]] slepiasi. Ji priklauso paketui **GC Client** ([[gc.kern.stufe|lygis]] 3 „Vanilla+“) ir veikia tik pas jus; jei serveris leidžia tik žemesnį lygį, ten ji išjungta.\n\nMažojo žemėlapio dydį ir mastelį nustatote [[gc.option|GC Option meniu]]; visą modifikaciją galima išjungti skirtuke [[gc.modswitch|Mods]]."
+  },
+  "gc.dungeonkarte.dungeonmap": {
+    "title": "Požemių žemėlapis",
+    "short": "Požemiuose žemėlapis braižo kiekvieną įeitą kambarį; žemėlapio klavišas parodo jį didelį.",
+    "body": "Laidojimo kamerose, kriptose, olose ir kasyklose kiekvienas kambarys laikomas ištirtu, vos į jį įeinate, ir kartu su perėjimais atsiranda žemėlapyje; kiti aukštai blankūs. Mažas jis yra viršuje dešinėje, {gc_dungeonkarte_dungeonmap_size} dydžio, {gc_dungeonkarte_dungeonmap_zoom} pikselių vienam metrui; žemėlapio klavišas (M) parodo jį didelį, Esc uždaro.\n\nIštirti kambariai saugomi veikėjui, kiekvienam pasauliui ir požemiui atskirai. Pageidaujant modifikacija požemiuose paslepia įprastą mini žemėlapį, kuris ten rodytų tik viršutinį pasaulį. Pasauliuose be žemėlapio nėra ir požemių žemėlapio.",
+    "aliases": [
+      "požemių žemėlapis"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$locale": "hu",
+  "gc.vernichten": {
+    "title": "Szemetes",
+    "short": "Tárgyakat semmisít meg a leltárnál lévő gombbal vagy egy billentyűvel, megerősítés után.",
+    "body": "A mod egy gombot ad a leltárhoz a [[gc.vernichten.trash|tárgyak megsemmisítéséhez]], és egy billentyűt hozzá; a felszerelt és a zárolt tárgyak védettek. A **GC Client** csomaghoz tartozik ([[gc.kern.stufe|szint]] 2 „Vanilla”), és csak nálad fut; ha egy szerver csak alacsonyabb szintet enged, ott ki van kapcsolva.\n\nA megerősítést, a gombot és a billentyűt a [[gc.option|GC Option menüben]] állíthatod; az egész mod a [[gc.modswitch|Modok]] lapon kapcsolható ki."
+  },
+  "gc.vernichten.trash": {
+    "title": "Tárgyak megsemmisítése",
+    "short": "„Megsemmisít” gomb a leltárnál és egy billentyű egy tárgy fölött; felszerelt vagy zárolt tárgyakat soha.",
+    "body": "Vegyél fel egy tárgyat az egérrel, és kattints a leltárnál a „Megsemmisít” gombra, vagy mutass egy tárgyra a leltáradban vagy egy nyitott ládában, és nyomd meg a billentyűt (alapértelmezés a Delete, jelenleg {gc_vernichten_trash_key}). A gomb a felvett mennyiséget semmisíti meg, a billentyű az egész halmot.\n\nAlapértelmezés szerint először megerősítés jön, mert a megsemmisített tárgyak végleg eltűnnek. A felszerelt tárgyakat előbb vedd le; a zárolt tárgyakat soha nem lehet megsemmisíteni."
+  }
+}

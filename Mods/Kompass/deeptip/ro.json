@@ -1,0 +1,40 @@
+{
+  "$locale": "ro",
+  "gc.kompass": {
+    "title": "Busolă (mod)",
+    "short": "Bară cu busolă în partea de sus a ecranului, cu marcaje de hartă, alți jucători și o țintă aurie.",
+    "body": "Modul adaugă [[gc.kompass.compass|busola]] în partea de sus a ecranului, cu [[gc.kompass.target|ținta busolei]] ta și [[gc.kompass.pings|pingurile]] altor jucători. Face parte din pachetul **GC Client** ([[gc.kern.stufe|nivel]] 1 „Foarte vanilla”), schimbă doar afișarea, funcționează doar la tine și de aceea merge pe orice server.\n\nMărimea, câmpul vizual, raza și ce afișează se setează în [[gc.option|meniul GC Option]]; întregul mod poate fi oprit din fila [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.kompass.compass_focus_key",
+      "gc.kompass.compass_offset"
+    ]
+  },
+  "gc.kompass.compass": {
+    "title": "Busolă",
+    "short": "Bară în partea de sus a ecranului cu punctele cardinale, marcaje de hartă, alți jucători și ținta ta.",
+    "body": "În direcția în care te uiți, bara arată punctele cardinale și marcajele hărții tale, precum și negustorii și alte locuri cu pictogramă pe hartă, și alți jucători care sunt vizibili pe hartă. [[gc.kompass.target|Ținta]] ta și [[gc.kompass.pings|pingurile]] sunt mereu evidențiate; celelalte marcaje devin mai mici și mai șterse odată cu distanța și sunt ascunse dincolo de {gc_kompass_compass_range}.\n\nCe este dezactivat în filtrul hărții este ascuns și aici, iar marcajele bifate apar doar dacă dorești. În lumile fără hartă rămân doar direcțiile. Busola dispare odată cu HUD-ul și cât timp harta mare sau [[gc.dungeonkarte.dungeonmap|harta temniței]] mare este deschisă."
+  },
+  "gc.kompass.target": {
+    "title": "Ținta busolei",
+    "short": "Un marcaj de hartă care este auriu pe hartă și mereu evidențiat pe busolă.",
+    "body": "Ține apăsată [[gc.kompass.compass_focus_key|tasta pentru țintă]] (acum {gc_kompass_compass_focus_key}) și dă clic pe un marcaj de pe harta mare: devine ținta ta, aurie pe hartă și mereu evidențiată pe [[gc.kompass.compass|busolă]], chiar și dincolo de rază. Dacă ținta este în spatele tău, stă la margine cu « sau ».\n\nUn alt clic cu tasta apăsată pe țintă sau pe un loc gol o elimină; fără tastă, un clic bifează marcajul ca de obicei. Ținta este salvată la personaj, separat pentru fiecare lume. Un alt jucător ca țintă este găsit după nume și așteaptă cât timp este offline.",
+    "aliases": [
+      "Ținta busolei"
+    ]
+  },
+  "gc.kompass.pings": {
+    "title": "Pinguri",
+    "short": "Marcaje pe care jucătorii le pun cu butonul din mijloc al mouse-ului pe hartă; albastre pe busolă.",
+    "body": "Când cineva dă clic pe hartă cu butonul din mijloc al mouse-ului, Valheim arată acolo un ping timp de aproximativ 5 secunde. În acest timp [[gc.kompass.compass|busola]] îl evidențiază în albastru, cu numele lui și, dacă dorești, cu distanța. Ca și [[gc.kompass.target|ținta]], apare indiferent de rază."
+  },
+  "gc.kompass.compass_focus_key": {
+    "title": "Tastă: alege ținta",
+    "short": "Ține apăsată această tastă și dă clic pe un marcaj de pe harta mare: devine ținta busolei tale.",
+    "body": "Acum {gc_kompass_compass_focus_key}. Cu tasta apăsată, un clic pe un marcaj de pe harta mare îl face [[gc.kompass.target|ținta]] ta, iar un clic pe țintă sau pe un loc gol o elimină. Fără o tastă nu poate fi aleasă nicio țintă."
+  },
+  "gc.kompass.compass_offset": {
+    "title": "Distanța față de marginea de sus",
+    "short": "Cât de departe de marginea de sus a ecranului stă bara busolei.",
+    "body": "Acum {gc_kompass_compass_offset}. Barele de boss și de raid din centrul de sus împing [[gc.kompass.compass|busola]] în jos singure, în loc să o acopere; ai nevoie de această distanță doar dacă bara acoperă altceva."
+  }
+}

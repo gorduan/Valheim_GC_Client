@@ -1,0 +1,21 @@
+{
+  "$locale": "it",
+  "gc.sortieren": {
+    "title": "Ordinamento",
+    "short": "Ordina il tuo inventario e gli scrigni aperti con un pulsante o un tasto.",
+    "body": "La mod aggiunge pulsanti [[gc.sortieren.sort|Ordina]] all'inventario e agli scrigni; gli oggetti bloccati e la barra rapida restano dove sono. Fa parte del pacchetto **GC Client** ([[gc.kern.stufe|livello]] 2 “Vanilla”) e gira solo dal tuo lato; se un server consente solo un livello inferiore, lì è disattivata.\n\nOrdine, barra rapida, pile e tasti si impostano nel [[gc.option|menu GC Option]]; l'intera mod può essere disattivata nella scheda [[gc.modswitch|Mod]].",
+    "see": [
+      "gc.sortieren.sort_mode"
+    ]
+  },
+  "gc.sortieren.sort": {
+    "title": "Ordina",
+    "short": "Pulsanti “Ordina” per inventario e scrigni; barra rapida e oggetti bloccati restano al loro posto.",
+    "body": "Il tuo inventario e ogni scrigno aperto hanno un pulsante “Ordina” e, se vuoi, anche un tasto per ciascuno. L'[[gc.sortieren.sort_mode|ordine]] si può scegliere; se attivato, le pile incomplete di oggetti uguali vengono unite in pile piene.\n\nGli oggetti bloccati mantengono il loro slot e, nell'inventario, se vuoi anche la barra rapida (riga superiore). Gli oggetti con dati aggiuntivi, come la magia di EpicLoot, non vengono mai uniti. Se il risultato non torna esattamente, tutto resta com'era."
+  },
+  "gc.sortieren.sort_mode": {
+    "title": "Ordina per",
+    "short": "Criterio di ordinamento: categoria, nome, peso o valore.",
+    "body": "- **Categoria** (predefinito): armi, scudi, strumenti e torce, poi armature, gioielli, munizioni, consumabili, pesce, materiali, trofei e tutto il resto; all'interno di una categoria per nome e qualità.\n- **Nome:** alfabetico nella tua lingua, prima la qualità più alta.\n- **Peso:** prima le pile più pesanti (peso per quantità).\n- **Valore:** prima le pile di maggior valore (valore per quantità).\n\nLe pile di uguale peso o valore sono ordinate per nome."
+  }
+}

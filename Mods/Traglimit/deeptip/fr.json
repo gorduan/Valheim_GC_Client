@@ -1,0 +1,21 @@
+{
+  "$locale": "fr",
+  "gc.traglimit": {
+    "title": "Limite de charge (mod)",
+    "short": "Ne prend que ce que vous pouvez encore porter, en ramassant et avec Ctrl+clic dans les coffres.",
+    "body": "Le mod ajoute la [[gc.traglimit.carrylimit|limite de charge]] : vous ne prenez d'une pile que ce que vous pouvez encore porter, le reste demeure sur place. Il fait partie du paquet **GC Client** ([[gc.kern.stufe|niveau]] 2 « Vanilla ») et ne fonctionne que de votre côté ; si un serveur n'autorise qu'un niveau inférieur, il y est désactivé.\n\n[[gc.traglimit.carrylimit_mode|Quand elle s'applique]] se règle dans le [[gc.option|menu GC Option]] ; le mod peut être entièrement désactivé dans l'onglet [[gc.modswitch|Mods]]."
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "Limite de charge",
+    "short": "Ne prend d'une pile que ce que vous pouvez encore porter ; le reste demeure sur place.",
+    "body": "Vanilla ramasse toujours toute la pile avec E, même si vous atteignez ensuite l'[[valheim.status.encumbered|encombrement au max]]. Avec la limite de charge, seule la partie qui tient encore sous votre [[valheim.stat.carryweight|capacité de charge]] va dans votre inventaire ; un message indique le reste laissé sur place.\n\nAu sol, elle s'applique selon le [[gc.traglimit.carrylimit_mode|mode]], par défaut avec Maj+E. Dans les coffres, Ctrl+clic gauche ne prend, si l'option est activée, que ce que vous pouvez porter et laisse le reste dans le coffre. Dans les modes Basculer et Toujours, le ramassage automatique peut aussi prendre des piles partielles au lieu de laisser les piles trop lourdes.",
+    "aliases": [
+      "limite de charge"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "Quand elle est active",
+    "short": "Maintenir, Basculer ou Toujours : quand la limite de charge s'applique au ramassage.",
+    "body": "- **Maintenir** (par défaut) : seulement tant que la touche est maintenue, actuellement {gc_traglimit_carrylimit_key} ; avec Maj, donc Maj+E.\n- **Basculer :** la touche active et désactive la [[gc.traglimit.carrylimit|limite de charge]], mais seulement lorsque l'inventaire est ouvert, car Maj sert aussi à sprinter.\n- **Toujours :** chaque ramassage respecte la limite de charge.\n\nCtrl+clic gauche dans les coffres fonctionne dans tous les modes. Les piles partielles du ramassage automatique n'existent que dans les modes Basculer et Toujours, sinon chaque course avec Maj ramasserait des piles partielles."
+  }
+}

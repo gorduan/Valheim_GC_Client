@@ -1,0 +1,35 @@
+{
+  "$locale": "it",
+  "gc.tueren": {
+    "title": "Porte automatiche (mod)",
+    "short": "Le porte si aprono davanti a te e si chiudono dietro di te; in caso di pericolo nulla si apre da solo.",
+    "body": "La mod aggiunge le [[gc.tueren.autodoor|porte automatiche]]: le porte si aprono quando arrivi e si chiudono dietro di te, tranne in caso di [[gc.tueren.danger|pericolo]]. Fa parte del pacchetto **GC Client** ([[gc.kern.stufe|livello]] 3 “Vanilla+”) e gira solo dal tuo lato; se un server consente solo un livello inferiore, lì è disattivata.\n\nLe distanze, le regole in caso di pericolo e un tasto per mettere in pausa si impostano nel [[gc.option|menu GC Option]]; l'intera mod può essere disattivata nella scheda [[gc.modswitch|Mod]].",
+    "see": [
+      "gc.tueren.autodoor_enemy",
+      "gc.tueren.autodoor_danger"
+    ]
+  },
+  "gc.tueren.autodoor": {
+    "title": "Porte automatiche",
+    "short": "Le porte si aprono quando ti avvicini e si chiudono dietro di te, tranne in caso di pericolo.",
+    "body": "Quando ti avvicini a una porta a meno di {gc_tueren_autodoor_open}, si apre; quando tutti i giocatori sono più lontani di {gc_tueren_autodoor_close}, la mod la richiude, ma solo le porte che ha aperto da sé. Le porte vengono aperte come a mano, quindi tutti vedono lo stesso stato.\n\nIn caso di [[gc.tueren.danger|pericolo]] nulla si apre da solo. Le porte con una chiave, come nelle cripte, le porte che non si possono chiudere e quelle nella zona della pietra guardiana di un altro non vengono mai usate. Prima di teletrasportarsi, morire o disconnettersi, la mod chiude le sue porte aperte.",
+    "aliases": [
+      "Porte automatiche"
+    ]
+  },
+  "gc.tueren.danger": {
+    "title": "Pericolo (porte)",
+    "short": "Un nemico è in allarme o c'è un raid in corso vicino a te: allora nessuna porta si apre da sola.",
+    "body": "C'è pericolo finché una creatura ostile entro la [[gc.tueren.autodoor_enemy|distanza dai nemici]] è in allarme o irritata, e durante un raid vicino a te se **Pausa durante i raid** è attivo. In tal caso le [[gc.tueren.autodoor|porte automatiche]] non aprono nulla. Con [[gc.tueren.autodoor_danger|Chiudi in caso di pericolo]] anche le porte aperte dalla mod si chiudono non appena nessuno si trova nel varco."
+  },
+  "gc.tueren.autodoor_enemy": {
+    "title": "Distanza dai nemici",
+    "short": "Nessuna automazione finché un nemico in allarme si trova entro questo raggio.",
+    "body": "Attualmente {gc_tueren_autodoor_enemy}. Contano solo le creature ostili in allarme o irritate; gli animali addomesticati e quelli che si limitano a fuggire, come cervi e lepri, non contano mai. 0 disattiva il controllo dei nemici; i raid contano comunque se **Pausa durante i raid** è attivo."
+  },
+  "gc.tueren.autodoor_danger": {
+    "title": "Chiudi in caso di pericolo",
+    "short": "In caso di pericolo, le porte aperte dalla mod si chiudono non appena nessuno si trova nel varco.",
+    "body": "Chi è a meno di 1,2 m dalla porta si trova nel varco e per lui resta aperta. Le porte che hai aperto a mano restano come sono. Disattivo: in caso di [[gc.tueren.danger|pericolo]] nulla si apre più, ma le porte aperte si chiudono solo quando tutti sono più lontani di {gc_tueren_autodoor_close}."
+  }
+}

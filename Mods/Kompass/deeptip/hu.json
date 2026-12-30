@@ -1,0 +1,40 @@
+{
+  "$locale": "hu",
+  "gc.kompass": {
+    "title": "Iránytű (mod)",
+    "short": "Iránytűsáv a képernyő tetején térképjelölőkkel, más játékosokkal és egy aranyszínű céllal.",
+    "body": "A mod hozzáadja a képernyő tetejére az [[gc.kompass.compass|iránytűt]], az [[gc.kompass.target|iránytű-céloddal]] és más játékosok [[gc.kompass.pings|pingjeivel]]. A **GC Client** csomaghoz tartozik ([[gc.kern.stufe|szint]] 1 „Nagyon vanilla”), csak a megjelenítést változtatja, csak nálad fut, ezért minden szerveren működik.\n\nA méretet, a látómezőt, a hatótávolságot és azt, hogy mit mutat, a [[gc.option|GC Option menüben]] állíthatod; az egész mod a [[gc.modswitch|Modok]] lapon kapcsolható ki.",
+    "see": [
+      "gc.kompass.compass_focus_key",
+      "gc.kompass.compass_offset"
+    ]
+  },
+  "gc.kompass.compass": {
+    "title": "Iránytű",
+    "short": "Sáv a képernyő tetején égtájakkal, térképjelölőkkel, más játékosokkal és a célod.",
+    "body": "Abban az irányban, amerre nézel, a sáv megmutatja az égtájakat és a térképed jelölőit, a kereskedőket és a térképi ikonnal rendelkező más helyeket is, valamint a térképen látható más játékosokat. A [[gc.kompass.target|célod]] és a [[gc.kompass.pings|pingek]] mindig ki vannak emelve; a többi jelölő a távolsággal kisebb és halványabb lesz, és {gc_kompass_compass_range} fölött el van rejtve.\n\nAmi a térképszűrőben ki van kapcsolva, az itt is el van rejtve, a kipipált jelölők pedig csak akkor látszanak, ha szeretnéd. A térkép nélküli világokban csak az irányok maradnak. Az iránytű eltűnik a HUD-dal együtt, és amíg a nagy térkép vagy a nagy [[gc.dungeonkarte.dungeonmap|dungeon térkép]] nyitva van."
+  },
+  "gc.kompass.target": {
+    "title": "Iránytű-cél",
+    "short": "Egy térképjelölő, amely a térképen arany, az iránytűn pedig mindig ki van emelve.",
+    "body": "Tartsd nyomva a [[gc.kompass.compass_focus_key|célbillentyűt]] (jelenleg {gc_kompass_compass_focus_key}), és kattints egy jelölőre a nagy térképen: ez lesz a célod, arany a térképen, az [[gc.kompass.compass|iránytűn]] pedig mindig ki van emelve, a hatótávolságon túl is. Ha a cél mögötted van, a szélén áll « vagy » jellel.\n\nHa a billentyűvel újra kattintasz a célra vagy egy üres helyre, eltávolítod; a billentyű nélküli kattintás a megszokott módon kipipálja a jelölőt. A cél a karakteren van mentve, világonként külön. Egy másik játékos célként név alapján található meg, és vár, amíg offline.",
+    "aliases": [
+      "Iránytű-cél"
+    ]
+  },
+  "gc.kompass.pings": {
+    "title": "Pingek",
+    "short": "Jelölők, amelyeket a játékosok a középső egérgombbal tesznek a térképre; az iránytűn kékek.",
+    "body": "Amikor valaki a középső egérgombbal a térképre kattint, a Valheim ott körülbelül 5 másodpercre pinget mutat. Ennyi ideig az [[gc.kompass.compass|iránytű]] kékkel kiemeli, a nevével és, ha szeretnéd, a távolságával. A [[gc.kompass.target|céllal]] együtt a hatótávolságtól függetlenül megjelenik."
+  },
+  "gc.kompass.compass_focus_key": {
+    "title": "Billentyű: cél kiválasztása",
+    "short": "Tartsd nyomva ezt a billentyűt, és kattints egy jelölőre a nagy térképen: ez lesz az iránytű-célod.",
+    "body": "Jelenleg {gc_kompass_compass_focus_key}. A billentyűt nyomva tartva egy jelölőre kattintva a nagy térképen az lesz a [[gc.kompass.target|célod]], a célra vagy egy üres helyre kattintva pedig eltávolítod. Billentyű nélkül nem választható cél."
+  },
+  "gc.kompass.compass_offset": {
+    "title": "Távolság a tetejétől",
+    "short": "Milyen messze van az iránytűsáv a képernyő felső szélétől.",
+    "body": "Jelenleg {gc_kompass_compass_offset}. A felül középen lévő boss- és rajtaütés-sávok maguktól lejjebb tolják az [[gc.kompass.compass|iránytűt]] ahelyett, hogy eltakarnák; erre a távolságra csak akkor van szükséged, ha a sáv valami mást takar."
+  }
+}

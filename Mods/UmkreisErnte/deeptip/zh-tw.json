@@ -1,0 +1,18 @@
+{
+  "$locale": "zh-tw",
+  "gc.umkreisernte": {
+    "title": "範圍採收（模組）",
+    "short": "一次採收你周圍的植物，以及同種類的所有可收集的東西。",
+    "body": "此模組新增[[gc.umkreisernte.massharvest|範圍採收]]：按住 E 會一併收集你周圍更多同種類的東西。它屬於 **GC Client** 套件（[[gc.kern.stufe|等級]] 3「原版+」），只在你這端運作；若伺服器只允許較低的等級，則在該伺服器上會停用。\n\n半徑、每一步的數量與包含的內容，可在 [[gc.option|GC Option 選單]]中設定；整個模組可在[[gc.modswitch|模組]]分頁中關閉。"
+  },
+  "gc.umkreisernte.massharvest": {
+    "title": "範圍採收",
+    "short": "對可收集的東西按住 E，會一併收集周圍更多同種類的東西。",
+    "body": "如果你對植物或其他可收集的東西按住 E，每個採收步驟（每 0.2 秒）還會額外帶走 {gc_umkreisernte_massharvest_radius} 範圍內最多 {gc_umkreisernte_massharvest_max} 個相同的物件。只有相同種類才算：對黃金按 E 只會收集黃金，對大麥按 E 只會收集大麥。\n\n作物一律有效，[[gc.umkreisernte.massharvest_all|其他所有可收集的東西]]則只有在啟用時才行。當**僅在按住時**開啟時，單獨按一下 E 只會像原版一樣採收一個物件。"
+  },
+  "gc.umkreisernte.massharvest_all": {
+    "title": "所有可收集的東西",
+    "short": "不只是作物：還包括灌木、野生植物、蘑菇、石頭、樹枝、寶物以及地上的物品。",
+    "body": "開啟：[[gc.umkreisernte.massharvest|範圍採收]]會帶走所有你能用 E 收集的東西，包括燧石、營地的戰利品，以及 Valheim 在按住 E 時原本不會撿起的地上物品。關閉：只有作物，也就是由種下的種子長出來的東西。只計算你瞄準的那一種。"
+  }
+}

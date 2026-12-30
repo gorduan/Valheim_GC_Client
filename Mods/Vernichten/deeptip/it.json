@@ -1,0 +1,13 @@
+{
+  "$locale": "it",
+  "gc.vernichten": {
+    "title": "Cestino",
+    "short": "Distrugge gli oggetti con un pulsante all'inventario o con un tasto, dopo una conferma.",
+    "body": "La mod aggiunge un pulsante per [[gc.vernichten.trash|distruggere gli oggetti]] all'inventario e un tasto per farlo; gli oggetti equipaggiati e quelli bloccati sono protetti. Fa parte del pacchetto **GC Client** ([[gc.kern.stufe|livello]] 2 “Vanilla”) e gira solo dal tuo lato; se un server consente solo un livello inferiore, lì è disattivata.\n\nConferma, pulsante e tasto si impostano nel [[gc.option|menu GC Option]]; l'intera mod può essere disattivata nella scheda [[gc.modswitch|Mod]]."
+  },
+  "gc.vernichten.trash": {
+    "title": "Distruggi gli oggetti",
+    "short": "Pulsante “Distruggi” all'inventario e un tasto su un oggetto; mai oggetti equipaggiati o bloccati.",
+    "body": "Prendi un oggetto con il mouse e fai clic sul pulsante “Distruggi” all'inventario, oppure indica un oggetto nel tuo inventario o in uno scrigno aperto e premi il tasto (predefinito Canc, attualmente {gc_vernichten_trash_key}). Il pulsante distrugge la quantità che hai preso, il tasto l'intera pila.\n\nDi default prima compare una conferma, perché gli oggetti distrutti sono persi per sempre. Togli prima gli oggetti equipaggiati; gli oggetti bloccati non si possono mai distruggere."
+  }
+}

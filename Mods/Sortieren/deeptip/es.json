@@ -1,0 +1,21 @@
+{
+  "$locale": "es",
+  "gc.sortieren": {
+    "title": "Ordenar (mod)",
+    "short": "Ordena tu inventario y los cofres abiertos con un botón o una tecla.",
+    "body": "El mod añade botones para [[gc.sortieren.sort|ordenar]] al inventario y a los cofres; los objetos bloqueados y la barra rápida se quedan donde están. Pertenece al paquete **GC Client** ([[gc.kern.stufe|nivel]] 2 “Vanilla”) y solo se ejecuta en tu lado; si un servidor solo permite un nivel inferior, allí está desactivado.\n\nEl orden, la barra rápida, las pilas y las teclas se ajustan en el [[gc.option|menú GC Option]]; el mod entero se puede desactivar en la pestaña [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.sortieren.sort_mode"
+    ]
+  },
+  "gc.sortieren.sort": {
+    "title": "Ordenar",
+    "short": "Botones “Ordenar” para el inventario y los cofres; la barra rápida y los objetos bloqueados se quedan en su sitio.",
+    "body": "Tu inventario y cada cofre abierto tienen un botón “Ordenar” y, si quieres, también una tecla para cada uno. El [[gc.sortieren.sort_mode|orden]] se puede elegir; si está activado, las pilas incompletas de objetos iguales se fusionan en pilas completas.\n\nLos objetos bloqueados conservan su casilla y, en el inventario, la barra rápida (fila superior) también, si quieres. Los objetos con datos adicionales, como la magia de EpicLoot, nunca se fusionan. Si el resultado no cuadra exactamente, todo queda como estaba."
+  },
+  "gc.sortieren.sort_mode": {
+    "title": "Ordenar por",
+    "short": "Orden al ordenar: categoría, nombre, peso o valor.",
+    "body": "- **Categoría** (predeterminado): armas, escudos, herramientas y antorchas, luego armadura, joyas, munición, consumibles, pescado, materiales, trofeos y todo lo demás; dentro de una categoría, por nombre y calidad.\n- **Nombre:** alfabético en tu idioma, primero la calidad más alta.\n- **Peso:** primero las pilas más pesadas (peso por cantidad).\n- **Valor:** primero las pilas más valiosas (valor por cantidad).\n\nLas pilas con el mismo peso o valor se ordenan por nombre."
+  }
+}

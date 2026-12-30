@@ -1,0 +1,21 @@
+{
+  "$locale": "zh-tw",
+  "gc.traglimit": {
+    "title": "負重限制（模組）",
+    "short": "撿起東西以及在寶箱中按 Ctrl+點擊時，只拿你還背得動的量。",
+    "body": "此模組新增[[gc.traglimit.carrylimit|負重限制]]：從一疊物品中，你只會拿走還背得動的數量，其餘的留在原地。它屬於 **GC Client** 套件（[[gc.kern.stufe|等級]] 2「原版」），只在你這端運作；若伺服器只允許較低的等級，則在該伺服器上會停用。\n\n[[gc.traglimit.carrylimit_mode|何時生效]]可在 [[gc.option|GC Option 選單]]中設定；整個模組可在[[gc.modswitch|模組]]分頁中關閉。"
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "負重限制",
+    "short": "從一疊物品中只拿你還背得動的量；其餘的留在原地。",
+    "body": "原版按 E 一律會撿起整疊物品，即使之後你會[[valheim.status.encumbered|超出負重]]。有了負重限制，只有仍在你的[[valheim.stat.carryweight|攜帶負重上限]]以內的部分會進入物品欄；訊息會告訴你留下了多少。\n\n在地面上，它會依[[gc.traglimit.carrylimit_mode|模式]]生效，預設是搭配 Shift+E。在寶箱中，Ctrl+點擊左鍵（若已啟用）只會拿你背得動的量，其餘的留在寶箱中。在「切換」與「一律」模式下，自動撿起也可以拿走部分堆疊，而不是把太重的堆疊留在原地。",
+    "aliases": [
+      "負重限制"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "何時啟用",
+    "short": "按住、切換或一律：負重限制在撿起時何時生效。",
+    "body": "- **按住**（預設）：只在按住按鍵時，目前為 {gc_traglimit_carrylimit_key}；搭配 Shift 就是 Shift+E。\n- **切換**：按鍵會開啟或關閉[[gc.traglimit.carrylimit|負重限制]]，但只在物品欄打開時有效，因為 Shift 同時也是衝刺。\n- **一律**：每次撿起都會遵守負重限制。\n\n在寶箱中 Ctrl+點擊左鍵在每種模式下都有效。自動撿起的部分堆疊只會發生在「切換」與「一律」模式，否則每次按 Shift 奔跑都會撿起部分堆疊。"
+  }
+}

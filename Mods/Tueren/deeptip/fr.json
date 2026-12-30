@@ -1,0 +1,35 @@
+{
+  "$locale": "fr",
+  "gc.tueren": {
+    "title": "Portes automatiques (mod)",
+    "short": "Les portes s'ouvrent devant vous et se ferment derrière vous ; en cas de danger, rien ne s'ouvre seul.",
+    "body": "Le mod ajoute les [[gc.tueren.autodoor|portes automatiques]] : les portes s'ouvrent lorsque vous approchez et se ferment derrière vous, sauf en cas de [[gc.tueren.danger|danger]]. Il fait partie du paquet **GC Client** ([[gc.kern.stufe|niveau]] 3 « Vanilla+ ») et ne fonctionne que de votre côté ; si un serveur n'autorise qu'un niveau inférieur, il y est désactivé.\n\nLes distances, les règles en cas de danger et une touche pour mettre en pause se règlent dans le [[gc.option|menu GC Option]] ; le mod peut être entièrement désactivé dans l'onglet [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.tueren.autodoor_enemy",
+      "gc.tueren.autodoor_danger"
+    ]
+  },
+  "gc.tueren.autodoor": {
+    "title": "Portes automatiques",
+    "short": "Les portes s'ouvrent quand vous approchez et se ferment derrière vous, sauf en cas de danger.",
+    "body": "Quand vous approchez d'une porte à moins de {gc_tueren_autodoor_open}, elle s'ouvre ; dès que tous les joueurs sont plus loin que {gc_tueren_autodoor_close}, le mod la referme, mais seulement les portes qu'il a ouvertes lui-même. Les portes sont ouvertes comme à la main, si bien que tout le monde voit le même état.\n\nEn cas de [[gc.tueren.danger|danger]], rien ne s'ouvre seul. Les portes à clé comme dans les cryptes, les portes qui ne peuvent pas être fermées et les portes dans la zone d'une balise appartenant à quelqu'un d'autre ne sont jamais utilisées. Avant une téléportation, une mort ou une déconnexion, le mod ferme ses portes ouvertes.",
+    "aliases": [
+      "portes automatiques"
+    ]
+  },
+  "gc.tueren.danger": {
+    "title": "Danger (portes)",
+    "short": "Un ennemi est alerté ou un raid se déroule près de vous : alors aucune porte ne s'ouvre seule.",
+    "body": "Il y a danger tant qu'une créature hostile située dans la [[gc.tueren.autodoor_enemy|distance d'ennemi]] est alertée ou irritée, ainsi que pendant un raid près de vous si **Suspendre pendant les raids** est activé. Dans ce cas, les [[gc.tueren.autodoor|portes automatiques]] n'ouvrent plus rien. Avec [[gc.tueren.autodoor_danger|Fermer en cas de danger]], les portes ouvertes par le mod se referment aussi dès que personne ne se tient dans l'embrasure."
+  },
+  "gc.tueren.autodoor_enemy": {
+    "title": "Distance d'ennemi",
+    "short": "Pas d'automatisme tant qu'un ennemi alerté se trouve dans ce rayon.",
+    "body": "Actuellement {gc_tueren_autodoor_enemy}. Seules comptent les créatures hostiles alertées ou irritées ; les animaux apprivoisés et ceux qui ne font que fuir, comme les cerfs et les lièvres, ne comptent jamais. 0 désactive la vérification des ennemis ; les raids comptent quand même si **Suspendre pendant les raids** est activé."
+  },
+  "gc.tueren.autodoor_danger": {
+    "title": "Fermer en cas de danger",
+    "short": "En cas de danger, les portes ouvertes par le mod se ferment dès que personne ne se tient dans l'embrasure.",
+    "body": "Celui qui se trouve à moins de 1,2 m de la porte se tient dans l'embrasure, et elle reste ouverte pour lui. Les portes que vous avez ouvertes à la main restent comme elles sont. Désactivé : en cas de [[gc.tueren.danger|danger]], plus rien ne s'ouvre, mais les portes ouvertes ne se ferment qu'une fois que tout le monde est plus loin que {gc_tueren_autodoor_close}."
+  }
+}

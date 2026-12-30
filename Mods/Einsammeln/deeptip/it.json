@@ -1,0 +1,16 @@
+{
+  "$locale": "it",
+  "gc.einsammeln": {
+    "title": "Raccogli nel veicolo (mod)",
+    "short": "Mette ciò che raccogli direttamente nel carretto che trascini o nella tua nave.",
+    "body": "La mod aggiunge la [[gc.einsammeln.cartcollect|raccolta nei veicoli]]: ciò che raccogli finisce in un carretto o in una nave vicini che trasportano già lo stesso materiale. Fa parte del pacchetto **GC Client** ([[gc.kern.stufe|livello]] 3 “Vanilla+”) e gira solo dal tuo lato; se un server consente solo un livello inferiore, lì è disattivata.\n\nRaggio di ricerca, navi, carretti solo mentre li trascini e un tasto per mettere in pausa si impostano nel [[gc.option|menu GC Option]]; l'intera mod può essere disattivata nella scheda [[gc.modswitch|Mod]]."
+  },
+  "gc.einsammeln.cartcollect": {
+    "title": "Raccogli nei veicoli",
+    "short": "Il materiale raccolto va in un carretto o in una nave vicini che contengono già lo stesso materiale.",
+    "body": "Quando raccogli qualcosa, con E o automaticamente, la mod cerca entro {gc_einsammeln_cartcollect_range} il veicolo più vicino con spazio libero che, di default, contiene già lo stesso materiale: legna con legna, pietra con pietra. Un messaggio indica quantità e veicolo.\n\nContano solo i veicoli che il tuo gioco sta gestendo in quel momento, come il carretto che trascini o la nave che governi. I contenitori aperti, quelli bloccati per l'automazione e i veicoli di altri giocatori con Guilds_Vehicle sono esclusi. Equipaggiamento, oggetti missione e oggetti con dati aggiuntivi vanno sempre nel tuo inventario.",
+    "aliases": [
+      "Raccolta nei veicoli"
+    ]
+  }
+}

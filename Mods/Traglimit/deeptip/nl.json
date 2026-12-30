@@ -1,0 +1,21 @@
+{
+  "$locale": "nl",
+  "gc.traglimit": {
+    "title": "Draaglimiet (mod)",
+    "short": "Neemt bij het oppakken en met Ctrl+klik in kisten maar zoveel als je nog kunt dragen.",
+    "body": "De mod voegt de [[gc.traglimit.carrylimit|draaglimiet]] toe: van een stapel neem je maar zoveel als je nog kunt dragen, de rest blijft liggen. Hij hoort bij het pakket **GC Client** ([[gc.kern.stufe|level]] 2 “Vanilla”) en draait alleen bij jou; staat een server alleen een lager level toe, dan is hij daar uit.\n\n[[gc.traglimit.carrylimit_mode|Wanneer hij van kracht is]], stel je in het [[gc.option|GC Option-menu]] in; de hele mod kun je uitschakelen op het tabblad [[gc.modswitch|Mods]]."
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "Draaglimiet",
+    "short": "Neemt van een stapel maar zoveel als je nog kunt dragen; de rest blijft liggen.",
+    "body": "Vanilla pakt met E altijd de hele stapel op, ook als je daarna [[valheim.status.encumbered|overbelast]] bent. Met de draaglimiet komt alleen het deel in je inventaris dat nog onder je [[valheim.stat.carryweight|draagcapaciteit]] past; een melding noemt de rest die blijft liggen.\n\nOp de grond werkt hij afhankelijk van de [[gc.traglimit.carrylimit_mode|modus]], standaard met Shift+E. In kisten neemt Ctrl+linkermuisklik, als je dat wilt, maar zoveel als je kunt dragen en blijft de rest in de kist. In de modi Schakelen en Altijd kan ook het automatisch oppakken, als je dat wilt, deelstapels nemen in plaats van te zware stapels te laten liggen.",
+    "aliases": [
+      "Draaglimiet"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "Wanneer actief",
+    "short": "Ingedrukt houden, Schakelen of Altijd: wanneer de draaglimiet bij het oppakken van kracht is.",
+    "body": "- **Ingedrukt houden** (standaard): alleen zolang de toets wordt ingedrukt, nu {gc_traglimit_carrylimit_key}; met Shift dus Shift+E.\n- **Schakelen:** de toets schakelt de [[gc.traglimit.carrylimit|draaglimiet]] in en uit, maar alleen bij een geopende inventaris, omdat Shift ook rennen is.\n- **Altijd:** bij elk oppakken wordt rekening gehouden met de draaglimiet.\n\nCtrl+linkermuisklik in kisten werkt in elke modus. Deelstapels bij het automatisch oppakken zijn er alleen in de modi Schakelen en Altijd, anders zou elke ren met Shift deelstapels oppakken."
+  }
+}

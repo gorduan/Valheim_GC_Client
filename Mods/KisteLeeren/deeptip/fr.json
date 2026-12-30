@@ -1,0 +1,13 @@
+{
+  "$locale": "fr",
+  "gc.kisteleeren": {
+    "title": "Vider un coffre",
+    "short": "Maj+E sur un coffre en retire tout sans l'ouvrir.",
+    "body": "Le mod ajoute [[gc.kisteleeren.quicktake|le vidage avec Maj+E]] : maintenez Maj et utilisez un conteneur pour le vider sans ouvrir sa fenêtre. Il fait partie du paquet **GC Client** ([[gc.kern.stufe|niveau]] 2 « Vanilla ») et ne fonctionne que de votre côté ; si un serveur n'autorise qu'un niveau inférieur, il y est désactivé.\n\nLa touche se règle dans le [[gc.option|menu GC Option]] ; le mod peut être entièrement désactivé dans l'onglet [[gc.modswitch|Mods]]."
+  },
+  "gc.kisteleeren.quicktake": {
+    "title": "Vider un coffre avec Maj+E",
+    "short": "Maintenez Maj et utilisez un coffre, une charrette ou un bateau : tout est pris sans l'ouvrir.",
+    "body": "Maintenez la touche (actuellement {gc_kisteleeren_quicktake_key}) et utilisez un conteneur avec E : au lieu de la fenêtre, le mod retire tout ce qui tient dans votre inventaire et indique combien d'objets il a pris. E seul ouvre comme d'habitude, maintenir E dépose les piles comme dans Vanilla, et si vous arrivez en sprintant, le coffre s'ouvre normalement.\n\nLes mêmes règles que pour l'ouverture s'appliquent, comme les wards et la confidentialité. Les objets verrouillés restent dans le coffre, et avec des coffres reliés, seul celui que vous regardez est vidé."
+  }
+}

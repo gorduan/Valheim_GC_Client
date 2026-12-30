@@ -1,0 +1,21 @@
+{
+  "$locale": "fi",
+  "gc.traglimit": {
+    "title": "Kantoraja (modi)",
+    "short": "Poimiessa ja Ctrl+napsautuksella arkuissa ottaa vain sen verran kuin vielä jaksat kantaa.",
+    "body": "Modi tuo [[gc.traglimit.carrylimit|kantorajan]]: pinosta otat vain sen verran kuin vielä jaksat kantaa, loput jäävät paikalleen. Se kuuluu **GC Client** -pakettiin ([[gc.kern.stufe|taso]] 2 ”Vanilja”) ja toimii vain sinulla; jos palvelin sallii vain alemman tason, se on siellä pois päältä.\n\n[[gc.traglimit.carrylimit_mode|Milloin se pätee]], asetat [[gc.option|GC Option -valikossa]]; koko modin voi kytkeä pois [[gc.modswitch|Modit]]-välilehdellä."
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "Kantoraja",
+    "short": "Ottaa pinosta vain sen verran kuin vielä jaksat kantaa; loput jäävät paikalleen.",
+    "body": "Vanilja poimii E:llä aina koko pinon, vaikka kantaisit sen jälkeen [[valheim.status.encumbered|liikaa tavaroita]]. Kantorajan kanssa reppuun päätyy vain se osa, joka vielä mahtuu [[valheim.stat.carryweight|kantokykysi]] alle; ilmoitus kertoo, kuinka paljon jää jäljelle.\n\nMaassa se pätee [[gc.traglimit.carrylimit_mode|tilan]] mukaan, oletuksena Shift+E:llä. Arkuissa Ctrl+vasen napsautus ottaa halutessasi vain sen verran kuin jaksat kantaa, loput jäävät arkkuun. Tiloissa Vaihda ja Aina myös automaattinen poiminta voi halutessasi ottaa osapinoja sen sijaan, että jättäisi liian painavat pinot paikalleen.",
+    "aliases": [
+      "Kantoraja"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "Milloin aktiivinen",
+    "short": "Pidä pohjassa, Vaihda tai Aina: milloin kantoraja pätee poimittaessa.",
+    "body": "- **Pidä pohjassa** (oletus): vain niin kauan kuin näppäintä painetaan, nyt {gc_traglimit_carrylimit_key}; Shiftillä siis Shift+E.\n- **Vaihda:** näppäin kytkee [[gc.traglimit.carrylimit|kantorajan]] päälle ja pois, mutta vain repun ollessa auki, koska Shift on myös juoksua.\n- **Aina:** jokainen poiminta noudattaa kantorajaa.\n\nCtrl+vasen napsautus arkuissa toimii jokaisessa tilassa. Osapinoja automaattisessa poiminnassa syntyy vain tiloissa Vaihda ja Aina, muuten jokainen Shift-juoksu poimisi osapinoja."
+  }
+}

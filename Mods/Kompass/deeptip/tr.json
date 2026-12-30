@@ -1,0 +1,40 @@
+{
+  "$locale": "tr",
+  "gc.kompass": {
+    "title": "Pusula (mod)",
+    "short": "Ekranın üstünde harita işaretçileri, diğer oyuncular ve altın rengi bir hedef gösteren pusula çubuğu.",
+    "body": "Mod, ekranın üstüne [[gc.kompass.compass|pusulayı]] ekler; [[gc.kompass.target|pusula hedefin]] ve diğer oyuncuların [[gc.kompass.pings|işaretleri]] ile birlikte. **GC Client** paketine ([[gc.kern.stufe|seviye]] 1 “Çok vanilla”) aittir, yalnızca görüntüyü değiştirir, yalnızca senin tarafında çalışır ve bu yüzden her sunucuda çalışır.\n\nBoyut, görüş alanı, menzil ve neyin gösterileceği [[gc.option|GC Option menüsünde]] ayarlanır; modun tamamı [[gc.modswitch|Modlar]] sekmesinden kapatılabilir.",
+    "see": [
+      "gc.kompass.compass_focus_key",
+      "gc.kompass.compass_offset"
+    ]
+  },
+  "gc.kompass.compass": {
+    "title": "Pusula",
+    "short": "Ekranın üstünde ana yönleri, harita işaretçilerini, diğer oyuncuları ve hedefini gösteren çubuk.",
+    "body": "Baktığın yönde çubuk ana yönleri ve haritandaki işaretçileri, ayrıca tüccarları ve harita simgesi olan diğer yerleri, bir de haritada görünür olan diğer oyuncuları gösterir. [[gc.kompass.target|Hedefin]] ve [[gc.kompass.pings|işaretler]] her zaman vurgulanır; diğer işaretçiler uzaklıkla küçülür, solar ve {gc_kompass_compass_range} ötesinde gizlenir.\n\nHarita filtresinde kapatılan şey burada da gizlenir ve işaretlenmiş işaretçiler yalnızca istersen görünür. Haritası olmayan dünyalarda yalnızca yönler kalır. Pusula HUD ile birlikte kaybolur ve büyük harita ya da büyük [[gc.dungeonkarte.dungeonmap|zindan haritası]] açıkken de kaybolur."
+  },
+  "gc.kompass.target": {
+    "title": "Pusula hedefi",
+    "short": "Haritada altın rengi olan ve pusulada her zaman vurgulanan bir harita işaretçisi.",
+    "body": "[[gc.kompass.compass_focus_key|Hedef tuşuna]] (şu an {gc_kompass_compass_focus_key}) basılı tut ve büyük haritada bir işaretçiye tıkla: o senin hedefin olur; haritada altın rengidir, [[gc.kompass.compass|pusulada]] ise menzilin ötesinde bile her zaman vurgulanır. Hedef arkanda kalırsa kenarda « veya » ile durur.\n\nTuşla hedefe ya da boş bir yere bir kez daha tıklamak onu kaldırır; tuş olmadan bir tık işaretçiyi her zamanki gibi işaretler (üstünü çizer). Hedef karakterde, her dünya için ayrı kaydedilir. Hedef olarak seçilen başka bir oyuncu adıyla bulunur ve çevrimdışı olduğu sürece bekler.",
+    "aliases": [
+      "Pusula hedefi"
+    ]
+  },
+  "gc.kompass.pings": {
+    "title": "İşaretler",
+    "short": "Oyuncuların haritada orta fare tuşuyla koyduğu işaretçiler; pusulada mavidir.",
+    "body": "Biri haritaya orta fare tuşuyla tıkladığında Valheim orada yaklaşık 5 saniye bir işaret gösterir. O süre boyunca [[gc.kompass.compass|pusula]] onu mavi ile vurgular; adıyla ve istersen uzaklığıyla. [[gc.kompass.target|Hedef]] gibi menzilden bağımsız olarak görünür."
+  },
+  "gc.kompass.compass_focus_key": {
+    "title": "Tuş: hedef seç",
+    "short": "Bu tuşa basılı tutup büyük haritada bir işaretçiye tıkla: o pusula hedefin olur.",
+    "body": "Şu an {gc_kompass_compass_focus_key}. Tuş basılıyken büyük haritada bir işaretçiye tıklamak onu [[gc.kompass.target|hedefin]] yapar; hedefe ya da boş bir yere tıklamak onu kaldırır. Tuş olmadan hedef seçilemez."
+  },
+  "gc.kompass.compass_offset": {
+    "title": "Üstten uzaklık",
+    "short": "Pusula çubuğunun ekranın üst kenarından ne kadar uzakta durduğu.",
+    "body": "Şu an {gc_kompass_compass_offset}. Üst ortadaki boss ve baskın çubukları [[gc.kompass.compass|pusulayı]] örtmek yerine kendiliğinden aşağı iter; bu uzaklığa yalnızca çubuk başka bir şeyi örtüyorsa ihtiyacın olur."
+  }
+}

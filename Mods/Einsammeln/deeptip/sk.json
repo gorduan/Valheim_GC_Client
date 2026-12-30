@@ -1,0 +1,16 @@
+{
+  "$locale": "sk",
+  "gc.einsammeln": {
+    "title": "Zbieranie do vozidla (mod)",
+    "short": "Vloží to, čo zdvihneš, rovno do vozíka, ktorý ťaháš, alebo do tvojej lode.",
+    "body": "Mod pridáva [[gc.einsammeln.cartcollect|zbieranie do vozidiel]]: to, čo zdvihneš, pristane v blízkom vozíku alebo lodi, ktoré už nesú ten istý materiál. Patrí do balíka **GC Client** ([[gc.kern.stufe|úroveň]] 3 „Vanilla+“) a beží len u teba; ak server povoľuje len nižšiu úroveň, je tam vypnutý.\n\nPolomer hľadania, lode, vozíky len pri ťahaní a kláves na pozastavenie nastavíš v [[gc.option|menu GC Option]]; celý mod sa dá vypnúť na karte [[gc.modswitch|Mods]]."
+  },
+  "gc.einsammeln.cartcollect": {
+    "title": "Zbieranie do vozidiel",
+    "short": "Zdvihnutý materiál ide do blízkeho vozíka alebo lode, v ktorých už leží ten istý materiál.",
+    "body": "Keď niečo zdvihneš, cez E alebo automaticky, mod hľadá v okruhu {gc_einsammeln_cartcollect_range} najbližšie vozidlo s voľným miestom, ktoré už predvolene obsahuje ten istý materiál: drevo k drevu, kameň ku kameňu. Správa uvedie množstvo a vozidlo.\n\nPrichádzajú do úvahy len vozidlá, ktoré tvoja hra práve spravuje, napríklad vozík, ktorý ťaháš, alebo loď, ktorú riadiš. Otvorené kontajnery, kontajnery zamknuté pre automatiku a cudzie vozidlá pod Guilds_Vehicle sa vynechávajú. Vybavenie, questové predmety a predmety s dodatočnými údajmi idú vždy do inventára.",
+    "aliases": [
+      "Zbieranie do vozidla"
+    ]
+  }
+}

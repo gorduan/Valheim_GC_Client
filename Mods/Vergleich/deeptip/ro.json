@@ -1,0 +1,29 @@
+{
+  "$locale": "ro",
+  "gc.vergleich": {
+    "title": "Comparare echipament (mod)",
+    "short": "Arată lângă tooltip ce porți și ce se schimbă dacă echipezi obiectul.",
+    "body": "Modul adaugă [[gc.vergleich.compare|compararea echipamentului]]: când arăți spre echipament, o casetă de lângă el arată ce porți și ce se schimbă dacă îl echipezi. Face parte din pachetul **GC Client** ([[gc.kern.stufe|nivel]] 1 „Foarte vanilla”), schimbă doar afișarea, funcționează doar la tine și de aceea merge pe orice server.\n\nÎn [[gc.option|meniul GC Option]] setezi mai ales [[gc.vergleich.compare_mode|când apare compararea]]; întregul mod poate fi oprit din fila [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.vergleich.values"
+    ]
+  },
+  "gc.vergleich.compare": {
+    "title": "Comparare echipament",
+    "short": "O casetă „Echipat” lângă tooltip: ce ar înlocui echiparea, câștigurile verzi, pierderile roșii.",
+    "body": "Când arăți spre o armă, un scut, o haină, o bijuterie sau muniție din inventar, dintr-un cufăr sau de la un negustor, lângă tooltip apare o casetă „Echipat” cu ce ar înlocui echiparea. Sus se află [[gc.vergleich.values|diferențele]], câștigurile verzi și pierderile roșii, iar sub ele, dacă dorești, tooltip-ul complet al obiectului înlocuit.\n\nÎntregul echipament dinainte și de după este comparat după regulile lui Valheim: o armă cu două mâini contează față de arma cu o singură mână și scutul împreună, iar armele în teacă contează ca echipate. Dacă obiectul nu înlocuiește nimic, nu apare nicio casetă. [[gc.vergleich.compare_mode|Când apare]] depinde de tine.",
+    "aliases": [
+      "Comparare echipament"
+    ]
+  },
+  "gc.vergleich.values": {
+    "title": "Statistici comparate",
+    "short": "Ce compară caseta „Echipat”: armură, daune, blocare, modificatori, greutate, seturi și efecte.",
+    "body": "Caseta enumeră doar valorile care se schimbă când echipezi obiectul:\n- [[valheim.combat.armor|armura]] și rezistența la fiecare [[valheim.damage.overview|tip de daune]]\n- daunele pe tip, și totalul când se schimbă mai multe; plus costurile de [[valheim.stat.stamina|energie]], [[valheim.stat.eitr|eitr]] și [[valheim.stat.health|viață]], [[valheim.combat.knockback|împingerea]] și [[valheim.combat.backstab|înjunghierea]]\n- [[valheim.combat.blockpower|armura de blocare]], [[valheim.combat.blockforce|forța de blocare]] și [[valheim.combat.parrybonus|bonusul de parare]]\n- [[valheim.item.movement|viteza de mișcare]] și alți modificatori de echipament, cum este consumul de energie, plus regenerarea de eitr\n- greutatea și [[valheim.item.durability|durabilitatea]]\n- [[valheim.item.seteffect|efectele de set]] și efectele câștigate sau pierdute\n\nTotul este calculat ca în joc. Cu EpicLoot contează și magia, iar propria comparație a lui EpicLoot (Ctrl stânga) este sărită cât timp caseta este afișată."
+  },
+  "gc.vergleich.compare_mode": {
+    "title": "Când se afișează",
+    "short": "Dacă compararea echipamentului apare mereu, doar cât ții apăsată o tastă sau este pornită și oprită cu o tastă.",
+    "body": "- **Mereu** (implicit): de fiecare dată când arăți spre un obiect potrivit.\n- **Ține apăsat:** doar cât ții apăsată tasta, acum {gc_vergleich_compare_key}.\n- **Comutare:** tasta pornește și oprește [[gc.vergleich.compare|compararea]], iar un mesaj îți spune starea ei.\n\nComutarea funcționează doar cât timp inventarul sau un negustor este deschis, fiindcă Shift înseamnă și alergare."
+  }
+}

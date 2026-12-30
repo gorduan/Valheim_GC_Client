@@ -1,0 +1,40 @@
+{
+  "$locale": "cs",
+  "gc.kompass": {
+    "title": "Kompas (mod)",
+    "short": "Lišta kompasu nahoře na obrazovce se značkami mapy, dalšími hráči a zlatým cílem.",
+    "body": "Mod přidává nahoře na obrazovce [[gc.kompass.compass|kompas]] s tvým [[gc.kompass.target|cílem kompasu]] a [[gc.kompass.pings|pingy]] ostatních hráčů. Patří do balíčku **GC Client** ([[gc.kern.stufe|úroveň]] 1 „Velmi vanilla“), mění jen zobrazení, běží jen u tebe a proto funguje na každém serveru.\n\nVelikost, zorné pole, dosah a to, co zobrazuje, se nastavují v [[gc.option|nabídce GC Option]]; celý mod lze vypnout na kartě [[gc.modswitch|Mody]].",
+    "see": [
+      "gc.kompass.compass_focus_key",
+      "gc.kompass.compass_offset"
+    ]
+  },
+  "gc.kompass.compass": {
+    "title": "Kompas",
+    "short": "Lišta nahoře na obrazovce se světovými stranami, značkami mapy, dalšími hráči a tvým cílem.",
+    "body": "Ve směru, kterým se díváš, lišta ukazuje světové strany a značky tvé mapy, také obchodníky a další místa se symbolem na mapě a ostatní hráče, kteří jsou vidět na mapě. Tvůj [[gc.kompass.target|cíl]] a [[gc.kompass.pings|pingy]] jsou v ní vždy zvýrazněné; ostatní značky se se vzdáleností zmenšují a blednou a za {gc_kompass_compass_range} se skrývají.\n\nCo je ve filtru mapy vypnuté, chybí i tady, odškrtnuté značky zobrazuje jen na přání. Ve světech bez mapy zůstanou jen světové strany. Kompas zmizí spolu s HUD a dokud je otevřená velká mapa nebo velká [[gc.dungeonkarte.dungeonmap|mapa kobek]]."
+  },
+  "gc.kompass.target": {
+    "title": "Cíl kompasu",
+    "short": "Značka na mapě, která je na mapě zlatá a na kompasu vždy zvýrazněná.",
+    "body": "Podrž [[gc.kompass.compass_focus_key|klávesu cíle]] (právě {gc_kompass_compass_focus_key}) a klikni na velké mapě na značku: stane se tvým cílem, zlatým na mapě a na [[gc.kompass.compass|kompasu]] vždy zvýrazněným, i mimo dosah. Pokud je cíl za tebou, je na okraji se « nebo ».\n\nDalší kliknutí s klávesou na cíl nebo na prázdné místo ho zruší; bez klávesy kliknutí značku jako obvykle odškrtne. Cíl se ukládá u postavy, zvlášť pro každý svět. Jiný hráč jako cíl se najde podle jména a čeká, dokud je offline.",
+    "aliases": [
+      "Cíl kompasu"
+    ]
+  },
+  "gc.kompass.pings": {
+    "title": "Pingy",
+    "short": "Značky, které hráči nastavují prostředním tlačítkem myši na mapě; na kompasu modré.",
+    "body": "Když někdo klikne na mapu prostředním tlačítkem myši, Valheim tam asi 5 sekund ukazuje ping. Po tu dobu ho [[gc.kompass.compass|kompas]] zvýrazní modře, s jeho jménem a na přání i se vzdáleností. Stejně jako [[gc.kompass.target|cíl]] se zobrazuje bez ohledu na dosah."
+  },
+  "gc.kompass.compass_focus_key": {
+    "title": "Klávesa: vybrat cíl",
+    "short": "Podrž tuto klávesu a klikni na velké mapě na značku: stane se cílem kompasu.",
+    "body": "Právě {gc_kompass_compass_focus_key}. S podrženou klávesou kliknutí na značku na velké mapě z ní udělá [[gc.kompass.target|cíl]], kliknutí na cíl nebo na prázdné místo ho zruší. Bez klávesy nelze cíl vybrat."
+  },
+  "gc.kompass.compass_offset": {
+    "title": "Vzdálenost od horního okraje",
+    "short": "Jak daleko je lišta kompasu od horního okraje obrazovky.",
+    "body": "Právě {gc_kompass_compass_offset}. Lišty bosse a nájezdu uprostřed nahoře posunou [[gc.kompass.compass|kompas]] samy dolů, místo aby ho zakryly; tuto vzdálenost potřebuješ jen tehdy, když lišta zakrývá něco jiného."
+  }
+}

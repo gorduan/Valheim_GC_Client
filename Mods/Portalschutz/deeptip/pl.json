@@ -1,0 +1,35 @@
+{
+  "$locale": "pl",
+  "gc.portalschutz": {
+    "title": "Ochrona portali",
+    "short": "Pyta, zanim zmieni się nazwę portalu, i zapamiętuje jego poprzednią nazwę.",
+    "body": "Mod dodaje [[gc.portalschutz.portalguard|ochronę nazw portali]]: potwierdzenie przed zmianą nazwy, brak zerwanych połączeń przez niezmienione nazwy oraz [[gc.portalschutz.previous|poprzednią nazwę]] do przywrócenia. Należy do pakietu **GC Client** ([[gc.kern.stufe|poziom]] 1 „Bardzo vanilla”), działa tylko po twojej stronie i sprawdza się na każdym serwerze.\n\nUstawiasz go w [[gc.option|menu GC Option]]; cały mod można wyłączyć w zakładce [[gc.modswitch|Mody]].",
+    "see": [
+      "gc.portalschutz.portalguard_confirm",
+      "gc.portalschutz.portalguard_key"
+    ]
+  },
+  "gc.portalschutz.portalguard": {
+    "title": "Ochrona nazw portali",
+    "short": "Potwierdzenie przed każdą zmianą nazwy portalu; potwierdzenie niezmienionej nazwy nie zrywa już połączenia.",
+    "body": "W Valheimie samo potwierdzenie okna zmiany nazwy z niezmienioną nazwą zrywa połączenie, a przypadkowe E i Enter nadpisuje nazwę. Z ochroną niezmienione potwierdzenie nie ma skutków, a przed każdą prawdziwą zmianą nazwy nazwanego portalu pojawia się [[gc.portalschutz.portalguard_confirm|potwierdzenie]]. Puste nazwy pozostają dozwolone jak w wersji vanilla, ponieważ portale bez nazwy również się łączą.\n\nPortal zapamiętuje swoją [[gc.portalschutz.previous|poprzednią nazwę]]; [[gc.portalschutz.portalguard_key|klawisz]] ją przywraca."
+  },
+  "gc.portalschutz.previous": {
+    "title": "Poprzednia nazwa",
+    "short": "Nazwa, którą portal nosił przed ostatnią zmianą; można ją przywrócić.",
+    "body": "Przy każdej zmianie nazwy portal zapamiętuje starą nazwę, a jego tekst po najechaniu ją pokazuje. Przytrzymaj [[gc.portalschutz.portalguard_key|klawisz]] (obecnie {gc_portalschutz_portalguard_key}) i użyj portalu: potwierdzenie zapyta, czy ma znowu nosić tę nazwę.\n\nZ Guilds_Vehicle Shift+E przy portalu otwiera jego menu gildii; starą nazwę przywracasz wtedy z listy nazw podczas zmiany nazwy.",
+    "aliases": [
+      "Poprzednia nazwa"
+    ]
+  },
+  "gc.portalschutz.portalguard_confirm": {
+    "title": "Pytaj przed zmianą nazwy",
+    "short": "Potwierdzenie „zmienić nazwę z X na Y?”, zanim nazwany portal dostanie nową nazwę.",
+    "body": "Potwierdzenie ostrzega, że portale ze starą nazwą stracą połączenie. Pojawia się tylko przy portalach, które mają już nazwę; kliknięcie na liście moda Nazwy portali nie pyta. Wył.: zmiana nazwy bez potwierdzenia, a niezmienione potwierdzenia nadal nie mają skutków."
+  },
+  "gc.portalschutz.portalguard_key": {
+    "title": "Klawisz: przywróć starą nazwę",
+    "short": "Przytrzymaj ten klawisz i użyj portalu: zostaniesz zapytany, czy ma znowu nosić poprzednią nazwę.",
+    "body": "Obecnie {gc_portalschutz_portalguard_key} (domyślnie Shift, czyli Shift+E). Samo E nadal otwiera okno zmiany nazwy. Jeśli portal nie ma [[gc.portalschutz.previous|poprzedniej nazwy]], informuje o tym komunikat; w cudzym kamieniu strażniczym obowiązuje jak zwykle jego blokada."
+  }
+}

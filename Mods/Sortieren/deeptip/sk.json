@@ -1,0 +1,21 @@
+{
+  "$locale": "sk",
+  "gc.sortieren": {
+    "title": "Triedenie (mod)",
+    "short": "Triedi inventár a otvorené truhly tlačidlom alebo klávesom.",
+    "body": "Mod pridáva tlačidlá na [[gc.sortieren.sort|triedenie]] do inventára a truhiel; zafixované predmety a rýchla lišta pritom zostanú stáť. Patrí do balíka **GC Client** ([[gc.kern.stufe|úroveň]] 2 „Vanilla“) a beží len u teba; ak server povoľuje len nižšiu úroveň, je tam vypnutý.\n\nPoradie, rýchlu lištu, stohy a klávesy nastavíš v [[gc.option|menu GC Option]]; celý mod sa dá vypnúť na karte [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.sortieren.sort_mode"
+    ]
+  },
+  "gc.sortieren.sort": {
+    "title": "Triedenie",
+    "short": "Tlačidlá „Triediť“ pre inventár a truhly; rýchla lišta a zafixované predmety zostanú na mieste.",
+    "body": "Tvoj inventár a každá otvorená truhla dostanú tlačidlo „Triediť“ a na želanie aj kláves pre každé. [[gc.sortieren.sort_mode|Poradie]] sa dá zvoliť; ak je to zapnuté, nezaplnené stohy rovnakých predmetov sa zlúčia do plných stohov.\n\nZafixované predmety si držia miesto a v inventári na želanie aj rýchla lišta (horný riadok). Predmety s dodatočnými údajmi, ako mágia EpicLoot, sa nikdy nezlučujú. Ak výsledok presne nevychádza, všetko zostane, ako bolo."
+  },
+  "gc.sortieren.sort_mode": {
+    "title": "Triediť podľa",
+    "short": "Poradie pri triedení: kategória, meno, váha alebo hodnota.",
+    "body": "- **Kategória** (predvolené): zbrane, štíty, náradie a pochodne, potom zbroj, šperky, strelivo, spotrebné veci, ryby, materiál, trofeje a všetko ostatné; v rámci kategórie podľa mena a kvality.\n- **Meno:** abecedne vo tvojom jazyku, vyššia kvalita prvá.\n- **Váha:** najťažšie stohy prvé (váha krát počet).\n- **Hodnota:** najcennejšie stohy prvé (hodnota krát počet).\n\nStohy s rovnakou váhou alebo hodnotou sú zoradené podľa mena."
+  }
+}

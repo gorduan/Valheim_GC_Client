@@ -1,0 +1,35 @@
+{
+  "$locale": "tr",
+  "gc.tueren": {
+    "title": "Otomatik kapılar (mod)",
+    "short": "Kapılar önünde açılır, arkanda kapanır; tehlikede hiçbiri kendiliğinden açılmaz.",
+    "body": "Mod, [[gc.tueren.autodoor|otomatik kapıları]] ekler: kapılar geldiğinde açılır ve arkandan kapanır, [[gc.tueren.danger|tehlike]] dışında. **GC Client** paketine ([[gc.kern.stufe|seviye]] 3 “Vanilla+”) aittir ve yalnızca senin tarafında çalışır; bir sunucu yalnızca daha düşük bir seviyeye izin veriyorsa orada kapalıdır.\n\nMesafeler, tehlikedeki kurallar ve duraklatma için bir tuş [[gc.option|GC Option menüsünde]] ayarlanır; modun tamamı [[gc.modswitch|Modlar]] sekmesinden kapatılabilir.",
+    "see": [
+      "gc.tueren.autodoor_enemy",
+      "gc.tueren.autodoor_danger"
+    ]
+  },
+  "gc.tueren.autodoor": {
+    "title": "Otomatik kapılar",
+    "short": "Kapılar yaklaştığında açılır ve arkandan kapanır, tehlike dışında.",
+    "body": "Bir kapıya {gc_tueren_autodoor_open} mesafesinden daha çok yaklaştığında açılır; tüm oyuncular {gc_tueren_autodoor_close} mesafesinden daha uzağa gidince mod onu yeniden kapatır, ama yalnızca kendi açtığı kapıları. Kapılar elle açılmış gibi açılır, böylece herkes aynı durumu görür.\n\n[[gc.tueren.danger|Tehlikede]] hiçbir şey kendiliğinden açılmaz. Mezarlardaki gibi anahtarlı kapılar, kapatılamayan kapılar ve başkasının nazarlığındaki kapılar asla kullanılmaz. Işınlanmadan, ölmeden ve çıkış yapmadan önce mod açık kapılarını kapatır.",
+    "aliases": [
+      "Otomatik kapılar"
+    ]
+  },
+  "gc.tueren.danger": {
+    "title": "Tehlike (kapılar)",
+    "short": "Yakınında bir düşman alarmda ya da bir baskın sürüyor: o zaman hiçbir kapı kendiliğinden açılmaz.",
+    "body": "[[gc.tueren.autodoor_enemy|Düşman mesafesi]] içindeki düşman bir yaratık alarmdaysa ya da kışkırtılmışsa ve **Baskınlarda duraklat** açıkken yakınında bir baskın sürerken tehlike vardır. O zaman [[gc.tueren.autodoor|otomatik kapılar]] hiçbir şey açmaz. [[gc.tueren.autodoor_danger|Tehlikede kapat]] ile modun açtığı kapılar da kapı aralığında kimse durmadığı anda kapanır."
+  },
+  "gc.tueren.autodoor_enemy": {
+    "title": "Düşman mesafesi",
+    "short": "Bu menzil içinde alarmdaki bir düşman varken otomasyon yok.",
+    "body": "Şu an {gc_tueren_autodoor_enemy}. Yalnızca alarmdaki ya da kışkırtılmış düşman yaratıklar sayılır; evcil hayvanlar ve yalnızca kaçan hayvanlar, geyik ve yabantavşanı gibi, asla sayılmaz. 0 düşman kontrolünü kapatır; **Baskınlarda duraklat** açıksa baskınlar yine de sayılır."
+  },
+  "gc.tueren.autodoor_danger": {
+    "title": "Tehlikede kapat",
+    "short": "Tehlikede, modun açtığı kapılar kapı aralığında kimse durmadığı anda kapanır.",
+    "body": "Kapıya 1,2 m'den yakın olan kapı aralığında durur ve onun için açık kalır. Elle açtığın kapılar olduğu gibi kalır. Kapalı: [[gc.tueren.danger|tehlikede]] artık hiçbir şey açılmaz, ama açık kapılar yalnızca herkes {gc_tueren_autodoor_close} mesafesinden uzağa gidince kapanır."
+  }
+}

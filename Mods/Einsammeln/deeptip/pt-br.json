@@ -1,0 +1,16 @@
+{
+  "$locale": "pt-br",
+  "gc.einsammeln": {
+    "title": "Coletar no veículo (mod)",
+    "short": "Coloca o que você pega direto no carrinho que você puxa ou no seu barco.",
+    "body": "O mod traz a [[gc.einsammeln.cartcollect|coleta em veículos]]: o que você pega vai para um carrinho ou barco próximo que já carrega o mesmo material. Ele faz parte do pacote **GC Client** ([[gc.kern.stufe|nível]] 3 “Vanilla+”) e roda só do seu lado; se um servidor permite apenas um nível mais baixo, ele fica desligado lá.\n\nO raio de busca, os barcos, os carrinhos só ao puxar e uma tecla para pausar são definidos no [[gc.option|menu GC Option]]; o mod inteiro pode ser desligado na aba [[gc.modswitch|Mods]]."
+  },
+  "gc.einsammeln.cartcollect": {
+    "title": "Coletar em veículos",
+    "short": "O material pego vai para um carrinho ou barco próximo que já contém o mesmo material.",
+    "body": "Quando você pega algo, com E ou automaticamente, o mod procura, num raio de {gc_einsammeln_cartcollect_range}, o veículo mais próximo com espaço livre que, por padrão, já contém o mesmo material: madeira com madeira, pedra com pedra. Uma mensagem indica a quantidade e o veículo.\n\nSó contam os veículos que o seu jogo está gerenciando no momento, como o carrinho que você puxa ou o barco que você pilota. Contêineres abertos, contêineres bloqueados para automação e veículos de outros jogadores com o Guilds_Vehicle ficam de fora. Equipamentos, itens de missão e itens com dados extras sempre vão para o seu inventário.",
+    "aliases": [
+      "Coleta em veículos"
+    ]
+  }
+}

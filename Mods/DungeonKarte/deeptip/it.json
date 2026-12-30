@@ -1,0 +1,16 @@
+{
+  "$locale": "it",
+  "gc.dungeonkarte": {
+    "title": "Mappa del dungeon (mod)",
+    "short": "Una mappa per i dungeon, piccola nell'angolo e grande con il tasto mappa.",
+    "body": "La mod aggiunge la [[gc.dungeonkarte.dungeonmap|mappa del dungeon]], che disegna ogni stanza in cui entri nei dungeon; finché la sua mappa grande è aperta, la [[gc.kompass.compass|bussola]] si nasconde. Fa parte del pacchetto **GC Client** ([[gc.kern.stufe|livello]] 3 “Vanilla+”) e gira solo dal tuo lato; se un server consente solo un livello inferiore, lì è disattivata.\n\nDimensione e scala della mappa piccola si impostano nel [[gc.option|menu GC Option]]; l'intera mod può essere disattivata nella scheda [[gc.modswitch|Mod]]."
+  },
+  "gc.dungeonkarte.dungeonmap": {
+    "title": "Mappa del dungeon",
+    "short": "Nei dungeon una mappa disegna ogni stanza in cui entri; il tasto mappa la mostra in grande.",
+    "body": "Nelle camere funerarie, nelle cripte, nelle grotte e nelle miniere ogni stanza conta come esplorata non appena vi entri e compare sulla mappa con i suoi passaggi; gli altri piani sono sbiaditi. La mappa piccola si trova in alto a destra, di dimensione {gc_dungeonkarte_dungeonmap_size} con {gc_dungeonkarte_dungeonmap_zoom} pixel per metro; il tasto mappa (M) la mostra in grande, Esc la chiude.\n\nLe stanze esplorate vengono salvate sul personaggio, per mondo e dungeon. Se vuoi, la mod nasconde nei dungeon la minimappa normale, che mostrerebbe soltanto il mondo in superficie. Nei mondi senza mappa non c'è nemmeno la mappa del dungeon.",
+    "aliases": [
+      "Mappa del dungeon"
+    ]
+  }
+}

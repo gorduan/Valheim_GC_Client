@@ -1,0 +1,35 @@
+{
+  "$locale": "ja",
+  "gc.portalschutz": {
+    "title": "ポータル保護",
+    "short": "ポータルの名前を変更する前に確認し、前の名前を覚えておきます。",
+    "body": "このModは[[gc.portalschutz.portalguard|ポータル名の保護]]を追加します。名前変更前の確認、変更のない名前による接続切断の防止、そして元に戻せる[[gc.portalschutz.previous|前の名前]]の記憶です。**GC Client**パッケージ（[[gc.kern.stufe|レベル]]1「ほぼバニラ」）に含まれ、自分の側でのみ動作し、どのサーバーでも使えます。\n\n設定は[[gc.option|GC Optionメニュー]]で行います。Mod全体は[[gc.modswitch|Mod]]タブでオフにできます。",
+    "see": [
+      "gc.portalschutz.portalguard_confirm",
+      "gc.portalschutz.portalguard_key"
+    ]
+  },
+  "gc.portalschutz.portalguard": {
+    "title": "ポータル名の保護",
+    "short": "ポータルの名前を変更するたびに確認を表示します。変更のない名前を確定しても、接続は切れなくなります。",
+    "body": "Valheimでは、名前を変えずに名前変更ダイアログを確定しただけでも接続が切れてしまい、うっかりEとEnterを押すと名前が上書きされます。この保護があると、変更のない確定は何も起こらず、名前のあるポータルの名前を実際に変更する前には必ず[[gc.portalschutz.portalguard_confirm|確認]]が表示されます。名前が空でもバニラと同様に許可されます。名前のないポータル同士も接続されるためです。\n\nポータルは[[gc.portalschutz.previous|前の名前]]を記憶しており、[[gc.portalschutz.portalguard_key|キー]]で元に戻せます。"
+  },
+  "gc.portalschutz.previous": {
+    "title": "前の名前",
+    "short": "ポータルが最後に名前変更される前に持っていた名前。元に戻せます。",
+    "body": "名前を変更するたびに、ポータルは古い名前を記憶し、ホバーテキストに表示します。[[gc.portalschutz.portalguard_key|キー]]（現在は{gc_portalschutz_portalguard_key}）を押しながらポータルを使うと、もう一度その名前に戻すかどうかの確認が表示されます。\n\nGuilds_Vehicleがある場合、ポータルでShift+Eを押すとそのギルドメニューが開きます。その場合、古い名前は、名前変更時の名前リストから元に戻します。",
+    "aliases": [
+      "前の名前"
+    ]
+  },
+  "gc.portalschutz.portalguard_confirm": {
+    "title": "名前変更前に確認する",
+    "short": "名前のあるポータルに新しい名前を付ける前に、「XからYに名前を変更しますか？」と確認します。",
+    "body": "確認では、古い名前を持つポータルが接続を失うことが警告されます。表示されるのは、すでに名前のあるポータルだけで、ポータル名Modのリストをクリックした場合は確認されません。オフの場合は確認なしで名前が変更されますが、変更のない確定は引き続き何も起こりません。"
+  },
+  "gc.portalschutz.portalguard_key": {
+    "title": "キー：古い名前に戻す",
+    "short": "このキーを押しながらポータルを使うと、前の名前に戻すかどうか確認されます。",
+    "body": "現在は{gc_portalschutz_portalguard_key}です（初期値はShiftなので、Shift+E）。Eだけなら、これまでどおり名前変更ダイアログが開きます。ポータルに[[gc.portalschutz.previous|前の名前]]がない場合は、メッセージでその旨が表示されます。他のプレイヤーの守護石の範囲内では、これまでどおりそのロックが適用されます。"
+  }
+}

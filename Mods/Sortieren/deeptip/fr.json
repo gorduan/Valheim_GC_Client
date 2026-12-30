@@ -1,0 +1,21 @@
+{
+  "$locale": "fr",
+  "gc.sortieren": {
+    "title": "Tri",
+    "short": "Trie votre inventaire et les coffres ouverts avec un bouton ou une touche.",
+    "body": "Le mod ajoute des boutons de [[gc.sortieren.sort|tri]] à l'inventaire et aux coffres ; les objets verrouillés et la barre de raccourcis ne bougent pas. Il fait partie du paquet **GC Client** ([[gc.kern.stufe|niveau]] 2 « Vanilla ») et ne fonctionne que de votre côté ; si un serveur n'autorise qu'un niveau inférieur, il y est désactivé.\n\nL'ordre, la barre de raccourcis, les piles et les touches se règlent dans le [[gc.option|menu GC Option]] ; le mod peut être entièrement désactivé dans l'onglet [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.sortieren.sort_mode"
+    ]
+  },
+  "gc.sortieren.sort": {
+    "title": "Trier",
+    "short": "Boutons « Trier » pour l'inventaire et les coffres ; barre de raccourcis et objets verrouillés ne bougent pas.",
+    "body": "Votre inventaire et chaque coffre ouvert reçoivent un bouton « Trier », et si vous le souhaitez, une touche pour chacun. L'[[gc.sortieren.sort_mode|ordre]] est réglable ; si l'option est activée, les piles incomplètes d'objets identiques sont regroupées en piles pleines.\n\nLes objets verrouillés gardent leur emplacement, et dans l'inventaire la barre de raccourcis (rangée du haut) aussi, si vous le souhaitez. Les objets dotés de données supplémentaires, comme la magie d'EpicLoot, ne sont jamais fusionnés. Si le résultat ne tombe pas juste, tout reste comme avant."
+  },
+  "gc.sortieren.sort_mode": {
+    "title": "Trier par",
+    "short": "Ordre du tri : catégorie, nom, poids ou valeur.",
+    "body": "- **Catégorie** (par défaut) : armes, boucliers, outils et torches, puis armures, bijoux, munitions, consommables, poissons, matériaux, trophées et tout le reste ; au sein d'une catégorie, par nom et par qualité.\n- **Nom :** ordre alphabétique dans votre langue, qualité supérieure d'abord.\n- **Poids :** les piles les plus lourdes d'abord (poids multiplié par la quantité).\n- **Valeur :** les piles les plus précieuses d'abord (valeur multipliée par la quantité).\n\nLes piles de même poids ou de même valeur sont classées par nom."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$locale": "pt",
+  "gc.traglimit": {
+    "title": "Limite de carga (mod)",
+    "short": "Ao apanhar e com Ctrl+clique em baús, leva apenas o que ainda consegues carregar.",
+    "body": "A mod acrescenta o [[gc.traglimit.carrylimit|limite de carga]]: de uma pilha levas apenas o que ainda consegues carregar, e o resto fica onde está. Pertence ao pacote **GC Client** ([[gc.kern.stufe|nível]] 2 “Vanilla”) e funciona apenas do teu lado; se um servidor permitir apenas um nível inferior, fica desativada lá.\n\n[[gc.traglimit.carrylimit_mode|Quando se aplica]] é definido no [[gc.option|menu GC Option]]; a mod inteira pode ser desativada no separador [[gc.modswitch|Mods]]."
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "Limite de carga",
+    "short": "Leva de uma pilha apenas o que ainda consegues carregar; o resto fica onde está.",
+    "body": "O vanilla apanha sempre a pilha inteira com E, mesmo que depois fiques [[valheim.status.encumbered|sobrecarregado]]. Com o limite de carga, só a parte que ainda cabe na tua [[valheim.stat.carryweight|capacidade de carga]] vai para o inventário; uma mensagem indica o resto que fica para trás.\n\nNo chão aplica-se consoante o [[gc.traglimit.carrylimit_mode|modo]], por predefinição com Shift+E. Em baús, Ctrl+clique esquerdo leva, se estiver ativado, apenas o que consegues carregar e deixa o resto no baú. Nos modos Alternar e Sempre, o apanhar automático também pode levar pilhas parciais, em vez de deixar pilhas demasiado pesadas.",
+    "aliases": [
+      "Limite de carga"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "Quando ativo",
+    "short": "Manter, Alternar ou Sempre: quando o limite de carga se aplica ao apanhar.",
+    "body": "- **Manter** (predefinição): só enquanto a tecla está premida, atualmente {gc_traglimit_carrylimit_key}; com Shift, portanto Shift+E.\n- **Alternar:** a tecla liga e desliga o [[gc.traglimit.carrylimit|limite de carga]], mas apenas com o inventário aberto, porque Shift é também correr.\n- **Sempre:** cada vez que apanhas, o limite de carga é respeitado.\n\nCtrl+clique esquerdo em baús funciona em todos os modos. As pilhas parciais do apanhar automático só existem nos modos Alternar e Sempre, caso contrário cada corrida com Shift apanharia pilhas parciais."
+  }
+}

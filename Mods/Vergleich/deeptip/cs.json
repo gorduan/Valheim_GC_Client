@@ -1,0 +1,29 @@
+{
+  "$locale": "cs",
+  "gc.vergleich": {
+    "title": "Porovnání výbavy (mod)",
+    "short": "Vedle popisu ukáže, co máš na sobě a co se změní, když předmět vybavíš.",
+    "body": "Mod přidává [[gc.vergleich.compare|porovnání výbavy]]: když ukážeš na výbavu, vedle se zobrazí, co nosíš a co se změní, když ji vybavíš. Patří do balíčku **GC Client** ([[gc.kern.stufe|úroveň]] 1 „Velmi vanilla“), mění jen zobrazení, běží jen u tebe a proto funguje na každém serveru.\n\nV [[gc.option|nabídce GC Option]] nastavuješ hlavně to, [[gc.vergleich.compare_mode|kdy se porovnání objeví]]; celý mod lze vypnout na kartě [[gc.modswitch|Mody]].",
+    "see": [
+      "gc.vergleich.values"
+    ]
+  },
+  "gc.vergleich.compare": {
+    "title": "Porovnání výbavy",
+    "short": "Pole „Vybaveno“ vedle popisu: co by vybavení nahradilo, zisk zeleně, ztráta červeně.",
+    "body": "Když v inventáři, v truhle nebo u obchodníka ukážeš na zbraň, štít, oblečení, šperk nebo munici, vedle popisu se objeví pole „Vybaveno“ s tím, co by vybavení nahradilo. Nahoře jsou [[gc.vergleich.values|rozdíly]], zisk zeleně a ztráta červeně, pod nimi na přání úplný popis nahrazeného předmětu.\n\nPorovnává se celá výbava před a po podle pravidel Valheimu: obouruční zbraň se počítá proti jednoruční zbrani a štítu dohromady a schované zbraně se počítají jako vybavené. Pokud předmět nic nenahrazuje, pole se nezobrazí. [[gc.vergleich.compare_mode|Kdy se objeví]], si nastavuješ sám.",
+    "aliases": [
+      "Porovnání výbavy"
+    ]
+  },
+  "gc.vergleich.values": {
+    "title": "Porovnávané hodnoty",
+    "short": "Co pole „Vybaveno“ porovnává: zbroj, poškození, blokování, modifikátory, váhu, sady a efekty.",
+    "body": "Pole uvádí jen hodnoty, které se po vybavení změní:\n- [[valheim.combat.armor|zbroj]] a odolnost vůči každému [[valheim.damage.overview|druhu poškození]]\n- poškození podle druhu, při změně více druhů také součet; dále náklady na [[valheim.stat.stamina|výdrž]], [[valheim.stat.eitr|Éitr]] a [[valheim.stat.health|život]], [[valheim.combat.knockback|odhození]] a [[valheim.combat.backstab|ránu do zad]]\n- [[valheim.combat.blockpower|blokovací zbroj]], [[valheim.combat.blockforce|blokovací sílu]] a [[valheim.combat.parrybonus|bonus parýrování]]\n- [[valheim.item.movement|rychlost pohybu]] a další modifikátory výbavy, například spotřebu výdrže, a regeneraci Éitru\n- váhu a [[valheim.item.durability|výdrž]]\n- [[valheim.item.seteffect|bonusy sady]] a efekty, které přibydou nebo odpadnou\n\nPočítá se jako ve hře. S EpicLoot se počítá i magie a vlastní porovnání EpicLoot (levý Ctrl) se přeskakuje, dokud je pole vidět."
+  },
+  "gc.vergleich.compare_mode": {
+    "title": "Kdy zobrazit",
+    "short": "Zda se porovnání výbavy zobrazuje vždy, jen při držené klávese, nebo se klávesou zapíná a vypíná.",
+    "body": "- **Vždy** (výchozí): při každém ukázání na vhodný předmět.\n- **Držet:** jen dokud držíš klávesu, právě {gc_vergleich_compare_key}.\n- **Přepínat:** klávesa [[gc.vergleich.compare|porovnání]] zapíná a vypíná a zpráva oznámí, v jakém je stavu.\n\nPřepínat lze jen při otevřeném inventáři nebo obchodníkovi, protože Shift je jinak také sprint."
+  }
+}

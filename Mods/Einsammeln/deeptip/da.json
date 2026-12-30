@@ -1,0 +1,16 @@
+{
+  "$locale": "da",
+  "gc.einsammeln": {
+    "title": "Indsaml i køretøj (mod)",
+    "short": "Lægger det, du samler op, direkte i den vogn, du trækker, eller dit skib.",
+    "body": "Modden tilføjer [[gc.einsammeln.cartcollect|indsamling i køretøjer]]: Det, du samler op, havner i en nærliggende vogn eller et skib, som allerede har lastet det samme materiale. Den hører til pakken **GC Client** ([[gc.kern.stufe|niveau]] 3 “Vanilla+”) og kører kun hos dig; hvis en server kun tillader et lavere niveau, er den slået fra dér.\n\nSøgeradius, skibe, vogne kun under trækning og en tast til pause indstiller du i [[gc.option|GC Option-menuen]]; hele modden kan slås fra under fanen [[gc.modswitch|Mods]]."
+  },
+  "gc.einsammeln.cartcollect": {
+    "title": "Indsaml i køretøjer",
+    "short": "Opsamlet materiale havner i en nærliggende vogn eller et skib, der allerede indeholder det samme.",
+    "body": "Når du samler noget op, med E eller automatisk, søger modden inden for {gc_einsammeln_cartcollect_range} efter det nærmeste køretøj med ledig plads, som som standard allerede indeholder det samme materiale: træ til træ, sten til sten. En besked nævner mængden og køretøjet.\n\nKun køretøjer, som dit spil lige nu håndterer, kommer i betragtning, f.eks. den vogn, du trækker, eller det skib, du styrer. Åbne beholdere, beholdere der er låst for automatik, og andre spilleres køretøjer under Guilds_Vehicle er udeladt. Udstyr, quest-genstande og genstande med ekstra data havner altid i din oppakning.",
+    "aliases": [
+      "Køretøjsindsamling"
+    ]
+  }
+}

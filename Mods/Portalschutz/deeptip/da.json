@@ -1,0 +1,35 @@
+{
+  "$locale": "da",
+  "gc.portalschutz": {
+    "title": "Portalbeskyttelse",
+    "short": "Spørger, før en portal omdøbes, og husker dens tidligere navn.",
+    "body": "Modden tilføjer [[gc.portalschutz.portalguard|portalnavnebeskyttelsen]]: en bekræftelse før omdøbning, ingen afbrudte forbindelser på grund af uændrede navne og et [[gc.portalschutz.previous|tidligere navn]], der kan gendannes. Den hører til pakken **GC Client** ([[gc.kern.stufe|niveau]] 1 “Meget vanilla”), kører kun hos dig og virker på hver server.\n\nIndstil den i [[gc.option|GC Option-menuen]]; hele modden kan slås fra under fanen [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.portalschutz.portalguard_confirm",
+      "gc.portalschutz.portalguard_key"
+    ]
+  },
+  "gc.portalschutz.portalguard": {
+    "title": "Portalnavnebeskyttelse",
+    "short": "Bekræftelse før hver omdøbning af en portal; at bekræfte et uændret navn afbryder ikke længere en forbindelse.",
+    "body": "I Valheim afbryder det forbindelsen blot at bekræfte omdøbningsdialogen med et uændret navn, og et uheldigt tryk på E og Enter overskriver navnet. Med beskyttelsen gør en uændret bekræftelse ingenting, og en [[gc.portalschutz.portalguard_confirm|bekræftelse]] vises før hver egentlig omdøbning af en navngiven portal. Tomme navne forbliver tilladt som i vanilla, da portaler uden navn også forbinder.\n\nPortalen husker sit [[gc.portalschutz.previous|tidligere navn]]; [[gc.portalschutz.portalguard_key|tasten]] bringer det tilbage."
+  },
+  "gc.portalschutz.previous": {
+    "title": "Tidligere navn",
+    "short": "Det navn, en portal havde før sin seneste omdøbning; det kan gendannes.",
+    "body": "Ved hver omdøbning husker portalen sit gamle navn, og den viser det, når du ser på den. Hold [[gc.portalschutz.portalguard_key|tasten]] nede (lige nu {gc_portalschutz_portalguard_key}) og brug portalen: En bekræftelse spørger, om den skal have det navn igen.\n\nMed Guilds_Vehicle åbner Shift+E ved portalen dens guild-menu; så gendanner du det gamle navn fra navnelisten under omdøbningen.",
+    "aliases": [
+      "Tidligere navn"
+    ]
+  },
+  "gc.portalschutz.portalguard_confirm": {
+    "title": "Spørg før omdøbning",
+    "short": "Bekræftelsen “omdøb fra X til Y?” før en navngiven portal får et nyt navn.",
+    "body": "Bekræftelsen advarer om, at portaler med det gamle navn mister deres forbindelse. Den vises kun for portaler, der allerede har et navn; et klik i listen i modden Portalnavne spørger ikke. Fra: omdøbning uden bekræftelse, mens uændrede bekræftelser stadig ikke gør noget."
+  },
+  "gc.portalschutz.portalguard_key": {
+    "title": "Tast: gendan det gamle navn",
+    "short": "Hold denne tast nede og brug portalen: Du bliver spurgt, om den skal have sit tidligere navn igen.",
+    "body": "Lige nu {gc_portalschutz_portalguard_key} (standard Shift, altså Shift+E). E alene åbner stadig omdøbningsdialogen. Har portalen intet [[gc.portalschutz.previous|tidligere navn]], siger en besked det; i en andens vagtfigur gælder dens lås som sædvanlig."
+  }
+}

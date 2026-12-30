@@ -1,0 +1,35 @@
+{
+  "$locale": "ro",
+  "gc.tueren": {
+    "title": "Uși automate (mod)",
+    "short": "Ușile se deschid în fața ta și se închid în urma ta; în caz de pericol nimic nu se deschide singur.",
+    "body": "Modul adaugă [[gc.tueren.autodoor|uși automate]]: ușile se deschid când vii și se închid în urma ta, cu excepția [[gc.tueren.danger|pericolului]]. Face parte din pachetul **GC Client** ([[gc.kern.stufe|nivel]] 3 „Vanilla+”) și funcționează doar la tine; dacă un server permite doar un nivel mai mic, acolo este oprit.\n\nDistanțele, regulile în caz de pericol și o tastă pentru pauză se setează în [[gc.option|meniul GC Option]]; întregul mod poate fi oprit din fila [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.tueren.autodoor_enemy",
+      "gc.tueren.autodoor_danger"
+    ]
+  },
+  "gc.tueren.autodoor": {
+    "title": "Uși automate",
+    "short": "Ușile se deschid când te apropii și se închid în urma ta, cu excepția cazului de pericol.",
+    "body": "Când te apropii de o ușă la mai puțin de {gc_tueren_autodoor_open}, ea se deschide; după ce toți jucătorii sunt mai departe de {gc_tueren_autodoor_close}, modul o închide din nou, dar numai ușile pe care le-a deschis chiar el. Ușile sunt deschise ca și cum le-ai deschide cu mâna, așa că toți văd aceeași stare.\n\nÎn [[gc.tueren.danger|pericol]] nimic nu se deschide singur. Ușile cu cheie, cum sunt cele din cripte, ușile care nu pot fi închise și ușile din zona unei bariere a altcuiva nu sunt folosite niciodată. Înainte de teleportare, de moarte și de deconectare, modul își închide ușile deschise.",
+    "aliases": [
+      "Uși automate"
+    ]
+  },
+  "gc.tueren.danger": {
+    "title": "Pericol (uși)",
+    "short": "Un dușman este alertat sau un raid se desfășoară lângă tine: atunci nicio ușă nu se deschide singură.",
+    "body": "Există pericol cât timp o creatură ostilă aflată în [[gc.tueren.autodoor_enemy|distanța dușmanului]] este alertată sau provocată, precum și în timpul unui raid lângă tine, dacă **Pauză în timpul raidurilor** este pornit. Atunci [[gc.tueren.autodoor|ușile automate]] nu deschid nimic. Cu [[gc.tueren.autodoor_danger|Închide în caz de pericol]], ușile deschise de mod se închid și ele de îndată ce nimeni nu mai stă în deschizătură."
+  },
+  "gc.tueren.autodoor_enemy": {
+    "title": "Distanța dușmanului",
+    "short": "Nicio automatizare cât timp un dușman alertat se află în această rază.",
+    "body": "Acum {gc_tueren_autodoor_enemy}. Contează doar creaturile ostile care sunt alertate sau provocate; animalele îmblânzite și animalele care doar fug, cum sunt cerbii și iepurii, nu contează niciodată. 0 oprește verificarea dușmanilor; raidurile contează în continuare dacă **Pauză în timpul raidurilor** este pornit."
+  },
+  "gc.tueren.autodoor_danger": {
+    "title": "Închide în caz de pericol",
+    "short": "În caz de pericol, ușile deschise de mod se închid de îndată ce nimeni nu mai stă în deschizătură.",
+    "body": "Cine este la mai puțin de 1,2 m de ușă stă în deschizătură, iar pentru el ea rămâne deschisă. Ușile pe care le-ai deschis cu mâna rămân cum sunt. Oprit: în [[gc.tueren.danger|pericol]] nimic nu se mai deschide, dar ușile deschise se închid abia după ce toți sunt mai departe de {gc_tueren_autodoor_close}."
+  }
+}

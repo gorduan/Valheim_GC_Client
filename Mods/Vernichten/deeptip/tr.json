@@ -1,0 +1,13 @@
+{
+  "$locale": "tr",
+  "gc.vernichten": {
+    "title": "Çöp",
+    "short": "Eşyaları envanterdeki bir düğmeyle veya bir tuşla, onay sorulduktan sonra yok eder.",
+    "body": "Mod, envantere eşyaları [[gc.vernichten.trash|yok etmek]] için bir düğme ve bunun için bir tuş ekler; kuşanılmış ve kilitli eşyalar korunur. **GC Client** paketine ([[gc.kern.stufe|seviye]] 2 “Vanilla”) aittir ve yalnızca senin tarafında çalışır; bir sunucu yalnızca daha düşük bir seviyeye izin veriyorsa orada kapalıdır.\n\nOnay, düğme ve tuş [[gc.option|GC Option menüsünde]] ayarlanır; modun tamamı [[gc.modswitch|Modlar]] sekmesinden kapatılabilir."
+  },
+  "gc.vernichten.trash": {
+    "title": "Eşyaları yok et",
+    "short": "Envanterde “Yok et” düğmesi ve bir eşyanın üzerindeyken basılan tuş; kuşanılmış veya kilitli eşyalara asla uygulanmaz.",
+    "body": "Bir eşyayı fareyle al ve envanterdeki “Yok et” düğmesine tıkla ya da envanterindeki veya açık bir sandıktaki bir eşyanın üzerine gelip tuşa bas (varsayılan Delete, şu an {gc_vernichten_trash_key}). Düğme aldığın miktarı yok eder, tuş ise yığının tamamını.\n\nVarsayılan olarak önce bir onay gelir, çünkü yok edilen eşyalar sonsuza dek gider. Kuşanılmış eşyaları önce çıkar; kilitli eşyalar asla yok edilemez."
+  }
+}

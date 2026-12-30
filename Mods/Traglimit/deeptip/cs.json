@@ -1,0 +1,21 @@
+{
+  "$locale": "cs",
+  "gc.traglimit": {
+    "title": "Limit nosnosti (mod)",
+    "short": "Při sbírání a při Ctrl+kliknutí v truhlách vezme jen tolik, kolik ještě uneseš.",
+    "body": "Mod přidává [[gc.traglimit.carrylimit|limit nosnosti]]: z hromady vezmeš jen tolik, kolik ještě uneseš, zbytek zůstane ležet. Patří do balíčku **GC Client** ([[gc.kern.stufe|úroveň]] 2 „Vanilla“) a běží jen u tebe; pokud server povoluje jen nižší úroveň, je tam vypnutý.\n\n[[gc.traglimit.carrylimit_mode|Kdy platí]], se nastavuje v [[gc.option|nabídce GC Option]]; celý mod lze vypnout na kartě [[gc.modswitch|Mody]]."
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "Limit nosnosti",
+    "short": "Z hromady vezme jen tolik, kolik ještě uneseš; zbytek zůstane ležet.",
+    "body": "Vanilla vždy sebere klávesou E celou hromadu, i když jsi potom [[valheim.status.encumbered|přetížený]]. S limitem nosnosti se do inventáře dostane jen ta část, která se ještě vejde pod tvou [[valheim.stat.carryweight|nosnost]]; zpráva uvede zbytek, který zůstal ležet.\n\nNa zemi platí podle [[gc.traglimit.carrylimit_mode|režimu]], ve výchozím nastavení se Shift+E. V truhlách Ctrl+levé kliknutí vezme, je-li to zapnuté, jen tolik, kolik uneseš, a zbytek zůstane v truhle. V režimech Přepínat a Vždy může automatické sbírání brát také části hromad, místo aby příliš těžké hromady nechalo ležet.",
+    "aliases": [
+      "Limit nosnosti"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "Kdy je aktivní",
+    "short": "Držet, Přepínat nebo Vždy: kdy se při sebírání uplatní limit nosnosti.",
+    "body": "- **Držet** (výchozí): jen dokud je klávesa stisknutá, právě {gc_traglimit_carrylimit_key}; se Shiftem tedy Shift+E.\n- **Přepínat:** klávesa [[gc.traglimit.carrylimit|limit nosnosti]] zapíná a vypíná, ale jen při otevřeném inventáři, protože Shift je jinak také sprint.\n- **Vždy:** každé sebrání respektuje limit nosnosti.\n\nCtrl+levé kliknutí v truhlách platí v každém režimu. Části hromad při automatickém sbírání existují jen v režimech Přepínat a Vždy, jinak by každý sprint se Shiftem bral části hromad."
+  }
+}

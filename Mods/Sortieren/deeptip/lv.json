@@ -1,0 +1,21 @@
+{
+  "$locale": "lv",
+  "gc.sortieren": {
+    "title": "Kārtošana (modifikācija)",
+    "short": "Sakārto tavu inventāru un atvērtās kastes ar pogu vai taustiņu.",
+    "body": "Modifikācija pievieno inventāram un kastēm [[gc.sortieren.sort|kārtošanas]] pogas; fiksētās mantas un ātrā josla paliek savās vietās. Tā pieder pie pakotnes **GC Client** ([[gc.kern.stufe|pakāpe]] 2 “Vanilla”) un darbojas tikai tavā pusē; ja serveris atļauj tikai zemāku pakāpi, tur tā ir atslēgta.\n\nSecību, ātro joslu, kaudzes un taustiņus iestata [[gc.option|izvēlnē GC Option]]; visu modifikāciju var atslēgt cilnē [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.sortieren.sort_mode"
+    ]
+  },
+  "gc.sortieren.sort": {
+    "title": "Kārtot",
+    "short": "Pogas “Kārtot” inventāram un kastēm; ātrā josla un fiksētās mantas paliek vietā.",
+    "body": "Tavam inventāram un katrai atvērtai kastei ir poga “Kārtot”, un, ja vēlies, katrai arī taustiņš. [[gc.sortieren.sort_mode|Secību]] var izvēlēties; ja ieslēgts, nepilnas vienādu mantu kaudzes tiek apvienotas pilnās kaudzēs.\n\nFiksētās mantas paliek savā vietā, un inventārā, ja vēlies, arī ātrā josla (augšējā rinda). Mantas ar papildu datiem, piemēram, EpicLoot maģija, nekad netiek apvienotas. Ja rezultāts nesakrīt precīzi, viss paliek tā, kā bija."
+  },
+  "gc.sortieren.sort_mode": {
+    "title": "Kārtot pēc",
+    "short": "Secība kārtojot: kategorija, nosaukums, svars vai vērtība.",
+    "body": "- **Kategorija** (noklusējums): ieroči, vairogi, rīki un lāpas, tad bruņas, rotaslietas, munīcija, patērējamais, zivis, materiāli, trofejas un viss pārējais; kategorijas ietvaros pēc nosaukuma un kvalitātes.\n- **Nosaukums:** alfabētiski tavā valodā, augstāka kvalitāte vispirms.\n- **Svars:** smagākās kaudzes vispirms (svars reiz daudzums).\n- **Vērtība:** vērtīgākās kaudzes vispirms (vērtība reiz daudzums).\n\nVienāda svara vai vienādas vērtības kaudzes tiek sakārtotas pēc nosaukuma."
+  }
+}

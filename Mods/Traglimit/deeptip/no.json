@@ -1,0 +1,21 @@
+{
+  "$locale": "no",
+  "gc.traglimit": {
+    "title": "Bæregrense (modd)",
+    "short": "Tar bare så mye du fortsatt kan bære når du plukker opp og med Ctrl+klikk i kister.",
+    "body": "Modden legger til [[gc.traglimit.carrylimit|bæregrensen]]: du tar bare så mye av en stabel som du fortsatt kan bære, og resten blir liggende. Den hører til pakken **GC Client** ([[gc.kern.stufe|nivå]] 2 «Vanilla») og kjører bare hos deg; tillater en server bare et lavere nivå, er den av der.\n\n[[gc.traglimit.carrylimit_mode|Når den gjelder]], stilles inn i [[gc.option|GC Option-menyen]]; hele modden kan slås av i fanen [[gc.modswitch|Modder]]."
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "Bæregrense",
+    "short": "Tar bare så mye av en stabel som du fortsatt kan bære; resten blir liggende.",
+    "body": "Vanilla plukker alltid opp hele stabelen med E, selv om du blir [[valheim.status.encumbered|overbelastet]] etterpå. Med bæregrensen havner bare delen som fortsatt får plass under [[valheim.stat.carryweight|bærevekten]] din i inventaret; en melding nevner resten som ble liggende.\n\nPå bakken gjelder den avhengig av [[gc.traglimit.carrylimit_mode|modusen]], som standard med Shift+E. I kister tar Ctrl+venstreklikk, hvis slått på, bare så mye du kan bære og lar resten ligge i kisten. I modusene Veksle og Alltid kan auto-opplukking også ta delvise stabler i stedet for å la for tunge stabler ligge.",
+    "aliases": [
+      "Bæregrense"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "Når aktiv",
+    "short": "Hold inne, Veksle eller Alltid: når bæregrensen gjelder ved opplukking.",
+    "body": "- **Hold inne** (standard): bare mens tasten holdes, for øyeblikket {gc_traglimit_carrylimit_key}; med Shift betyr det Shift+E.\n- **Veksle:** tasten slår [[gc.traglimit.carrylimit|bæregrensen]] av og på, men bare mens inventaret er åpent, fordi Shift også er sprint.\n- **Alltid:** hver opplukking respekterer bæregrensen.\n\nCtrl+venstreklikk i kister virker i alle moduser. Delvise stabler fra auto-opplukking skjer bare i modusene Veksle og Alltid, ellers ville hver løpetur med Shift plukket opp delvise stabler."
+  }
+}

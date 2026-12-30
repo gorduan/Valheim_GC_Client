@@ -1,0 +1,35 @@
+{
+  "$locale": "hr",
+  "gc.tueren": {
+    "title": "Automatska vrata (mod)",
+    "short": "Vrata se otvaraju pred tobom i zatvaraju iza tebe; u opasnosti se ništa ne otvara samo.",
+    "body": "Mod dodaje [[gc.tueren.autodoor|automatska vrata]]: vrata se otvaraju kad dolaziš i zatvaraju iza tebe, osim u [[gc.tueren.danger|opasnosti]]. Pripada paketu **GC Client** ([[gc.kern.stufe|nivo]] 3 „Vanilla+“) i radi samo kod tebe; ako poslužitelj dopušta samo niži nivo, tamo je isključen.\n\nUdaljenosti, pravila u opasnosti i tipku za pauziranje postavljaš u [[gc.option|izborniku GC Option]]; cijeli mod može se isključiti na kartici [[gc.modswitch|Modovi]].",
+    "see": [
+      "gc.tueren.autodoor_enemy",
+      "gc.tueren.autodoor_danger"
+    ]
+  },
+  "gc.tueren.autodoor": {
+    "title": "Automatska vrata",
+    "short": "Vrata se otvaraju kad se približiš i zatvaraju iza tebe, osim u opasnosti.",
+    "body": "Kad se vratima približiš bliže od {gc_tueren_autodoor_open}, otvaraju se; kad su svi igrači dalje od {gc_tueren_autodoor_close}, mod ih opet zatvara, ali samo vrata koja je sam otvorio. Otvara se kao rukom, pa svi vide isto stanje.\n\nU [[gc.tueren.danger|opasnosti]] se ništa ne otvara samo. Vrata s ključem, poput onih u kriptama, vrata koja se ne mogu zatvoriti i vrata u tuđem stražarskom kamenu mod nikad ne koristi. Prije teleportiranja, smrti i odjave zatvara svoja otvorena vrata.",
+    "aliases": [
+      "Automatska vrata"
+    ]
+  },
+  "gc.tueren.danger": {
+    "title": "Opasnost (vrata)",
+    "short": "Neprijatelj je uzbunjen ili je u tvojoj blizini u tijeku napad: tada se nijedna vrata ne otvaraju sama.",
+    "body": "Opasnost vlada dok je neprijateljsko biće unutar [[gc.tueren.autodoor_enemy|udaljenosti neprijatelja]] uzbunjeno ili razjareno, i tijekom napada u tvojoj blizini ako je **Pauziraj pri napadima** uključeno. Tada [[gc.tueren.autodoor|automatska vrata]] ništa ne otvaraju. Uz [[gc.tueren.autodoor_danger|Zatvori u opasnosti]] vrata koja je mod otvorio zatvaraju se i čim nitko ne stoji u prolazu."
+  },
+  "gc.tueren.autodoor_enemy": {
+    "title": "Udaljenost neprijatelja",
+    "short": "Nema automatike dok je uzbunjeni neprijatelj unutar ovog dometa.",
+    "body": "Trenutno {gc_tueren_autodoor_enemy}. Računaju se samo neprijateljska bića koja su uzbunjena ili razjarena; pripitomljene životinje i životinje koje samo bježe, poput jelena i zečeva, nikad. 0 isključuje provjeru neprijatelja; napadi se i dalje računaju ako je **Pauziraj pri napadima** uključeno."
+  },
+  "gc.tueren.autodoor_danger": {
+    "title": "Zatvori u opasnosti",
+    "short": "U opasnosti se vrata koja je mod otvorio zatvaraju čim nitko ne stoji u prolazu.",
+    "body": "Tko je bliže od 1,2 m vratima, stoji u prolazu, i za njega ostaju otvorena. Vrata koja si otvorio rukom ostaju kakva jesu. Isključeno: u [[gc.tueren.danger|opasnosti]] se doduše ništa više ne otvara, ali se otvorena vrata zatvaraju tek kad su svi dalje od {gc_tueren_autodoor_close}."
+  }
+}

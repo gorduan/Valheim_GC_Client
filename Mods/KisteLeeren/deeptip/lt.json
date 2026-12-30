@@ -1,0 +1,13 @@
+{
+  "$locale": "lt",
+  "gc.kisteleeren": {
+    "title": "Skrynios ištuštinimas",
+    "short": "Shift+E prie skrynios išima viską jos neatidarius.",
+    "body": "Modifikacija prideda [[gc.kisteleeren.quicktake|ištuštinimą su Shift+E]]: laikykite Shift ir naudokite talpyklą, kad ją ištuštintumėte neatidarę jos lango. Ji priklauso paketui **GC Client** ([[gc.kern.stufe|lygis]] 2 „Vanilla“) ir veikia tik pas jus; jei serveris leidžia tik žemesnį lygį, ten ji išjungta.\n\nKlavišą nustatote [[gc.option|GC Option meniu]]; visą modifikaciją galima išjungti skirtuke [[gc.modswitch|Mods]]."
+  },
+  "gc.kisteleeren.quicktake": {
+    "title": "Ištuštinti skrynią su Shift+E",
+    "short": "Laikykite Shift ir naudokite skrynią, vežimą ar laivą: išima viską jos neatidarius.",
+    "body": "Laikykite klavišą (šiuo metu {gc_kisteleeren_quicktake_key}) ir naudokite talpyklą su E: vietoj lango modifikacija išima viską, kas telpa į jūsų inventorių, ir pranešia, kiek daiktų paėmė. Vien E atidaro kaip įprasta, laikant E krūvos dedamos kaip Vanilla, o atbėgus sprintu skrynia atsidaro normaliai.\n\nTaikomos tos pačios taisyklės kaip atidarant, pavyzdžiui, apsauginis akmuo ir privatumas. Užfiksuoti daiktai lieka skrynioje, o su sujungtomis skryniomis ištuštinama tik ta, į kurią žiūrite."
+  }
+}

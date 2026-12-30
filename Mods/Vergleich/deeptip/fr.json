@@ -1,0 +1,29 @@
+{
+  "$locale": "fr",
+  "gc.vergleich": {
+    "title": "Comparaison d'équipement (mod)",
+    "short": "Affiche à côté de l'infobulle ce que vous portez et ce qui change si vous équipez l'objet.",
+    "body": "Le mod ajoute la [[gc.vergleich.compare|comparaison d'équipement]] : lorsque vous pointez un équipement, un encadré à côté indique ce que vous portez et ce qui change si vous l'équipez. Il fait partie du paquet **GC Client** ([[gc.kern.stufe|niveau]] 1 « Très vanilla »), ne modifie que l'affichage, ne fonctionne que de votre côté et s'applique donc sur n'importe quel serveur.\n\nDans le [[gc.option|menu GC Option]], vous réglez surtout [[gc.vergleich.compare_mode|quand la comparaison apparaît]] ; le mod peut être entièrement désactivé dans l'onglet [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.vergleich.values"
+    ]
+  },
+  "gc.vergleich.compare": {
+    "title": "Comparaison d'équipement",
+    "short": "Un encadré « Équipé » à côté de l'infobulle : ce que l'équipement remplacerait, gains en vert, pertes en rouge.",
+    "body": "Lorsque vous pointez une arme, un bouclier, un vêtement, un bijou ou des munitions dans votre inventaire, dans un coffre ou chez un marchand, un encadré « Équipé » apparaît à côté de l'infobulle avec ce que l'équipement remplacerait. En haut figurent les [[gc.vergleich.values|différences]], gains en vert et pertes en rouge, puis en dessous, si vous le souhaitez, l'infobulle complète de l'objet remplacé.\n\nL'équipement complet avant et après est comparé selon les règles de Valheim : une arme à deux mains compte contre une arme à une main et un bouclier réunis, et les armes rangées comptent comme équipées. Si l'objet ne remplace rien, il n'y a pas d'encadré. Vous réglez vous-même [[gc.vergleich.compare_mode|quand il apparaît]].",
+    "aliases": [
+      "comparaison d'équipement"
+    ]
+  },
+  "gc.vergleich.values": {
+    "title": "Valeurs comparées",
+    "short": "Ce que compare l'encadré « Équipé » : armure, dégâts, blocage, modificateurs, poids, ensembles et effets.",
+    "body": "L'encadré n'indique que les valeurs qui changent lorsque vous équipez l'objet :\n- [[valheim.combat.armor|armure]] et résistance à chaque [[valheim.damage.overview|type de dégâts]]\n- dégâts par type, ainsi que le total si plusieurs changent ; plus les coûts en [[valheim.stat.stamina|endurance]], en [[valheim.stat.eitr|Eitr]] et en [[valheim.stat.health|vie]], le [[valheim.combat.knockback|repoussement]] et l'[[valheim.combat.backstab|attaque sournoise]]\n- [[valheim.combat.blockpower|armure de blocage]], [[valheim.combat.blockforce|force de blocage]] et [[valheim.combat.parrybonus|bonus de parade]]\n- [[valheim.item.movement|vitesse de déplacement]] et autres modificateurs d'équipement comme la consommation d'endurance, plus la régénération d'Eitr\n- poids et [[valheim.item.durability|durabilité]]\n- [[valheim.item.seteffect|effets d'ensemble]] et effets gagnés ou perdus\n\nTout est calculé comme dans le jeu. Avec EpicLoot, la magie compte aussi, et la comparaison propre à EpicLoot (Ctrl gauche) est ignorée tant que l'encadré est affiché."
+  },
+  "gc.vergleich.compare_mode": {
+    "title": "Quand afficher",
+    "short": "La comparaison d'équipement s'affiche toujours, seulement touche maintenue, ou s'active et se désactive par une touche.",
+    "body": "- **Toujours** (par défaut) : chaque fois que vous pointez un objet adapté.\n- **Maintenir :** seulement tant que vous maintenez la touche, actuellement {gc_vergleich_compare_key}.\n- **Basculer :** la touche active et désactive la [[gc.vergleich.compare|comparaison]], et un message indique son état.\n\nLe basculement ne fonctionne que lorsque l'inventaire ou un marchand est ouvert, car Maj sert aussi à sprinter."
+  }
+}

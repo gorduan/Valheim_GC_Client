@@ -1,31 +1,29 @@
 # GC Client (Valheim mod)
 
-Item comparison (EpicLoot too), compass, sorting, carry limit, trash, auto doors, area harvest, dungeon map. GC Option menu edits every mod's settings, replaces Mod Menu. More on GitHub. Gorduan Community (GC). Free to use, modify, re-upload (MIT).
+Compass, item comparison, sorting, trash slot, carry limit, automatic doors, area harvest and a dungeon map. Adds a menu that shows the settings of all installed mods and switches mods on or off. Works with EpicLoot. All game languages. MIT license.
 
-Version 1.7.0 · Author: Gorduan · License: MIT
+Version 1.8.1 · Author: Gorduan · License: MIT
 
-## Included mods
+## Features
 
-All mods of this package are in GC_Client.dll, next to GC_Kern.dll (the shared core).
-
-| Mod | Level | Runs on | Feature |
-|---|---|---|---|
-| GC_Kern | 0 Core | always, on server and clients | **GC core**: GC Option menu for all GC mods (pause and main menu), switch single mods off, server level, mod check on joining, optional boss progression. Explanations for every feature in DeepTip windows. |
-| GC_Kompass | 1 Very vanilla | client only | **Compass**: Compass at the top of the screen with map markers, other players and a golden target set with Alt+left click on the map. |
-| GC_Portalschutz | 1 Very vanilla | client only | **Portal guard**: Asks before a portal is renamed and remembers the previous name. |
-| GC_Vergleich | 1 Very vanilla | client only | **Equipment comparison**: Shows next to the tooltip what you are wearing: gains in green, losses in red. |
-| GC_KisteLeeren | 2 Vanilla | client only | **Empty chest**: Shift+E on a chest takes everything without opening it. |
-| GC_Sortieren | 2 Vanilla | client only | **Sorting**: Sorts inventory and open chests by button or key. Locked items and the hotbar stay, equal stacks are merged. |
-| GC_Traglimit | 2 Vanilla | client only | **Carry limit**: Picking up and Ctrl+click from chests take only as much as you can still carry. |
-| GC_Vernichten | 2 Vanilla | client only | **Trash**: Destroy items via a trash slot in the inventory or by key, with confirmation. |
-| GC_DungeonKarte | 3 Vanilla+ | client only | **Dungeon map**: Map inside dungeons: small in the corner, large with the map key. |
-| GC_Einsammeln | 3 Vanilla+ | client only | **Collect into vehicle**: Loose items go into your cart while you pull it, or into your ship. |
-| GC_Tueren | 3 Vanilla+ | client only | **Automatic doors**: Doors open in front of you and close behind you. They stay shut while enemies are near or during a raid. |
-| GC_UmkreisErnte | 3 Vanilla+ | client only | **Area harvest**: Holding E harvests all plants and pickables of the same kind around you. |
+| Feature | What it does | Install on |
+|---|---|---|
+| **GC core** (GC_Kern) | GC Option menu (pause and main menu) with the settings of all installed mods. Switches mods on or off, compares your mods with the server when you join. Optional: enemies get stronger with every boss you defeat. | server and all clients |
+| **Compass** (GC_Kompass) | Compass with map markers and other players. Alt+left click on the map sets a target. | client only |
+| **Portal guard** (GC_Portalschutz) | Asks before a portal is renamed and remembers the old name. | client only |
+| **Equipment comparison** (GC_Vergleich) | Shows your equipped item next to the tooltip, gains in green, losses in red. | client only |
+| **Empty chest** (GC_KisteLeeren) | Shift+E takes everything out of a chest without opening it. | client only |
+| **Sorting** (GC_Sortieren) | Sorts inventory and chests by button or key. Locked items and the hotbar stay in place. | client only |
+| **Carry limit** (GC_Traglimit) | Picks up only as much as you can carry. | client only |
+| **Trash** (GC_Vernichten) | Trash slot in the inventory, asks before it destroys an item. | client only |
+| **Dungeon map** (GC_DungeonKarte) | Map inside dungeons, small in the corner, large with the map key. | client only |
+| **Collect into vehicle** (GC_Einsammeln) | Items on the ground go into the cart you pull or the ship you sail. | client only |
+| **Automatic doors** (GC_Tueren) | Doors open in front of you and close behind you. They stay shut when enemies are near. | client only |
+| **Area harvest** (GC_UmkreisErnte) | Hold E to harvest all plants of the same kind around you. | client only |
 
 ## Compatibility
 
-Works together with these mods and extends some of them. All of them are optional, unless the table above says a mod requires one.
+All optional unless the table says otherwise.
 
 - **[EpicLoot](https://thunderstore.io/c/valheim/p/RandyKnapp/EpicLoot/)**
   - GC_Kern: Optional boss progression counts EpicLoot as at least +10 %.
@@ -43,17 +41,68 @@ Works together with these mods and extends some of them. All of them are optiona
 - **All other mods**
   - GC_Kern: The GC Option menu shows and edits the settings of every installed mod, server rules (Jotunn, ServerSync) only for admins. On joining, the mod check lists every mod that differs from the server.
 
-## Rules
+## Setup
 
-- **Requires [DeepTip](https://thunderstore.io/c/valheim/p/Gorduan/DeepTip/)** (since 1.9.0): every GC feature explains itself in DeepTip windows. Rest the mouse on a function name in the GC Option menu or on a highlighted term in a tooltip.
-- **GC_Kern.dll** must always stay. It ships in every GC package so that each package works on its own; BepInEx loads it once and reports the other copies as "duplicate". That is intended.
-- **Switching mods off:** mods that run on "server and all clients" must be the same on the server and on every client, otherwise the server refuses the connection. If you switch such a mod off on the server, your players must switch it off too.
-- **Settings:** GC Option menu (button in the pause and main menu) or `BepInEx/config/gorduan.gc.<id>.cfg`. On first start every mod takes over the values from the old cfg files.
+- Every feature can be switched off and adjusted on its own in the GC Option menu or in `BepInEx/config/gorduan.gc.<id>.cfg`. The server sets the server rules.
+- Features marked "server and all clients" must be installed and switched on in the same way everywhere, otherwise the server refuses the connection.
+- Needs [DeepTip](https://thunderstore.io/c/valheim/p/Gorduan/DeepTip/), which explains every feature in the game.
+- Keep `GC_Kern.dll`. Every GC package contains it; BepInEx loads it once and reports the others as "duplicate".
+- Available in all 35 languages of Valheim.
+
+## Inspiration & thanks
+
+Mods and games that inspired these features or that they build on.
+
+- **GC_Kern**
+  - [Mod Menu](https://thunderstore.io/c/valheim/p/Dismonder/ModMenu/) by Dismonder: Our Mods tab takes over all of its features and imports its lists – thank you for the idea!
+  - [Jötunn](https://thunderstore.io/c/valheim/p/ValheimModding/Jotunn/) by ValheimModding: Its window after a failed join was the starting point for our mod check – thank you!
+  - [World Advancement Progression](https://thunderstore.io/c/valheim/p/VentureValheim/World_Advancement_Progression/) by VentureValheim: Boss progression counts each player's own boss kills through its private keys – thank you!
+  - [EpicLoot](https://thunderstore.io/c/valheim/p/RandyKnapp/EpicLoot/) by RandyKnapp: Boss progression takes its extra power into account – thanks for the great loot system!
+  - [ValheimPlus](https://thunderstore.io/c/valheim/p/Grantapher/ValheimPlus_Grantapher_Temporary/) by Grantapher (continuing the original by the Valheim Plus team): The GC Option menu shows its settings – thank you!
+  - [PlantEverything](https://thunderstore.io/c/valheim/p/Advize/PlantEverything/) by Advize: We keep its texts after a language change in game – thanks for the great mod!
+  - [ServerSync](https://github.com/blaxxun-boop/ServerSync) by blaxxun-boop: The GC Option menu lets admins edit the server rules it syncs – thank you!
+- **GC_Kompass**
+  - [Compass](https://thunderstore.io/c/valheim/p/shudnal/Compass/) by shudnal: We looked at it before building our own compass – thank you!
+  - [NavCompass](https://thunderstore.io/c/valheim/p/Ab5oluteZer0/NavCompass/) by Ab5oluteZer0: We looked at its pin marking before building our own compass – thank you!
+  - [HUD Compass](https://thunderstore.io/c/valheim/p/Neobotics/HUDCompass/) by Neobotics: We looked at it before building our own compass – thank you!
+  - [Cartur's Compass and Clock](https://thunderstore.io/c/valheim/p/Cartur/Carturs_Compass_and_Clock/) by Cartur: We looked at it before building our own compass – thank you!
+- **GC_Vergleich**
+  - [World of Warcraft](https://worldofwarcraft.blizzard.com/) by Blizzard Entertainment: Its 'Equipped' comparison tooltip inspired ours – thank you!
+  - [Diablo IV](https://diablo4.blizzard.com/) by Blizzard Entertainment: Gains in green and losses in red follow its gear comparison – thank you!
+  - [HoverCompare](https://thunderstore.io/c/valheim/p/Biozip/HoverCompare/) by Biozip: We read it before building our own comparison – thank you!
+  - [ItemCompare](https://valheim.hexium.gg/mods/Azumatt/ItemCompare) by Azumatt: We looked at it before building our own comparison – thank you!
+  - [InventorySlots](https://thunderstore.io/c/valheim/p/sighsorry/InventorySlots/) by sighsorry: We looked at its pinned tooltips first – thank you!
+  - [Equipment Compare (Minecraft)](https://www.curseforge.com/minecraft/mc-mods/equipment-compare) by Grend_G (AHilyard): We looked at its equipped tooltip first – thank you!
+  - [EpicLoot](https://thunderstore.io/c/valheim/p/RandyKnapp/EpicLoot/) by RandyKnapp: We compare with its magic values and take over its Ctrl comparison while active – thank you!
+- **GC_Sortieren**
+  - [Quick Stack Store Sort Trash Restock](https://thunderstore.io/c/valheim/p/Goldenrevolver/Quick_Stack_Store_Sort_Trash_Restock/) by Goldenrevolver: We looked at its sorting before building our own – thank you!
+  - [InventoryActions](https://thunderstore.io/c/valheim/p/sighsorry/InventoryActions/) by sighsorry: We looked at its sorting before building our own – thank you!
+  - [EpicLoot](https://thunderstore.io/c/valheim/p/RandyKnapp/EpicLoot/) by RandyKnapp: Enchanted items are never merged, so their magic stays safe – thank you!
+- **GC_Traglimit**
+  - [SwiftPickupMagnetFix](https://thunderstore.io/c/valheim/p/Saru/SwiftPickupMagnetFix/) by Saru: We looked at it before building our own carry limit – thank you!
+- **GC_Vernichten**
+  - [Quick Stack Store Sort Trash Restock](https://thunderstore.io/c/valheim/p/Goldenrevolver/Quick_Stack_Store_Sort_Trash_Restock/) by Goldenrevolver: We looked at its trash slot before building our own – thank you!
+  - [RecyclePlus](https://thunderstore.io/c/valheim/p/TastyChickenLegs/RecyclePlus/) by TastyChickenLegs: We looked at it before building our own – thank you!
+- **GC_DungeonKarte**
+  - [DungeonMaps](https://thunderstore.io/c/valheim/p/OverDrive/DungeonMaps/) by OverDrive: We looked at its dungeon map before building our own – thank you!
+- **GC_Einsammeln**
+  - [StoreAndCraft](https://thunderstore.io/c/valheim/p/Morda/StoreAndCraft/) by Morda: We looked at its auto-store before building our own – thank you!
+  - [CartAutoCollect](https://thunderstore.io/c/valheim/p/GrinSorrows/CartAutoCollect/) by GrinSorrows: We looked at its cart collecting before building our own – thank you!
+- **GC_Tueren**
+  - [DoorOpenerBruh](https://thunderstore.io/c/valheim/p/Vapok/DoorOpenerBruh/) by Vapok: We looked at its automatic doors before building our own – thank you!
+  - [AutoDoors](https://thunderstore.io/c/valheim/p/Zenox/AutoDoors/) by Zenox: We looked at its automatic doors before building our own – thank you!
+  - [ToggleQol](https://thunderstore.io/c/valheim/p/Benowy/ToggleQol/) by Benowy: We looked at its auto doors before building our own – thank you!
+- **GC_UmkreisErnte**
+  - [MassFarming](https://thunderstore.io/c/valheim/p/MainStreetGaming/MassFarming/) by Xeio, maintained by MainStreetGaming: We looked at its mass harvesting before building our own – thank you!
+  - [PlantEasily](https://thunderstore.io/c/valheim/p/Advize/PlantEasily/) by Advize: We looked at its planting tools before building our own – thank you!
+  - [PlantEverything](https://thunderstore.io/c/valheim/p/Advize/PlantEverything/) by Advize: Area harvest also knows the plants it adds – thank you!
+
+Every GC package is built on [BepInExPack Valheim](https://thunderstore.io/c/valheim/p/denikson/BepInExPack_Valheim/) by denikson, [Jötunn](https://thunderstore.io/c/valheim/p/ValheimModding/Jotunn/) by ValheimModding, [HarmonyX](https://github.com/BepInEx/HarmonyX) by BepInEx.
 
 ## Requirements
 
-- Valheim 1.0.20 with BepInExPack Valheim 5.4.2350 or newer
-- Jötunn 2.30.2
+- Valheim 1.0.32 with BepInExPack Valheim 5.4.2350 or newer
+- Jötunn 2.30.3
 - Optional: Guilds_Vehicle (some mods do more when installed)
 
 ## Building

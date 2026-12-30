@@ -1,0 +1,40 @@
+{
+  "$locale": "it",
+  "gc.kompass": {
+    "title": "Bussola (mod)",
+    "short": "Barra della bussola in alto sullo schermo con segnaposto della mappa, altri giocatori e un obiettivo dorato.",
+    "body": "La mod aggiunge la [[gc.kompass.compass|bussola]] in alto sullo schermo, con il tuo [[gc.kompass.target|obiettivo della bussola]] e i [[gc.kompass.pings|ping]] degli altri giocatori. Fa parte del pacchetto **GC Client** ([[gc.kern.stufe|livello]] 1 “Molto Vanilla”), modifica solo la visualizzazione, gira solo dal tuo lato e funziona quindi su qualsiasi server.\n\nDimensione, campo visivo, portata e ciò che mostra si impostano nel [[gc.option|menu GC Option]]; l'intera mod può essere disattivata nella scheda [[gc.modswitch|Mod]].",
+    "see": [
+      "gc.kompass.compass_focus_key",
+      "gc.kompass.compass_offset"
+    ]
+  },
+  "gc.kompass.compass": {
+    "title": "Bussola",
+    "short": "Barra in alto sullo schermo con punti cardinali, segnaposto della mappa, altri giocatori e il tuo obiettivo.",
+    "body": "Nella direzione in cui guardi, la barra mostra i punti cardinali e i segnaposto della tua mappa, anche mercanti e altri luoghi con un'icona sulla mappa, e gli altri giocatori visibili sulla mappa. Il tuo [[gc.kompass.target|obiettivo]] e i [[gc.kompass.pings|ping]] sono sempre evidenziati; gli altri segnaposto diventano più piccoli e più tenui con la distanza e sono nascosti oltre {gc_kompass_compass_range}.\n\nCiò che è disattivato nel filtro della mappa è nascosto anche qui, e i segnaposto spuntati vengono mostrati solo se lo vuoi. Nei mondi senza mappa restano solo i punti cardinali. La bussola scompare con l'HUD e finché è aperta la mappa grande o la [[gc.dungeonkarte.dungeonmap|mappa del dungeon]] grande."
+  },
+  "gc.kompass.target": {
+    "title": "Obiettivo della bussola",
+    "short": "Un segnaposto che è dorato sulla mappa e sempre evidenziato sulla bussola.",
+    "body": "Tieni premuto il [[gc.kompass.compass_focus_key|tasto obiettivo]] (attualmente {gc_kompass_compass_focus_key}) e fai clic su un segnaposto sulla mappa grande: diventa il tuo obiettivo, dorato sulla mappa e sempre evidenziato sulla [[gc.kompass.compass|bussola]], anche oltre la portata. Se l'obiettivo è dietro di te, si trova al bordo con « o ».\n\nUn altro clic con il tasto sull'obiettivo o su un punto vuoto lo rimuove; senza il tasto un clic spunta il segnaposto come al solito. L'obiettivo viene salvato sul personaggio, separatamente per ogni mondo. Un altro giocatore come obiettivo viene trovato tramite il nome e aspetta finché è offline.",
+    "aliases": [
+      "Obiettivo della bussola"
+    ]
+  },
+  "gc.kompass.pings": {
+    "title": "Ping",
+    "short": "Segnali che i giocatori impostano con il tasto centrale del mouse sulla mappa; blu sulla bussola.",
+    "body": "Quando qualcuno fa clic sulla mappa con il tasto centrale del mouse, Valheim mostra lì un ping per circa 5 secondi. Per quel tempo la [[gc.kompass.compass|bussola]] lo evidenzia in blu, con il suo nome e, se vuoi, la sua distanza. Come l'[[gc.kompass.target|obiettivo]], compare indipendentemente dalla portata."
+  },
+  "gc.kompass.compass_focus_key": {
+    "title": "Tasto: scegli obiettivo",
+    "short": "Tieni premuto questo tasto e fai clic su un segnaposto sulla mappa grande: diventa il tuo obiettivo della bussola.",
+    "body": "Attualmente {gc_kompass_compass_focus_key}. Con il tasto tenuto premuto, un clic su un segnaposto della mappa grande ne fa il tuo [[gc.kompass.target|obiettivo della bussola]], mentre un clic sull'obiettivo o su un punto vuoto lo rimuove. Senza un tasto non si può scegliere alcun obiettivo."
+  },
+  "gc.kompass.compass_offset": {
+    "title": "Distanza dal bordo superiore",
+    "short": "A che distanza dal bordo superiore dello schermo si trova la barra della bussola.",
+    "body": "Attualmente {gc_kompass_compass_offset}. Le barre di boss e raid in alto al centro spingono da sole la [[gc.kompass.compass|bussola]] verso il basso invece di coprirla; ti serve questa distanza solo se la barra copre qualcos'altro."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$locale": "es",
+  "gc.vernichten": {
+    "title": "Papelera",
+    "short": "Destruye objetos con un botón del inventario o una tecla, tras una confirmación.",
+    "body": "El mod añade un botón para [[gc.vernichten.trash|destruir objetos]] en el inventario y una tecla para ello; los objetos equipados y bloqueados están protegidos. Pertenece al paquete **GC Client** ([[gc.kern.stufe|nivel]] 2 “Vanilla”) y solo se ejecuta en tu lado; si un servidor solo permite un nivel inferior, allí está desactivado.\n\nLa confirmación, el botón y la tecla se ajustan en el [[gc.option|menú GC Option]]; el mod entero se puede desactivar en la pestaña [[gc.modswitch|Mods]]."
+  },
+  "gc.vernichten.trash": {
+    "title": "Destruir objetos",
+    "short": "Botón “Destruir” en el inventario y una tecla sobre un objeto; nunca objetos equipados ni bloqueados.",
+    "body": "Coge un objeto con el ratón y haz clic en el botón “Destruir” del inventario, o apunta a un objeto de tu inventario o de un cofre abierto y pulsa la tecla (predeterminada Supr, ahora {gc_vernichten_trash_key}). El botón destruye la cantidad que has cogido; la tecla, la pila entera.\n\nDe forma predeterminada, antes aparece una confirmación, porque los objetos destruidos desaparecen para siempre. Desequipa primero los objetos equipados; los objetos bloqueados nunca se pueden destruir."
+  }
+}

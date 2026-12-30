@@ -1,0 +1,21 @@
+{
+  "$locale": "pl",
+  "gc.traglimit": {
+    "title": "Limit udźwigu (mod)",
+    "short": "Przy podnoszeniu i przy Ctrl+kliknięciu w skrzyniach bierze tylko tyle, ile jeszcze możesz unieść.",
+    "body": "Mod dodaje [[gc.traglimit.carrylimit|limit udźwigu]]: ze stosu bierzesz tylko tyle, ile jeszcze możesz unieść, a reszta zostaje na miejscu. Należy do pakietu **GC Client** ([[gc.kern.stufe|poziom]] 2 „Vanilla”) i działa tylko po twojej stronie; jeśli serwer dopuszcza tylko niższy poziom, jest tam wyłączony.\n\n[[gc.traglimit.carrylimit_mode|Kiedy działa]], ustawiasz w [[gc.option|menu GC Option]]; cały mod można wyłączyć w zakładce [[gc.modswitch|Mody]]."
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "Limit udźwigu",
+    "short": "Ze stosu bierze tylko tyle, ile jeszcze możesz unieść; reszta zostaje na miejscu.",
+    "body": "Wersja vanilla zawsze podnosi klawiszem E cały stos, nawet jeśli potem jesteś [[valheim.status.encumbered|przeciążony]]. Z limitem udźwigu do ekwipunku trafia tylko ta część, która jeszcze mieści się w twoim [[valheim.stat.carryweight|udźwigu]]; komunikat podaje resztę, która zostaje.\n\nNa ziemi działa zależnie od [[gc.traglimit.carrylimit_mode|trybu]], domyślnie z Shift+E. W skrzyniach Ctrl+lewy przycisk bierze, jeśli chcesz, tylko tyle, ile możesz unieść, a resztę zostawia w skrzyni. W trybach Przełączanie i Zawsze automatyczne podnoszenie może też brać niepełne stosy zamiast zostawiać zbyt ciężkie stosy.",
+    "aliases": [
+      "Limit udźwigu"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "Kiedy aktywne",
+    "short": "Przytrzymanie, Przełączanie lub Zawsze: kiedy limit udźwigu działa przy podnoszeniu.",
+    "body": "- **Przytrzymanie** (domyślnie): tylko dopóki klawisz jest wciśnięty, obecnie {gc_traglimit_carrylimit_key}; z Shiftem to Shift+E.\n- **Przełączanie:** klawisz włącza i wyłącza [[gc.traglimit.carrylimit|limit udźwigu]], ale tylko przy otwartym ekwipunku, ponieważ Shift to także sprint.\n- **Zawsze:** każde podniesienie uwzględnia limit udźwigu.\n\nCtrl+lewy przycisk w skrzyniach działa w każdym trybie. Niepełne stosy przy automatycznym podnoszeniu występują tylko w trybach Przełączanie i Zawsze, w przeciwnym razie każdy bieg z Shiftem podnosiłby niepełne stosy."
+  }
+}

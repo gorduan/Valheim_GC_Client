@@ -1,0 +1,18 @@
+{
+  "$locale": "fi",
+  "gc.umkreisernte": {
+    "title": "Aluesato (modi)",
+    "short": "Korjaa kasvit ja kaiken kerättävän samaa lajia ympäriltäsi kerralla.",
+    "body": "Modi tuo [[gc.umkreisernte.massharvest|alueadon]]: E pohjassa keräämällä saat ympäriltäsi lisää samaa lajia. Se kuuluu **GC Client** -pakettiin ([[gc.kern.stufe|taso]] 3 ”Vanilja+”) ja toimii vain sinulla; jos palvelin sallii vain alemman tason, se on siellä pois päältä.\n\nSäteen, määrän askelta kohti ja sen, mitä kaikkea mukaan tulee, asetat [[gc.option|GC Option -valikossa]]; koko modin voi kytkeä pois [[gc.modswitch|Modit]]-välilehdellä."
+  },
+  "gc.umkreisernte.massharvest": {
+    "title": "Aluesato",
+    "short": "E pohjassa jonkin kerättävän päällä kerää ympäriltä lisää samaa lajia.",
+    "body": "Jos pidät E:tä pohjassa kasvin tai muun kerättävän päällä, jokainen satoaskel (0,2 s välein) ottaa lisäksi mukaan enintään {gc_umkreisernte_massharvest_max} samanlaista kohdetta {gc_umkreisernte_massharvest_radius} säteellä. Vain sama laji lasketaan: E kullalla kerää vain kultaa, E ohralla vain ohraa.\n\nViljelykasvit toimivat aina, [[gc.umkreisernte.massharvest_all|kaikki muu kerättävä]] vain jos asetus on päällä. Niin kauan kuin **Vain pohjassa pitäessä** on päällä, yksittäinen E:n painallus korjaa kuten vanillassa vain yhden kohteen."
+  },
+  "gc.umkreisernte.massharvest_all": {
+    "title": "Kaikki kerättävä",
+    "short": "Ei vain viljelykasveja: myös pensaat, villit kasvit, sienet, kivet, oksat, aarteet ja maassa olevat esineet.",
+    "body": "Päällä: [[gc.umkreisernte.massharvest|aluesato]] ottaa mukaan kaiken, minkä voi kerätä E:llä, myös piikiven, leirien saaliin ja maassa olevat esineet, joita Valheim ei muuten poimi E pohjassa. Pois päältä: vain viljelykasvit eli se, mikä kasvaa istutetuista siemenistä. Lasketaan aina vain se laji, jota tähtäät."
+  }
+}

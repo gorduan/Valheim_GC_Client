@@ -1,0 +1,35 @@
+{
+  "$locale": "lt",
+  "gc.portalschutz": {
+    "title": "Portalo apsauga",
+    "short": "Paklausia prieš pervadinant portalą ir prisimena ankstesnį vardą.",
+    "body": "Modifikacija prideda [[gc.portalschutz.portalguard|portalo vardo apsaugą]]: patvirtinimą prieš pervadinant, jokių nutrauktų ryšių dėl nepakeistų vardų ir [[gc.portalschutz.previous|ankstesnį vardą]], kurį galima atkurti. Ji priklauso paketui **GC Client** ([[gc.kern.stufe|lygis]] 1 „Labai vanilla“), veikia tik pas jus ir galioja bet kuriame serveryje.\n\nNustatykite [[gc.option|GC Option meniu]]; visą modifikaciją galima išjungti skirtuke [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.portalschutz.portalguard_confirm",
+      "gc.portalschutz.portalguard_key"
+    ]
+  },
+  "gc.portalschutz.portalguard": {
+    "title": "Portalo vardo apsauga",
+    "short": "Patvirtinimas prieš kiekvieną portalo pervadinimą; nepakeisto vardo patvirtinimas nebenutraukia ryšio.",
+    "body": "Valheim jau vien patvirtintas pervadinimo dialogas su nepakeistu vardu nutraukia ryšį, o netyčia paspaudus E ir Enter vardas perrašomas. Su apsauga nepakeistas patvirtinimas nieko nepakeičia, o prieš kiekvieną tikrą pavadinto portalo pervadinimą pasirodo [[gc.portalschutz.portalguard_confirm|patvirtinimas]]. Tušti vardai, kaip ir Vanilla, leidžiami, nes portalai be vardo taip pat jungiasi.\n\nPortalas prisimena savo [[gc.portalschutz.previous|ankstesnį vardą]]; [[gc.portalschutz.portalguard_key|klavišu]] jį susigrąžinate."
+  },
+  "gc.portalschutz.previous": {
+    "title": "Ankstesnis vardas",
+    "short": "Vardas, kurį portalas turėjo prieš paskutinį pervadinimą; jį galima atkurti.",
+    "body": "Per kiekvieną pervadinimą portalas prisimena senąjį vardą, o jo užvedimo tekste jis rodomas. Laikykite [[gc.portalschutz.portalguard_key|klavišą]] (šiuo metu {gc_portalschutz_portalguard_key}) ir naudokite portalą: patvirtinimas paklaus, ar jis vėl turėtų taip vadintis.\n\nSu Guilds_Vehicle Shift+E prie portalo atidaro jo gildijos meniu; tuomet senąjį vardą susigrąžinate iš vardų sąrašo pervadindami.",
+    "aliases": [
+      "ankstesnis vardas"
+    ]
+  },
+  "gc.portalschutz.portalguard_confirm": {
+    "title": "Paklausti prieš pervadinant",
+    "short": "Patvirtinimas „pervadinti iš X į Y?“ prieš pavadintam portalui suteikiant naują vardą.",
+    "body": "Patvirtinime įspėjama, kad portalai su senuoju vardu praras ryšį. Jis pasirodo tik portalams, kurie jau turi vardą; spustelėjimas modifikacijos Portalų vardai sąraše neklausia. Išjungta: pervadinimas be patvirtinimo, nepakeisti patvirtinimai vis tiek nieko nekeičia."
+  },
+  "gc.portalschutz.portalguard_key": {
+    "title": "Klavišas: atkurti senąjį vardą",
+    "short": "Laikykite šį klavišą ir naudokite portalą: paklausiama, ar jis vėl turėtų turėti ankstesnį vardą.",
+    "body": "Šiuo metu {gc_portalschutz_portalguard_key} (numatyta Shift, taigi Shift+E). Vien E vis dar atidaro pervadinimo dialogą. Jei portalas neturi [[gc.portalschutz.previous|ankstesnio vardo]], pranešimas tai pasako; svetimame apsauginiame akmenyje kaip įprasta galioja jo užraktas."
+  }
+}

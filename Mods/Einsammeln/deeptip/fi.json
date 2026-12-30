@@ -1,0 +1,16 @@
+{
+  "$locale": "fi",
+  "gc.einsammeln": {
+    "title": "Poimiminen kulkuneuvoon (modi)",
+    "short": "Laittaa poimimasi tavarat suoraan vetämiisi kärryihin tai laivaasi.",
+    "body": "Modi tuo [[gc.einsammeln.cartcollect|poimimisen kulkuneuvoihin]]: mitä poimit, päätyy lähellä oleviin kärryihin tai laivaan, jossa on jo samaa materiaalia. Se kuuluu **GC Client** -pakettiin ([[gc.kern.stufe|taso]] 3 ”Vanilja+”) ja toimii vain sinulla; jos palvelin sallii vain alemman tason, se on siellä pois päältä.\n\nHakusäde, laivat, kärryt vain vedettäessä ja taukonäppäin asetat [[gc.option|GC Option -valikossa]]; koko modin voi kytkeä pois [[gc.modswitch|Modit]]-välilehdellä."
+  },
+  "gc.einsammeln.cartcollect": {
+    "title": "Poimiminen kulkuneuvoihin",
+    "short": "Poimittu materiaali menee lähellä oleviin kärryihin tai laivaan, jossa on jo samaa materiaalia.",
+    "body": "Kun poimit jotain, E-näppäimellä tai automaattisesti, modi etsii {gc_einsammeln_cartcollect_range} säteellä lähimmän kulkuneuvon, jossa on vapaata tilaa ja joka oletuksena sisältää jo samaa materiaalia: puuta puuhun, kiveä kiveen. Ilmoitus kertoo määrän ja kulkuneuvon.\n\nVain kulkuneuvot, joita pelisi juuri hallitsee, tulevat kyseeseen, kuten vetämäsi kärryt tai ohjaamasi laiva. Avoimet säiliöt ja automaatiolta lukitut säiliöt jäävät pois, samoin muiden pelaajien kulkuneuvot Guilds_Vehiclen alla. Varusteet, tehtäväesineet ja esineet, joilla on lisätietoja, menevät aina reppuusi.",
+    "aliases": [
+      "Kulkuneuvoon poimiminen"
+    ]
+  }
+}

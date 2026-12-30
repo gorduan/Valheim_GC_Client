@@ -1,0 +1,29 @@
+{
+  "$locale": "zh-tw",
+  "gc.vergleich": {
+    "title": "裝備比較（模組）",
+    "short": "在提示旁顯示你目前穿戴的裝備，以及裝備該物品後會有哪些改變。",
+    "body": "此模組新增[[gc.vergleich.compare|裝備比較]]：當你指向裝備時，旁邊會顯示你穿戴的東西，以及裝備後會有什麼改變。它屬於 **GC Client** 套件（[[gc.kern.stufe|等級]] 1「極度原版」），只改變顯示，只在你這端運作，因此在每個伺服器上都有效。\n\n在 [[gc.option|GC Option 選單]]中，你主要設定的是[[gc.vergleich.compare_mode|比較何時出現]]；整個模組可在[[gc.modswitch|模組]]分頁中關閉。",
+    "see": [
+      "gc.vergleich.values"
+    ]
+  },
+  "gc.vergleich.compare": {
+    "title": "裝備比較",
+    "short": "提示旁的「配備中」框：裝備後會取代什麼，增益為綠色，損失為紅色。",
+    "body": "當你在物品欄、寶箱或商人處指向武器、盾牌、服裝、飾品或彈藥時，提示旁會出現一個「配備中」框，顯示裝備它會取代什麼。頂部是[[gc.vergleich.values|差異]]，增益為綠色，損失為紅色，下方則可依你的喜好顯示被取代物品的完整提示。\n\n比較的是裝備前後的整套配置，並依 Valheim 的規則：雙手武器要與單手武器加盾牌合計比較，收起的武器視為已配備。如果該物品不會取代任何東西，就不會出現這個框。[[gc.vergleich.compare_mode|何時出現]]由你自己設定。",
+    "aliases": [
+      "裝備比較"
+    ]
+  },
+  "gc.vergleich.values": {
+    "title": "比較的數值",
+    "short": "「配備中」框所比較的內容：護甲、傷害、格擋、修正值、重量、套裝與效果。",
+    "body": "這個框只會列出裝備該物品後會改變的數值：\n- [[valheim.combat.armor|護甲]]以及對每種[[valheim.damage.overview|傷害類型]]的抗性\n- 每種類型的傷害，若有多項改變也會顯示總和；另外還有[[valheim.stat.stamina|體力]]、[[valheim.stat.eitr|巨蛇之毒]]與[[valheim.stat.health|生命值]]的消耗、[[valheim.combat.knockback|擊退]]與[[valheim.combat.backstab|背刺]]\n- [[valheim.combat.blockpower|格檔護甲]]、[[valheim.combat.blockforce|反彈值]]與[[valheim.combat.parrybonus|招架加成]]\n- [[valheim.item.movement|移動速度]]與其他裝備修正值，例如體力消耗，以及巨蛇之毒恢復\n- 重量與[[valheim.item.durability|耐久性]]\n- [[valheim.item.seteffect|設定效果]]以及新增或消失的效果\n\n所有數值都像遊戲中一樣計算。搭配 EpicLoot 時，魔法屬性也會計入，而這個框顯示期間，EpicLoot 自己的比較（左 Ctrl）會被略過。"
+  },
+  "gc.vergleich.compare_mode": {
+    "title": "何時顯示",
+    "short": "裝備比較是否一律出現、只在按住按鍵時出現，或是以按鍵開關。",
+    "body": "- **一律**（預設）：每次指向合適的物品時。\n- **按住**：只在你按住按鍵時，目前為 {gc_vergleich_compare_key}。\n- **切換**：按鍵會開啟或關閉[[gc.vergleich.compare|比較]]，並有訊息告訴你目前的狀態。\n\n切換只在物品欄或商人打開時有效，因為 Shift 同時也是衝刺。"
+  }
+}

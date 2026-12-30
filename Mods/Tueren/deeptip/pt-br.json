@@ -1,0 +1,35 @@
+{
+  "$locale": "pt-br",
+  "gc.tueren": {
+    "title": "Portas automáticas (mod)",
+    "short": "As portas abrem à sua frente e fecham atrás de você; em perigo, nada abre sozinho.",
+    "body": "O mod traz as [[gc.tueren.autodoor|portas automáticas]]: as portas abrem quando você chega e fecham atrás de você, exceto em [[gc.tueren.danger|perigo]]. Ele faz parte do pacote **GC Client** ([[gc.kern.stufe|nível]] 3 “Vanilla+”) e roda só do seu lado; se um servidor permite apenas um nível mais baixo, ele fica desligado lá.\n\nAs distâncias, as regras em caso de perigo e uma tecla para pausar são definidas no [[gc.option|menu GC Option]]; o mod inteiro pode ser desligado na aba [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.tueren.autodoor_enemy",
+      "gc.tueren.autodoor_danger"
+    ]
+  },
+  "gc.tueren.autodoor": {
+    "title": "Portas automáticas",
+    "short": "As portas abrem quando você se aproxima e fecham atrás de você, exceto em perigo.",
+    "body": "Quando você chega mais perto de uma porta do que {gc_tueren_autodoor_open}, ela abre; quando todos os jogadores estiverem mais longe do que {gc_tueren_autodoor_close}, o mod a fecha de novo, mas apenas portas que ele mesmo abriu. As portas são abertas como se fosse à mão, então todos veem o mesmo estado.\n\nEm [[gc.tueren.danger|perigo]], nada abre sozinho. Portas com chave, como em criptas, portas que não podem ser fechadas e portas dentro da proteção de outra pessoa nunca são usadas. Antes de teletransportar, morrer e sair do jogo, o mod fecha as portas que abriu.",
+    "aliases": [
+      "Portas automáticas"
+    ]
+  },
+  "gc.tueren.danger": {
+    "title": "Perigo (portas)",
+    "short": "Um inimigo está em alerta ou um ataque está em andamento perto de você: então nenhuma porta abre sozinha.",
+    "body": "Há perigo enquanto uma criatura hostil dentro da [[gc.tueren.autodoor_enemy|distância de inimigos]] está em alerta ou enfurecida, e durante um ataque perto de você, se **Pausar durante ataques** estiver ligado. Então as [[gc.tueren.autodoor|portas automáticas]] não abrem nada. Com [[gc.tueren.autodoor_danger|Fechar em caso de perigo]], as portas abertas pelo mod também se fecham assim que ninguém estiver na passagem."
+  },
+  "gc.tueren.autodoor_enemy": {
+    "title": "Distância de inimigos",
+    "short": "Sem automação enquanto um inimigo em alerta estiver neste raio.",
+    "body": "Atualmente {gc_tueren_autodoor_enemy}. Só contam criaturas hostis que estão em alerta ou enfurecidas; animais domesticados e animais que apenas fogem, como cervos e lebres, nunca contam. 0 desliga a verificação de inimigos; os ataques ainda contam se **Pausar durante ataques** estiver ligado."
+  },
+  "gc.tueren.autodoor_danger": {
+    "title": "Fechar em caso de perigo",
+    "short": "Em perigo, as portas abertas pelo mod fecham assim que ninguém estiver na passagem.",
+    "body": "Quem estiver a menos de 1,2 m da porta está na passagem, e para essa pessoa ela permanece aberta. Portas que você abriu à mão ficam como estão. Desligado: em [[gc.tueren.danger|perigo]] nada mais abre, mas portas abertas só fecham quando todos estiverem mais longe do que {gc_tueren_autodoor_close}."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$locale": "no",
+  "gc.vernichten": {
+    "title": "Ødelegg",
+    "short": "Ødelegger gjenstander med en knapp ved inventaret eller en tast, etter en bekreftelse.",
+    "body": "Modden legger til en knapp for å [[gc.vernichten.trash|ødelegge gjenstander]] ved inventaret og en tast for det; utstyrte og låste gjenstander er beskyttet. Den hører til pakken **GC Client** ([[gc.kern.stufe|nivå]] 2 «Vanilla») og kjører bare hos deg; tillater en server bare et lavere nivå, er den av der.\n\nBekreftelse, knapp og tast stilles inn i [[gc.option|GC Option-menyen]]; hele modden kan slås av i fanen [[gc.modswitch|Modder]]."
+  },
+  "gc.vernichten.trash": {
+    "title": "Ødelegg gjenstander",
+    "short": "«Ødelegg»-knapp ved inventaret og en tast over en gjenstand; aldri utstyrte eller låste gjenstander.",
+    "body": "Plukk opp en gjenstand med musen og klikk på «Ødelegg»-knappen ved inventaret, eller pek på en gjenstand i inventaret ditt eller en åpen kiste og trykk tasten (standard Delete, for øyeblikket {gc_vernichten_trash_key}). Knappen ødelegger mengden du plukket opp, tasten hele stabelen.\n\nSom standard kommer en bekreftelse først, fordi ødelagte gjenstander er borte for godt. Ta av utstyrte gjenstander først; låste gjenstander kan aldri ødelegges."
+  }
+}

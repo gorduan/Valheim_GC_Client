@@ -1,0 +1,21 @@
+{
+  "$locale": "is",
+  "gc.traglimit": {
+    "title": "Burðarmörk (mod)",
+    "short": "Tekur aðeins það sem þú getur enn borið við upptöku og með Ctrl+smelli í kistum.",
+    "body": "Modið bætir við [[gc.traglimit.carrylimit|burðarmörkum]]: þú tekur aðeins eins mikið af stafla og þú getur enn borið, og afgangurinn helst þar sem hann er. Það tilheyrir pakkanum **GC Client** ([[gc.kern.stufe|stig]] 2 „Vanilla“) og keyrir aðeins hjá þér; ef netþjónn leyfir aðeins lægra stig er slökkt á því þar.\n\n[[gc.traglimit.carrylimit_mode|Hvenær það gildir]] er stillt í [[gc.option|GC Option valmyndinni]]; hægt er að slökkva á öllu modinu á flipanum [[gc.modswitch|Mods]]."
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "Burðarmörk",
+    "short": "Tekur aðeins eins mikið af stafla og þú getur enn borið; afgangurinn helst þar sem hann er.",
+    "body": "Vanilla tekur alltaf allan stafla með E, jafnvel þótt þú sért [[valheim.status.encumbered|íþyngd(ur)]] á eftir. Með burðarmörkum fer aðeins sá hluti í eignaskrána þína sem enn kemst undir [[valheim.stat.carryweight|burðargetu]] þína; skilaboð nefna afganginn sem varð eftir.\n\nÁ jörðinni gilda þau eftir [[gc.traglimit.carrylimit_mode|hamnum]], sjálfgefið með Shift+E. Í kistum tekur Ctrl+vinstri smellur, ef kveikt er á því, aðeins eins mikið og þú getur borið og skilur afganginn eftir í kistunni. Í hömunum Víxla og Alltaf getur sjálfvirk upptaka líka tekið hlutastafla í stað þess að skilja eftir stafla sem eru of þungir.",
+    "aliases": [
+      "burðarmörk"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "Hvenær virkt",
+    "short": "Haltu inni, Víxla eða Alltaf: hvenær burðarmörk gilda um upptöku.",
+    "body": "- **Haltu inni** (sjálfgefið): aðeins meðan lykillinn er haldinn, núna {gc_traglimit_carrylimit_key}; með Shift þýðir það Shift+E.\n- **Víxla:** lykillinn kveikir og slekkur á [[gc.traglimit.carrylimit|burðarmörkum]], en aðeins meðan eignaskráin er opin, því Shift er líka að hlaupa.\n- **Alltaf:** hver upptaka virðir burðarmörkin.\n\nCtrl+vinstri smellur í kistum virkar í öllum hömum. Hlutastaflar úr sjálfvirkri upptöku gerast aðeins í hömunum Víxla og Alltaf, annars myndi hvert hlaup með Shift taka upp hlutastafla."
+  }
+}

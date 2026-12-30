@@ -1,0 +1,21 @@
+{
+  "$locale": "is",
+  "gc.sortieren": {
+    "title": "Röðun",
+    "short": "Raðar eignaskránni þinni og opnum kistum með hnappi eða lykli.",
+    "body": "Modið bætir við [[gc.sortieren.sort|raða]]-hnöppum við eignaskrána og kistur; læstir hlutir og flýtistikan haldast á sínum stað. Það tilheyrir pakkanum **GC Client** ([[gc.kern.stufe|stig]] 2 „Vanilla“) og keyrir aðeins hjá þér; ef netþjónn leyfir aðeins lægra stig er slökkt á því þar.\n\nRöð, flýtistika, stafla og lyklar eru stillt í [[gc.option|GC Option valmyndinni]]; hægt er að slökkva á öllu modinu á flipanum [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.sortieren.sort_mode"
+    ]
+  },
+  "gc.sortieren.sort": {
+    "title": "Raða",
+    "short": "Hnappar „Raða“ fyrir eignaskrá og kistur; flýtistika og læstir hlutir haldast á sínum stað.",
+    "body": "Eignaskráin þín og hver opin kista fá hnappinn „Raða“, og ef þú vilt líka lykil fyrir hvort um sig. [[gc.sortieren.sort_mode|Röðina]] má velja; ef kveikt er á því eru hlutastaflar af eins hlutum sameinaðir í fulla stafla.\n\nLæstir hlutir halda plássi sínu, og í eignaskránni líka flýtistikan (efsta röðin) ef þú vilt. Hlutir með aukagögn eins og EpicLoot galdra eru aldrei sameinaðir. Ef niðurstaðan gengur ekki nákvæmlega upp helst allt eins og það var."
+  },
+  "gc.sortieren.sort_mode": {
+    "title": "Raða eftir",
+    "short": "Röð við röðun: flokkur, nafn, þyngd eða virði.",
+    "body": "- **Flokkur** (sjálfgefið): vopn, skyldir, verkfæri og kyndlar, svo brynjur, skartgripir, skotfæri, neysluvörur, fiskur, efni, veiðigripir og allt annað; innan flokks eftir nafni og gæðum.\n- **Nafn:** í stafrófsröð á tungumálinu þínu, hærri gæði fyrst.\n- **Þyngd:** þyngstu staflarnir fyrst (þyngd sinnum magn).\n- **Virði:** verðmætustu staflarnir fyrst (virði sinnum magn).\n\nStaflar með sömu þyngd eða virði eru raðaðir eftir nafni."
+  }
+}

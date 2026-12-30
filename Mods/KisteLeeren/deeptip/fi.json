@@ -1,0 +1,13 @@
+{
+  "$locale": "fi",
+  "gc.kisteleeren": {
+    "title": "Tyhjennä arkku",
+    "short": "Shift+E arkulla ottaa kaiken ulos avaamatta sitä.",
+    "body": "Modi tuo [[gc.kisteleeren.quicktake|tyhjentämisen Shift+E:llä]]: pidä Shiftiä pohjassa ja käytä säiliötä, niin se tyhjenee avaamatta sen ikkunaa. Se kuuluu **GC Client** -pakettiin ([[gc.kern.stufe|taso]] 2 ”Vanilja”) ja toimii vain sinulla; jos palvelin sallii vain alemman tason, se on siellä pois päältä.\n\nNäppäimen asetat [[gc.option|GC Option -valikossa]]; koko modin voi kytkeä pois [[gc.modswitch|Modit]]-välilehdellä."
+  },
+  "gc.kisteleeren.quicktake": {
+    "title": "Tyhjennä arkku Shift+E:llä",
+    "short": "Pidä Shiftiä pohjassa ja käytä arkkua, kärryjä tai laivaa: ottaa kaiken avaamatta.",
+    "body": "Pidä näppäintä pohjassa (nyt {gc_kisteleeren_quicktake_key}) ja käytä säiliötä E:llä: ikkunan sijaan modi ottaa ulos kaiken, mikä mahtuu reppuusi, ja ilmoittaa, kuinka monta esinettä se otti. Pelkkä E avaa kuten tavallisesti, E pohjassa asettaa pinot kuten vanillassa, ja jos saavut pikajuoksussa, arkku aukeaa normaalisti.\n\nSamat säännöt kuin avattaessa pätevät, esimerkiksi suojeluskivet ja yksityisyys. Lukitut esineet jäävät arkkuun, ja yhdistetyistä arkuista tyhjenee vain se, jota katsot."
+  }
+}

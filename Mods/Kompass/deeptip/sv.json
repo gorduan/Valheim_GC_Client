@@ -1,0 +1,40 @@
+{
+  "$locale": "sv",
+  "gc.kompass": {
+    "title": "Kompass (mod)",
+    "short": "Kompassfält högst upp på skärmen med kartmarkörer, andra spelare och ett gyllene mål.",
+    "body": "Modden lägger till [[gc.kompass.compass|kompassen]] högst upp på skärmen, med ditt [[gc.kompass.target|kompassmål]] och andra spelares [[gc.kompass.pings|pingar]]. Den tillhör paketet **GC Client** ([[gc.kern.stufe|nivå]] 1 ”Mycket vanilla”), ändrar bara visningen, körs bara hos dig och fungerar därför på varje server.\n\nStorlek, synfält, räckvidd och vad den visar ställs in i [[gc.option|menyn GC Option]]; hela modden kan stängas av i fliken [[gc.modswitch|Moddar]].",
+    "see": [
+      "gc.kompass.compass_focus_key",
+      "gc.kompass.compass_offset"
+    ]
+  },
+  "gc.kompass.compass": {
+    "title": "Kompass",
+    "short": "Fält högst upp på skärmen med väderstreck, kartmarkörer, andra spelare och ditt mål.",
+    "body": "I den riktning du tittar visar fältet väderstrecken och markörerna från din karta, även handlare och andra platser med en kartikon, och andra spelare som syns på kartan. Ditt [[gc.kompass.target|mål]] och [[gc.kompass.pings|pingar]] är alltid markerade; andra markörer blir mindre och svagare med avståndet och döljs bortom {gc_kompass_compass_range}.\n\nDet som är avstängt i kartfiltret döljs också här, och avbockade markörer visas bara om du vill. I världar utan karta återstår bara väderstrecken. Kompassen försvinner med HUD:en och medan den stora kartan eller den stora [[gc.dungeonkarte.dungeonmap|kryptakartan]] är öppen."
+  },
+  "gc.kompass.target": {
+    "title": "Kompassmål",
+    "short": "En kartmarkör som är guld på kartan och alltid markerad på kompassen.",
+    "body": "Håll in [[gc.kompass.compass_focus_key|målknappen]] (just nu {gc_kompass_compass_focus_key}) och klicka på en markör på den stora kartan: den blir ditt mål, guld på kartan och alltid markerad på [[gc.kompass.compass|kompassen]], även bortom räckvidden. Om målet är bakom dig sitter det vid kanten med « eller ».\n\nEtt nytt klick med tangenten på målet eller på en tom plats tar bort det; utan tangenten bockar ett klick av markören som vanligt. Målet sparas på karaktären, separat för varje värld. En annan spelare som mål hittas via namn och väntar medan spelaren är offline.",
+    "aliases": [
+      "Kompassmål"
+    ]
+  },
+  "gc.kompass.pings": {
+    "title": "Pingar",
+    "short": "Markörer som spelare sätter med mellersta musknappen på kartan; blå på kompassen.",
+    "body": "När någon klickar på kartan med mellersta musknappen visar Valheim en ping där i ungefär 5 sekunder. Under den tiden markerar [[gc.kompass.compass|kompassen]] den i blått, med dess namn och, om du vill, dess avstånd. Precis som [[gc.kompass.target|målet]] visas den oavsett räckvidd."
+  },
+  "gc.kompass.compass_focus_key": {
+    "title": "Tangent: välj mål",
+    "short": "Håll in den här tangenten och klicka på en markör på den stora kartan: den blir ditt kompassmål.",
+    "body": "Just nu {gc_kompass_compass_focus_key}. Med tangenten hållen gör ett klick på en markör på den stora kartan den till ditt [[gc.kompass.target|mål]], och ett klick på målet eller en tom plats tar bort det. Utan en tangent kan inget mål väljas."
+  },
+  "gc.kompass.compass_offset": {
+    "title": "Avstånd från toppen",
+    "short": "Hur långt kompassfältet sitter från skärmens överkant.",
+    "body": "Just nu {gc_kompass_compass_offset}. Boss- och räd-fälten högst upp i mitten trycker själva ner [[gc.kompass.compass|kompassen]] i stället för att täcka den; du behöver bara det här avståndet om fältet täcker något annat."
+  }
+}

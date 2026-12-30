@@ -1,0 +1,18 @@
+{
+  "$locale": "sk",
+  "gc.umkreisernte": {
+    "title": "Zber v okruhu (mod)",
+    "short": "Naraz zožne rastliny a všetko zberateľné rovnakého druhu naokolo.",
+    "body": "Mod pridáva [[gc.umkreisernte.massharvest|zber v okruhu]]: držanie E nazbiera naokolo viac toho istého druhu. Patrí do balíka **GC Client** ([[gc.kern.stufe|úroveň]] 3 „Vanilla+“) a beží len u teba; ak server povoľuje len nižšiu úroveň, je tam vypnutý.\n\nPolomer, množstvo na krok a to, čo sa zahrnie, nastavíš v [[gc.option|menu GC Option]]; celý mod sa dá vypnúť na karte [[gc.modswitch|Mods]]."
+  },
+  "gc.umkreisernte.massharvest": {
+    "title": "Zber v okruhu",
+    "short": "Držanie E nad niečím zberateľným nazbiera naokolo viac toho istého druhu.",
+    "body": "Ak podržíš E nad rastlinou alebo niečím iným zberateľným, každý krok zberu (každých 0,2 s) navyše vezme až {gc_umkreisernte_massharvest_max} rovnakých objektov v okruhu {gc_umkreisernte_massharvest_radius}. Počíta sa vždy len ten istý druh: E na zlate nazbiera len zlato, E na jačmeni len jačmeň.\n\nPoľné plodiny fungujú vždy, [[gc.umkreisernte.massharvest_all|všetko ostatné zberateľné]] len ak je zapnuté. Kým je zapnuté **Len pri držaní**, jedno stlačenie E zožne ako vo vanille len jeden objekt."
+  },
+  "gc.umkreisernte.massharvest_all": {
+    "title": "Všetko zberateľné",
+    "short": "Nielen plodiny: aj kríky, divoké rastliny, huby, kamene, konáre, poklady a predmety na zemi.",
+    "body": "Zap.: [[gc.umkreisernte.massharvest|zber v okruhu]] vezme všetko, čo sa dá zobrať cez E, aj kremeň, korisť v táboroch a predmety na zemi, ktoré Valheim pri držanom E inak nezdvihne. Vyp.: len plodiny, teda to, čo rastie zo zasadených semien. Počíta sa vždy len druh, na ktorý mieriš."
+  }
+}

@@ -139,12 +139,13 @@ internal static class Plugin
 		int amount = fromDrag ? InventoryGui.instance.m_dragAmount : item.m_stack;
 		amount = Mathf.Clamp(amount, 1, item.m_stack);
 		string name = Localization.instance.Localize(item.m_shared.m_name);
-		if (!Confirm.Value)
+		string? warning = GcHooks.GetDestroyWarning(item); // z. B. Seelenstein: sein Tier stirbt mit (Gorduan, 30.12.2026)
+		if (!Confirm.Value && warning == null)
 		{
 			Execute(inventory, item, amount);
 			return;
 		}
-		UnifiedPopup.Push(new YesNoPopup(GcLoc.Get("gct_confirm_title"), GcLoc.Get("gct_confirm_text", amount, name),
+		UnifiedPopup.Push(new YesNoPopup(GcLoc.Get("gct_confirm_title"), GcLoc.Get("gct_confirm_text", amount, name) + (warning != null ? "\n" + warning : ""),
 			() =>
 			{
 				UnifiedPopup.Pop();
@@ -174,6 +175,7 @@ internal static class Plugin
 			inventory.RemoveItem(item, amount);
 		}
 		inventory.Changed();
+		GcHooks.TellItemDestroyed(item);
 		Gc.TopLeft(GcLoc.Get("gct_done", amount, name));
 		Log.LogInfo($"{amount}x {item.m_shared.m_name} vernichtet.");
 	}

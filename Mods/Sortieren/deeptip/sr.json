@@ -1,0 +1,21 @@
+{
+  "$locale": "sr",
+  "gc.sortieren": {
+    "title": "Sortiranje (mod)",
+    "short": "Sortira inventar i otvorene sanduke dugmetom ili tasterom.",
+    "body": "Mod dodaje dugmad za [[gc.sortieren.sort|sortiranje]] na inventar i sanduke; zaključani predmeti i brza traka ostaju gde jesu. Pripada paketu **GC Client** ([[gc.kern.stufe|nivo]] 2 „Vanilla“) i radi samo kod tebe; ako server dozvoljava samo niži nivo, tamo je isključen.\n\nRedosled, brzu traku, gomile i tastere podešavaš u [[gc.option|meniju GC Option]]; ceo mod se može isključiti na kartici [[gc.modswitch|Modovi]].",
+    "see": [
+      "gc.sortieren.sort_mode"
+    ]
+  },
+  "gc.sortieren.sort": {
+    "title": "Sortiraj",
+    "short": "Dugmad „Sortiraj“ za inventar i sanduke; brza traka i zaključani predmeti ostaju na mestu.",
+    "body": "Tvoj inventar i svaki otvoreni sanduk dobijaju dugme „Sortiraj“, a po želji i po jedan taster. [[gc.sortieren.sort_mode|Redosled]] se može birati; ako je uključeno, nepotpune gomile istih predmeta spajaju se u pune gomile.\n\nZaključani predmeti zadržavaju svoje mesto, a u inventaru po želji i brza traka (gornji red). Predmeti sa dodatnim podacima poput EpicLoot magije nikad se ne spajaju. Ako se rezultat ne slaže tačno, sve ostaje kako je bilo."
+  },
+  "gc.sortieren.sort_mode": {
+    "title": "Sortiraj po",
+    "short": "Redosled pri sortiranju: kategorija, ime, težina ili vrednost.",
+    "body": "- **Kategorija** (podrazumevano): oružje, štitovi, alati i baklje, zatim oklop, nakit, municija, potrošno, riba, materijali, trofeji i sve ostalo; unutar kategorije po imenu i kvalitetu.\n- **Ime:** abecedno na tvom jeziku, viši kvalitet prvi.\n- **Težina:** najteže gomile prve (težina puta količina).\n- **Vrednost:** najvrednije gomile prve (vrednost puta količina).\n\nGomile iste težine ili vrednosti poređane su po imenu."
+  }
+}

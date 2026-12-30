@@ -1,0 +1,40 @@
+{
+  "$locale": "pt-br",
+  "gc.kompass": {
+    "title": "Bússola (mod)",
+    "short": "Barra de bússola no topo da tela com marcadores do mapa, outros jogadores e um alvo dourado.",
+    "body": "O mod traz a [[gc.kompass.compass|bússola]] no topo da tela, com o seu [[gc.kompass.target|alvo da bússola]] e as [[gc.kompass.pings|marcações]] de outros jogadores. Ele faz parte do pacote **GC Client** ([[gc.kern.stufe|nível]] 1 “Muito vanilla”), só altera a exibição, roda só do seu lado e por isso funciona em qualquer servidor.\n\nO tamanho, o campo de visão, o alcance e o que ela mostra são definidos no [[gc.option|menu GC Option]]; o mod inteiro pode ser desligado na aba [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.kompass.compass_focus_key",
+      "gc.kompass.compass_offset"
+    ]
+  },
+  "gc.kompass.compass": {
+    "title": "Bússola",
+    "short": "Barra no topo da tela com pontos cardeais, marcadores do mapa, outros jogadores e o seu alvo.",
+    "body": "Na direção em que você olha, a barra mostra os pontos cardeais e os marcadores do seu mapa, também comerciantes e outros locais com um ícone no mapa, e outros jogadores visíveis no mapa. O seu [[gc.kompass.target|alvo]] e as [[gc.kompass.pings|marcações]] ficam sempre destacados; os outros marcadores ficam menores e mais esmaecidos com a distância e são ocultados além de {gc_kompass_compass_range}.\n\nO que está desligado no filtro do mapa também fica oculto aqui, e marcadores conferidos só aparecem se você quiser. Em mundos sem mapa, restam apenas as direções. A bússola desaparece junto com a HUD e enquanto o mapa grande ou o grande [[gc.dungeonkarte.dungeonmap|mapa de masmorras]] está aberto."
+  },
+  "gc.kompass.target": {
+    "title": "Alvo da bússola",
+    "short": "Um marcador do mapa que fica dourado no mapa e sempre destacado na bússola.",
+    "body": "Segure a [[gc.kompass.compass_focus_key|tecla de alvo]] (atualmente {gc_kompass_compass_focus_key}) e clique em um marcador no mapa grande: ele vira o seu alvo, dourado no mapa e sempre destacado na [[gc.kompass.compass|bússola]], mesmo além do alcance. Se o alvo estiver atrás de você, ele fica na borda com « ou ».\n\nOutro clique com a tecla no alvo ou em um lugar vazio o remove; sem a tecla, um clique confere o marcador como de costume. O alvo é salvo no personagem, separado por mundo. Outro jogador como alvo é encontrado pelo nome e fica aguardando enquanto estiver offline.",
+    "aliases": [
+      "Alvo da bússola"
+    ]
+  },
+  "gc.kompass.pings": {
+    "title": "Marcações",
+    "short": "Marcadores que os jogadores colocam no mapa com o botão do meio do mouse; azuis na bússola.",
+    "body": "Quando alguém clica no mapa com o botão do meio do mouse, Valheim mostra ali uma marcação por cerca de 5 segundos. Durante esse tempo, a [[gc.kompass.compass|bússola]] a destaca em azul, com o nome e, se você quiser, a distância. Assim como o [[gc.kompass.target|alvo]], ela aparece independentemente do alcance."
+  },
+  "gc.kompass.compass_focus_key": {
+    "title": "Tecla: escolher alvo",
+    "short": "Segure esta tecla e clique em um marcador no mapa grande: ele vira o seu alvo da bússola.",
+    "body": "Atualmente {gc_kompass_compass_focus_key}. Com a tecla pressionada, clicar em um marcador no mapa grande o transforma no seu [[gc.kompass.target|alvo]], e clicar no alvo ou em um lugar vazio o remove. Sem uma tecla, não é possível escolher um alvo."
+  },
+  "gc.kompass.compass_offset": {
+    "title": "Distância do topo",
+    "short": "A que distância a barra da bússola fica da borda superior da tela.",
+    "body": "Atualmente {gc_kompass_compass_offset}. As barras de chefe e de ataque no centro superior empurram a [[gc.kompass.compass|bússola]] para baixo por conta própria, em vez de cobri-la; você só precisa dessa distância se a barra cobrir outra coisa."
+  }
+}

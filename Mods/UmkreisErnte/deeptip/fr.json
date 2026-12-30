@@ -1,0 +1,18 @@
+{
+  "$locale": "fr",
+  "gc.umkreisernte": {
+    "title": "Récolte de zone (mod)",
+    "short": "Récolte d'un coup les plantes et tout ce qui peut être collecté de même sorte autour de vous.",
+    "body": "Le mod ajoute la [[gc.umkreisernte.massharvest|récolte de zone]] : maintenir E rassemble davantage d'éléments de même sorte autour de vous. Il fait partie du paquet **GC Client** ([[gc.kern.stufe|niveau]] 3 « Vanilla+ ») et ne fonctionne que de votre côté ; si un serveur n'autorise qu'un niveau inférieur, il y est désactivé.\n\nLe rayon, la quantité par étape et ce qui est inclus se règlent dans le [[gc.option|menu GC Option]] ; le mod peut être entièrement désactivé dans l'onglet [[gc.modswitch|Mods]]."
+  },
+  "gc.umkreisernte.massharvest": {
+    "title": "Récolte de zone",
+    "short": "Maintenir E sur un élément à collecter en rassemble d'autres de même sorte autour.",
+    "body": "Si vous maintenez E sur une plante ou sur tout autre élément à collecter, chaque étape de récolte (toutes les 0,2 s) prend en plus jusqu'à {gc_umkreisernte_massharvest_max} objets identiques dans un rayon de {gc_umkreisernte_massharvest_radius}. Seule la même sorte compte : E sur de l'or ne rassemble que de l'or, E sur de l'orge que de l'orge.\n\nLes cultures fonctionnent toujours, [[gc.umkreisernte.massharvest_all|tout le reste à collecter]] seulement si l'option est activée. Tant que **Seulement en maintenant la touche** est activé, une simple pression sur E ne récolte qu'un seul objet, comme dans Vanilla."
+  },
+  "gc.umkreisernte.massharvest_all": {
+    "title": "Tout ce qui est à collecter",
+    "short": "Pas seulement les cultures : aussi buissons, plantes sauvages, champignons, pierres, branches, trésors et objets au sol.",
+    "body": "Activé : la [[gc.umkreisernte.massharvest|récolte de zone]] prend tout ce que vous pouvez collecter avec E, y compris le silex, le butin des camps et les objets au sol, que Valheim ne ramasse sinon pas lorsque E est maintenu. Désactivé : seulement les cultures, c'est-à-dire ce qui pousse à partir de graines plantées. Seule la sorte que vous visez compte."
+  }
+}

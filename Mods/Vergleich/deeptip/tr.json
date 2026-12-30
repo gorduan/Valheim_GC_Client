@@ -1,0 +1,29 @@
+{
+  "$locale": "tr",
+  "gc.vergleich": {
+    "title": "Ekipman karşılaştırması (mod)",
+    "short": "İpucunun yanında ne giydiğini ve eşyayı kuşanırsan neyin değiştiğini gösterir.",
+    "body": "Mod, [[gc.vergleich.compare|ekipman karşılaştırmasını]] ekler: bir ekipmanın üzerine geldiğinde yanındaki bir kutu neyi kuşandığını ve onu kuşanırsan neyin değiştiğini gösterir. **GC Client** paketine ([[gc.kern.stufe|seviye]] 1 “Çok vanilla”) aittir, yalnızca görüntüyü değiştirir, yalnızca senin tarafında çalışır ve bu yüzden her sunucuda çalışır.\n\n[[gc.option|GC Option menüsünde]] esas olarak [[gc.vergleich.compare_mode|karşılaştırmanın ne zaman görüneceğini]] ayarlarsın; modun tamamı [[gc.modswitch|Modlar]] sekmesinden kapatılabilir.",
+    "see": [
+      "gc.vergleich.values"
+    ]
+  },
+  "gc.vergleich.compare": {
+    "title": "Ekipman karşılaştırması",
+    "short": "İpucunun yanında bir “Kuşanılmış” kutusu: kuşanmak neyin yerini alırdı, kazançlar yeşil, kayıplar kırmızı.",
+    "body": "Envanterinde, bir sandıkta ya da bir tüccarda bir silahın, kalkanın, giysinin, takının ya da cephanenin üzerine geldiğinde ipucunun yanında, onu kuşanmanın neyin yerini alacağını gösteren bir “Kuşanılmış” kutusu belirir. En üstte [[gc.vergleich.values|farklar]] bulunur, kazançlar yeşil, kayıplar kırmızı, altlarında istersen yerine geçen eşyanın tam ipucu.\n\nTüm donanımın öncesi ve sonrası Valheim'in kurallarına göre karşılaştırılır: çift elli bir silah, tek elli silah ve kalkanın toplamına karşı sayılır ve kınındaki silahlar kuşanılmış sayılır. Eşya hiçbir şeyin yerini almıyorsa kutu yoktur. [[gc.vergleich.compare_mode|Ne zaman görüneceği]] sana bağlıdır.",
+    "aliases": [
+      "Ekipman karşılaştırması"
+    ]
+  },
+  "gc.vergleich.values": {
+    "title": "Karşılaştırılan değerler",
+    "short": "“Kuşanılmış” kutusunun karşılaştırdığı: zırh, hasar, bloklama, çarpanlar, ağırlık, setler ve etkiler.",
+    "body": "Kutu yalnızca eşyayı kuşandığında değişen değerleri listeler:\n- [[valheim.combat.armor|zırh]] ve her [[valheim.damage.overview|hasar türüne]] direnç\n- tür başına hasar, birkaçı değişince toplam da; ayrıca [[valheim.stat.stamina|enerji]], [[valheim.stat.eitr|eitr]] ve [[valheim.stat.health|sağlık]] maliyetleri, [[valheim.combat.knockback|yere serme]] ve [[valheim.combat.backstab|arkadan bıçaklama]]\n- [[valheim.combat.blockpower|zırh bloklama]], [[valheim.combat.blockforce|darbe bloklama]] ve [[valheim.combat.parrybonus|savuşturma bonusu]]\n- [[valheim.item.movement|hareket hızı]] ve enerji kullanımı gibi diğer ekipman çarpanları, ayrıca eitr yenilenmesi\n- ağırlık ve [[valheim.item.durability|sağlamlık]]\n- [[valheim.item.seteffect|set etkileri]] ve kazanılan ya da kaybedilen etkiler\n\nHer şey oyundaki gibi hesaplanır. EpicLoot ile büyü de sayılır ve kutu gösterilirken EpicLoot'un kendi karşılaştırması (sol Ctrl) atlanır."
+  },
+  "gc.vergleich.compare_mode": {
+    "title": "Ne zaman gösterilir",
+    "short": "Ekipman karşılaştırmasının her zaman mı, yalnızca bir tuşa basılıyken mi çıktığı, yoksa bir tuşla açılıp kapandığı.",
+    "body": "- **Her zaman** (varsayılan): uygun bir eşyanın üzerine geldiğin her an.\n- **Basılı Tut:** yalnızca tuşa basılı tuttuğun sürece, şu an {gc_vergleich_compare_key}.\n- **Aç/Kapat:** tuş [[gc.vergleich.compare|karşılaştırmayı]] açıp kapatır ve bir mesaj sana durumunu söyler.\n\nAç/Kapat yalnızca envanter ya da bir tüccar açıkken çalışır, çünkü Shift aynı zamanda koşmadır."
+  }
+}

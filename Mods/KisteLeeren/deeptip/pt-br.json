@@ -1,0 +1,13 @@
+{
+  "$locale": "pt-br",
+  "gc.kisteleeren": {
+    "title": "Esvaziar baú",
+    "short": "Shift+E em um baú tira tudo sem abri-lo.",
+    "body": "O mod traz o [[gc.kisteleeren.quicktake|esvaziamento com Shift+E]]: segure Shift e use um contêiner para esvaziá-lo sem abrir a janela dele. Ele faz parte do pacote **GC Client** ([[gc.kern.stufe|nível]] 2 “Vanilla”) e roda só do seu lado; se um servidor permite apenas um nível mais baixo, ele fica desligado lá.\n\nA tecla é definida no [[gc.option|menu GC Option]]; o mod inteiro pode ser desligado na aba [[gc.modswitch|Mods]]."
+  },
+  "gc.kisteleeren.quicktake": {
+    "title": "Esvaziar um baú com Shift+E",
+    "short": "Segure Shift e use um baú, carrinho ou barco: pega tudo sem abrir.",
+    "body": "Segure a tecla (atualmente {gc_kisteleeren_quicktake_key}) e use um contêiner com E: em vez da janela, o mod tira tudo o que cabe no seu inventário e informa quantos itens pegou. Apenas E abre como de costume, segurar E coloca pilhas como no vanilla, e se você chegar correndo, o baú abre normalmente.\n\nValem as mesmas regras de abertura, como proteções e privacidade. Itens bloqueados ficam no baú, e com baús conectados só o que você está olhando é esvaziado."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$locale": "fr",
+  "gc.kompass": {
+    "title": "Boussole (mod)",
+    "short": "Barre de boussole en haut de l'écran avec marqueurs de la carte, autres joueurs et une cible dorée.",
+    "body": "Le mod ajoute la [[gc.kompass.compass|boussole]] en haut de l'écran, avec votre [[gc.kompass.target|cible de boussole]] et les [[gc.kompass.pings|pings]] des autres joueurs. Il fait partie du paquet **GC Client** ([[gc.kern.stufe|niveau]] 1 « Très vanilla »), ne modifie que l'affichage, ne fonctionne que de votre côté et s'applique donc sur n'importe quel serveur.\n\nLa taille, le champ de vision, la portée et ce qu'elle affiche se règlent dans le [[gc.option|menu GC Option]] ; le mod peut être entièrement désactivé dans l'onglet [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.kompass.compass_focus_key",
+      "gc.kompass.compass_offset"
+    ]
+  },
+  "gc.kompass.compass": {
+    "title": "Boussole",
+    "short": "Barre en haut de l'écran avec points cardinaux, marqueurs de la carte, autres joueurs et votre cible.",
+    "body": "Dans la direction où vous regardez, la barre affiche les points cardinaux et les marqueurs de votre carte, aussi les marchands et d'autres lieux dotés d'une icône de carte, ainsi que les autres joueurs visibles sur la carte. Votre [[gc.kompass.target|cible]] et les [[gc.kompass.pings|pings]] sont toujours mis en évidence ; les autres marqueurs deviennent plus petits et plus pâles avec la distance et sont masqués au-delà de {gc_kompass_compass_range}.\n\nCe qui est désactivé dans le filtre de la carte est aussi masqué ici, et les marqueurs cochés ne s'affichent que si vous le souhaitez. Dans les mondes sans carte, seuls les points cardinaux restent. La boussole disparaît avec l'interface et tant que la grande carte ou la grande [[gc.dungeonkarte.dungeonmap|carte du donjon]] est ouverte."
+  },
+  "gc.kompass.target": {
+    "title": "Cible de boussole",
+    "short": "Un marqueur de la carte, doré sur la carte et toujours mis en évidence sur la boussole.",
+    "body": "Maintenez la [[gc.kompass.compass_focus_key|touche de cible]] (actuellement {gc_kompass_compass_focus_key}) et cliquez sur un marqueur de la grande carte : il devient votre cible, dorée sur la carte et toujours mise en évidence sur la [[gc.kompass.compass|boussole]], même au-delà de la portée. Si la cible est derrière vous, elle se trouve au bord avec « ou ».\n\nUn nouveau clic avec la touche sur la cible ou sur un endroit vide la retire ; sans la touche, un clic coche le marqueur comme d'habitude. La cible est enregistrée sur le personnage, séparément pour chaque monde. Un autre joueur comme cible est retrouvé par son nom et attend tant qu'il est hors ligne.",
+    "aliases": [
+      "cible de boussole"
+    ]
+  },
+  "gc.kompass.pings": {
+    "title": "Pings",
+    "short": "Marqueurs que les joueurs posent avec le bouton central de la souris sur la carte ; bleus sur la boussole.",
+    "body": "Lorsque quelqu'un clique sur la carte avec le bouton central de la souris, Valheim affiche un ping à cet endroit pendant environ 5 secondes. Pendant ce temps, la [[gc.kompass.compass|boussole]] le met en évidence en bleu, avec son nom et, si vous le souhaitez, sa distance. Comme la [[gc.kompass.target|cible]], il apparaît quelle que soit la portée."
+  },
+  "gc.kompass.compass_focus_key": {
+    "title": "Touche : choisir la cible",
+    "short": "Maintenez cette touche et cliquez sur un marqueur de la grande carte : il devient votre cible de boussole.",
+    "body": "Actuellement {gc_kompass_compass_focus_key}. Touche maintenue, un clic sur un marqueur de la grande carte en fait votre [[gc.kompass.target|cible]], et un clic sur la cible ou sur un endroit vide la retire. Sans touche, aucune cible ne peut être choisie."
+  },
+  "gc.kompass.compass_offset": {
+    "title": "Distance depuis le haut",
+    "short": "À quelle distance du bord supérieur de l'écran se trouve la barre de la boussole.",
+    "body": "Actuellement {gc_kompass_compass_offset}. Les barres de boss et de raid, en haut au centre, repoussent d'elles-mêmes la [[gc.kompass.compass|boussole]] vers le bas au lieu de la couvrir ; vous n'avez besoin de cette distance que si la barre couvre autre chose."
+  }
+}

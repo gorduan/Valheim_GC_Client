@@ -1,0 +1,40 @@
+{
+  "$locale": "pl",
+  "gc.kompass": {
+    "title": "Kompas (mod)",
+    "short": "Pasek kompasu u góry ekranu ze znacznikami mapy, innymi graczami i złotym celem.",
+    "body": "Mod dodaje [[gc.kompass.compass|kompas]] u góry ekranu, z twoim [[gc.kompass.target|celem kompasu]] i [[gc.kompass.pings|pingami]] innych graczy. Należy do pakietu **GC Client** ([[gc.kern.stufe|poziom]] 1 „Bardzo vanilla”), zmienia tylko wyświetlanie, działa wyłącznie po twojej stronie i dlatego sprawdza się na każdym serwerze.\n\nRozmiar, pole widzenia, zasięg i to, co pokazuje, ustawiasz w [[gc.option|menu GC Option]]; cały mod można wyłączyć w zakładce [[gc.modswitch|Mody]].",
+    "see": [
+      "gc.kompass.compass_focus_key",
+      "gc.kompass.compass_offset"
+    ]
+  },
+  "gc.kompass.compass": {
+    "title": "Kompas",
+    "short": "Pasek u góry ekranu ze stronami świata, znacznikami mapy, innymi graczami i twoim celem.",
+    "body": "Pasek pokazuje w kierunku, w którym patrzysz, strony świata i znaczniki twojej mapy, także kupców i inne miejsca z ikoną na mapie oraz innych graczy widocznych na mapie. Twój [[gc.kompass.target|cel]] i [[gc.kompass.pings|pingi]] są w nim zawsze wyróżnione; inne znaczniki z odległością stają się mniejsze i bledsze, a poza {gc_kompass_compass_range} ich nie ma.\n\nCo jest wyłączone w filtrze mapy, jest ukryte także tutaj, a odhaczone znaczniki pokazuje tylko na życzenie. W światach bez mapy zostają tylko strony świata. Kompas znika razem z HUD-em oraz gdy otwarta jest duża mapa lub duża [[gc.dungeonkarte.dungeonmap|mapa lochów]]."
+  },
+  "gc.kompass.target": {
+    "title": "Cel kompasu",
+    "short": "Znacznik mapy, który jest złoty na mapie i zawsze wyróżniony na kompasie.",
+    "body": "Przytrzymaj [[gc.kompass.compass_focus_key|klawisz celu]] (obecnie {gc_kompass_compass_focus_key}) i kliknij znacznik na dużej mapie: stanie się twoim celem, złotym na mapie i zawsze wyróżnionym na [[gc.kompass.compass|kompasie]], także poza zasięgiem. Jeśli cel jest za tobą, stoi na krawędzi z « lub ».\n\nKolejne kliknięcie z klawiszem na celu lub na pustym miejscu usuwa go; bez klawisza kliknięcie odhacza znacznik jak zwykle. Cel jest zapisywany w postaci, osobno dla każdego świata. Inny gracz jako cel jest odnajdywany po imieniu i czeka, dopóki jest offline.",
+    "aliases": [
+      "Cel kompasu"
+    ]
+  },
+  "gc.kompass.pings": {
+    "title": "Pingi",
+    "short": "Znaczniki, które gracze ustawiają na mapie środkowym przyciskiem myszy; na kompasie niebieskie.",
+    "body": "Gdy ktoś kliknie mapę środkowym przyciskiem myszy, Valheim pokazuje tam ping przez około 5 sekund. W tym czasie [[gc.kompass.compass|kompas]] wyróżnia go na niebiesko, z nazwą i, jeśli chcesz, z odległością. Tak jak [[gc.kompass.target|cel]], pojawia się niezależnie od zasięgu."
+  },
+  "gc.kompass.compass_focus_key": {
+    "title": "Klawisz: wybór celu",
+    "short": "Przytrzymaj ten klawisz i kliknij znacznik na dużej mapie: stanie się celem kompasu.",
+    "body": "Obecnie {gc_kompass_compass_focus_key}. Przy przytrzymanym klawiszu kliknięcie znacznika na dużej mapie czyni go twoim [[gc.kompass.target|celem]], a kliknięcie celu lub pustego miejsca go usuwa. Bez klawisza nie można wybrać celu."
+  },
+  "gc.kompass.compass_offset": {
+    "title": "Odstęp od górnej krawędzi",
+    "short": "Jak daleko pasek kompasu znajduje się od górnej krawędzi ekranu.",
+    "body": "Obecnie {gc_kompass_compass_offset}. Paski bossa i rajdu na środku u góry same przesuwają [[gc.kompass.compass|kompas]] w dół, zamiast go zasłaniać; ten odstęp jest potrzebny tylko wtedy, gdy pasek zasłania coś innego."
+  }
+}

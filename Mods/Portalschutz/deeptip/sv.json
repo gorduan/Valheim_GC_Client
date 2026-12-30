@@ -1,0 +1,35 @@
+{
+  "$locale": "sv",
+  "gc.portalschutz": {
+    "title": "Portalskydd",
+    "short": "Frågar innan en portal får nytt namn och minns dess tidigare namn.",
+    "body": "Modden lägger till [[gc.portalschutz.portalguard|portalnamnsskyddet]]: en bekräftelse före namnbyte, inga avbrutna länkar på grund av oförändrade namn, och ett [[gc.portalschutz.previous|tidigare namn]] att återställa. Den tillhör paketet **GC Client** ([[gc.kern.stufe|nivå]] 1 ”Mycket vanilla”), körs bara hos dig och fungerar på varje server.\n\nStäll in den i [[gc.option|menyn GC Option]]; hela modden kan stängas av i fliken [[gc.modswitch|Moddar]].",
+    "see": [
+      "gc.portalschutz.portalguard_confirm",
+      "gc.portalschutz.portalguard_key"
+    ]
+  },
+  "gc.portalschutz.portalguard": {
+    "title": "Portalnamnsskydd",
+    "short": "Bekräftelse före varje namnbyte på en portal; att bekräfta ett oförändrat namn bryter inte längre en länk.",
+    "body": "I Valheim bryter det länken att bara bekräfta namndialogen med ett oförändrat namn, och ett oavsiktligt E och Enter skriver över namnet. Med skyddet gör en oförändrad bekräftelse ingenting, och en [[gc.portalschutz.portalguard_confirm|bekräftelse]] visas före varje verkligt namnbyte på en namngiven portal. Tomma namn är fortfarande tillåtna som i vanilla, eftersom portaler utan namn också länkas ihop.\n\nPortalen minns sitt [[gc.portalschutz.previous|tidigare namn]]; [[gc.portalschutz.portalguard_key|tangenten]] tar tillbaka det."
+  },
+  "gc.portalschutz.previous": {
+    "title": "Tidigare namn",
+    "short": "Namnet en portal hade före sitt senaste namnbyte; det kan återställas.",
+    "body": "Vid varje namnbyte minns portalen sitt gamla namn, och texten när du pekar på den visar det. Håll in [[gc.portalschutz.portalguard_key|tangenten]] (just nu {gc_portalschutz_portalguard_key}) och använd portalen: en bekräftelse frågar om den ska heta så igen.\n\nMed Guilds_Vehicle öppnar Skift+E vid portalen dess guildmeny; då återställer du det gamla namnet från namnlistan medan du byter namn.",
+    "aliases": [
+      "Tidigare namn"
+    ]
+  },
+  "gc.portalschutz.portalguard_confirm": {
+    "title": "Fråga före namnbyte",
+    "short": "Bekräftelsen ”byta namn från X till Y?” innan en namngiven portal får ett nytt namn.",
+    "body": "Bekräftelsen varnar för att portaler med det gamla namnet förlorar sin länk. Den visas bara för portaler som redan har ett namn; ett klick i listan i modden Portalnamn frågar inte. Av: namnbyte utan bekräftelse, medan oförändrade bekräftelser fortfarande inte gör något."
+  },
+  "gc.portalschutz.portalguard_key": {
+    "title": "Tangent: återställ det gamla namnet",
+    "short": "Håll in den här tangenten och använd portalen: du får frågan om den ska heta sitt tidigare namn igen.",
+    "body": "Just nu {gc_portalschutz_portalguard_key} (standard Skift, alltså Skift+E). Bara E öppnar fortfarande dialogen för namnbyte. Om portalen inte har något [[gc.portalschutz.previous|tidigare namn]] säger ett meddelande det; i någon annans gårdsvakt gäller dess lås som vanligt."
+  }
+}

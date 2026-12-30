@@ -1,0 +1,18 @@
+{
+  "$locale": "sv",
+  "gc.umkreisernte": {
+    "title": "Områdesskörd (mod)",
+    "short": "Skördar växter och allt samlingsbart av samma slag runt dig på en gång.",
+    "body": "Modden lägger till [[gc.umkreisernte.massharvest|områdesskörden]]: att hålla E samlar mer av samma slag runt dig. Den tillhör paketet **GC Client** ([[gc.kern.stufe|nivå]] 3 ”Vanilla+”) och körs bara hos dig; om en server bara tillåter en lägre nivå är den av där.\n\nRadie, mängd per steg och vad som ingår ställs in i [[gc.option|menyn GC Option]]; hela modden kan stängas av i fliken [[gc.modswitch|Moddar]]."
+  },
+  "gc.umkreisernte.massharvest": {
+    "title": "Områdesskörd",
+    "short": "Att hålla E över något samlingsbart samlar mer av samma slag runt omkring.",
+    "body": "Om du håller E över en växt eller något annat samlingsbart tar varje skördesteg (var 0,2 s) även upp till {gc_umkreisernte_massharvest_max} lika objekt inom {gc_umkreisernte_massharvest_radius}. Bara samma slag räknas: E på guld samlar bara guld, E på korn bara korn.\n\nGrödor fungerar alltid, [[gc.umkreisernte.massharvest_all|allt annat samlingsbart]] bara om det är aktiverat. Medan **Bara när du håller** är på skördar ett enda tryck på E bara ett objekt som i vanilla."
+  },
+  "gc.umkreisernte.massharvest_all": {
+    "title": "Allt samlingsbart",
+    "short": "Inte bara grödor: också buskar, vilda växter, svampar, stenar, grenar, skatter och föremål på marken.",
+    "body": "På: [[gc.umkreisernte.massharvest|områdesskörden]] tar allt du kan samla med E, inklusive flinta, byte i läger och föremål på marken, som Valheim annars inte tar upp medan E hålls. Av: bara grödor, alltså det som växer av planterade frön. Bara det slag du siktar på räknas."
+  }
+}

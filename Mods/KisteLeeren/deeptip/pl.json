@@ -1,0 +1,13 @@
+{
+  "$locale": "pl",
+  "gc.kisteleeren": {
+    "title": "Opróżnianie skrzyni",
+    "short": "Shift+E przy skrzyni wyjmuje wszystko bez jej otwierania.",
+    "body": "Mod dodaje [[gc.kisteleeren.quicktake|opróżnianie za pomocą Shift+E]]: przytrzymaj Shift i użyj pojemnika, aby go opróżnić bez otwierania jego okna. Należy do pakietu **GC Client** ([[gc.kern.stufe|poziom]] 2 „Vanilla”) i działa tylko po twojej stronie; jeśli serwer dopuszcza tylko niższy poziom, jest tam wyłączony.\n\nKlawisz ustawiasz w [[gc.option|menu GC Option]]; cały mod można wyłączyć w zakładce [[gc.modswitch|Mody]]."
+  },
+  "gc.kisteleeren.quicktake": {
+    "title": "Opróżnianie skrzyni za pomocą Shift+E",
+    "short": "Przytrzymaj Shift i użyj skrzyni, wózka lub statku: wyjmuje wszystko bez otwierania.",
+    "body": "Przytrzymaj klawisz (obecnie {gc_kisteleeren_quicktake_key}) i użyj pojemnika klawiszem E: zamiast okna mod wyjmuje wszystko, co zmieści się w twoim ekwipunku, i podaje, ile przedmiotów zabrał. Samo E otwiera jak zwykle, przytrzymanie E odkłada stosy jak w wersji vanilla, a kto przybędzie sprintem, otwiera normalnie.\n\nObowiązują te same zasady co przy otwieraniu, na przykład kamienie strażnicze i prywatność. Zablokowane przedmioty zostają w skrzyni, a przy połączonych skrzyniach opróżniana jest tylko ta, na którą patrzysz."
+  }
+}

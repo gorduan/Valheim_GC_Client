@@ -1,0 +1,13 @@
+{
+  "$locale": "nl",
+  "gc.kisteleeren": {
+    "title": "Kist leegmaken",
+    "short": "Shift+E bij een kist haalt alles eruit zonder hem te openen.",
+    "body": "De mod voegt [[gc.kisteleeren.quicktake|leegmaken met Shift+E]] toe: houd Shift ingedrukt en gebruik een container om hem leeg te maken zonder het venster te openen. Hij hoort bij het pakket **GC Client** ([[gc.kern.stufe|level]] 2 “Vanilla”) en draait alleen bij jou; staat een server alleen een lager level toe, dan is hij daar uit.\n\nDe toets stel je in het [[gc.option|GC Option-menu]] in; de hele mod kun je uitschakelen op het tabblad [[gc.modswitch|Mods]]."
+  },
+  "gc.kisteleeren.quicktake": {
+    "title": "Een kist leegmaken met Shift+E",
+    "short": "Houd Shift ingedrukt en gebruik een kist, kar of schip: pakt alles zonder te openen.",
+    "body": "Houd de toets ingedrukt (nu {gc_kisteleeren_quicktake_key}) en gebruik een container met E: in plaats van het venster pakt de mod alles wat in je inventaris past en meldt hoeveel items het waren. E alleen opent zoals gewoonlijk, E ingedrukt houden legt stapels neer zoals in vanilla, en kom je rennend aan, dan opent de kist normaal.\n\nDezelfde regels als bij het openen gelden, zoals verzegelingen en privacy. Vergrendelde items blijven in de kist, en bij Verbonden kisten wordt alleen de kist leeggemaakt waar je naar kijkt."
+  }
+}

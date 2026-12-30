@@ -1,0 +1,13 @@
+{
+  "$locale": "hu",
+  "gc.kisteleeren": {
+    "title": "Láda kiürítése",
+    "short": "A Shift+E egy ládánál mindent kivesz belőle megnyitás nélkül.",
+    "body": "A mod hozzáadja a [[gc.kisteleeren.quicktake|kiürítést Shift+E-vel]]: tartsd nyomva a Shiftet, és használj egy tárolót, hogy kiürítsd az ablakának megnyitása nélkül. A **GC Client** csomaghoz tartozik ([[gc.kern.stufe|szint]] 2 „Vanilla”), és csak nálad fut; ha egy szerver csak alacsonyabb szintet enged, ott ki van kapcsolva.\n\nA billentyűt a [[gc.option|GC Option menüben]] állíthatod be; az egész mod a [[gc.modswitch|Modok]] lapon kapcsolható ki."
+  },
+  "gc.kisteleeren.quicktake": {
+    "title": "Láda kiürítése Shift+E-vel",
+    "short": "Tartsd nyomva a Shiftet, és használj egy ládát, kocsit vagy hajót: mindent kivesz megnyitás nélkül.",
+    "body": "Tartsd nyomva a billentyűt (jelenleg {gc_kisteleeren_quicktake_key}), és használj egy tárolót az E-vel: az ablak helyett a mod kivesz mindent, ami elfér a leltáradban, és jelzi, hány tárgyat vett ki. Az E önmagában a szokásos módon nyit, az E nyomva tartása a vanillához hasonlóan halmokat helyez el, és ha futva érkezel, a láda normálisan nyílik.\n\nUgyanazok a szabályok érvényesek, mint a megnyitásnál, például a védőkő és a magánszféra. A rögzített tárgyak a ládában maradnak, és összekapcsolt ládáknál csak az üríttetik ki, amelyre nézel."
+  }
+}

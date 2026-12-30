@@ -1,0 +1,16 @@
+{
+  "$locale": "no",
+  "gc.dungeonkarte": {
+    "title": "Fangehullskart (modd)",
+    "short": "Et kart for fangehull, lite i hjørnet og stort med kartasten.",
+    "body": "Modden legger til [[gc.dungeonkarte.dungeonmap|fangehullskartet]], som tegner hvert rom du går inn i i fangehull; mens det store kartet er åpent, skjules [[gc.kompass.compass|kompasset]]. Den hører til pakken **GC Client** ([[gc.kern.stufe|nivå]] 3 «Vanilla+») og kjører bare hos deg; tillater en server bare et lavere nivå, er den av der.\n\nStørrelse og skala på det lille kartet stilles inn i [[gc.option|GC Option-menyen]]; hele modden kan slås av i fanen [[gc.modswitch|Modder]]."
+  },
+  "gc.dungeonkarte.dungeonmap": {
+    "title": "Fangehullskart",
+    "short": "Inni fangehull tegner et kart hvert rom du går inn i; kartasten viser det stort.",
+    "body": "I gravkammer, krypter, huler og gruver regnes hvert rom som utforsket så snart du går inn i det, og det vises på kartet med gangene sine; andre etasjer er svake. Det lille kartet sitter øverst til høyre, {gc_dungeonkarte_dungeonmap_size} stort med {gc_dungeonkarte_dungeonmap_zoom} piksler per meter; kartasten (M) viser det stort, Esc lukker det.\n\nUtforskede rom lagres på figuren, per verden og fangehull. Om du vil, skjuler modden det vanlige minikartet i fangehull, som bare ville vist verdenen over. I verdener uten kart finnes det heller ikke noe fangehullskart.",
+    "aliases": [
+      "Fangehullskart"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "$locale": "sv",
+  "gc.einsammeln": {
+    "title": "Samla in i fordon (mod)",
+    "short": "Lägger det du tar upp direkt i vagnen du drar eller i ditt skepp.",
+    "body": "Modden lägger till [[gc.einsammeln.cartcollect|insamling i fordon]]: det du tar upp hamnar i en närliggande vagn eller ett skepp som redan innehåller samma material. Den tillhör paketet **GC Client** ([[gc.kern.stufe|nivå]] 3 ”Vanilla+”) och körs bara hos dig; om en server bara tillåter en lägre nivå är den av där.\n\nSökradie, skepp, vagnar bara medan du drar och en tangent för att pausa ställs in i [[gc.option|menyn GC Option]]; hela modden kan stängas av i fliken [[gc.modswitch|Moddar]]."
+  },
+  "gc.einsammeln.cartcollect": {
+    "title": "Samla in i fordon",
+    "short": "Upptaget material hamnar i en närliggande vagn eller ett skepp som redan innehåller samma material.",
+    "body": "När du tar upp något, med E eller automatiskt, letar modden inom {gc_einsammeln_cartcollect_range} efter det närmaste fordonet med ledigt utrymme som som standard redan innehåller samma material: trä till trä, sten till sten. Ett meddelande anger mängden och fordonet.\n\nBara fordon som ditt spel just nu hanterar räknas, som vagnen du drar eller skeppet du styr. Öppna behållare, behållare som är låsta för automatisering och andra spelares fordon under Guilds_Vehicle utelämnas. Utrustning, uppdragsföremål och föremål med extra data hamnar alltid i ditt inventarium.",
+    "aliases": [
+      "Insamling i fordon"
+    ]
+  }
+}

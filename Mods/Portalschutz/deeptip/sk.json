@@ -1,0 +1,35 @@
+{
+  "$locale": "sk",
+  "gc.portalschutz": {
+    "title": "Ochrana portálov",
+    "short": "Spýta sa pred premenovaním portálu a zapamätá si jeho predošlé meno.",
+    "body": "Mod pridáva [[gc.portalschutz.portalguard|ochranu mena portálu]]: potvrdenie pred premenovaním, žiadne prerušené spojenia kvôli nezmeneným menám a [[gc.portalschutz.previous|predošlé meno]] na obnovenie. Patrí do balíka **GC Client** ([[gc.kern.stufe|úroveň]] 1 „Veľmi vanilla“), beží len u teba a platí na každom serveri.\n\nNastavíš ho v [[gc.option|menu GC Option]]; celý mod sa dá vypnúť na karte [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.portalschutz.portalguard_confirm",
+      "gc.portalschutz.portalguard_key"
+    ]
+  },
+  "gc.portalschutz.portalguard": {
+    "title": "Ochrana mena portálu",
+    "short": "Potvrdenie pred každým premenovaním portálu; potvrdenie nezmeneného mena už spojenie neruší.",
+    "body": "Vo Valheime preruší spojenie už samotné potvrdenie dialógu premenovania s nezmeneným menom a omylom stlačené E a Enter prepíše meno. S ochranou zostane nezmenené potvrdenie bez následkov a pred každým skutočným premenovaním pomenovaného portálu sa objaví [[gc.portalschutz.portalguard_confirm|potvrdenie]]. Prázdne mená zostávajú povolené ako vo vanille, lebo sa spájajú aj portály bez mena.\n\nPortál si pamätá svoje [[gc.portalschutz.previous|predošlé meno]]; [[gc.portalschutz.portalguard_key|kláves]] ho vráti späť."
+  },
+  "gc.portalschutz.previous": {
+    "title": "Predošlé meno",
+    "short": "Meno, ktoré mal portál pred posledným premenovaním; dá sa obnoviť.",
+    "body": "Pri každom premenovaní si portál zapamätá svoje staré meno a jeho text pri nasmerovaní ho ukazuje. Podrž [[gc.portalschutz.portalguard_key|kláves]] (momentálne {gc_portalschutz_portalguard_key}) a použi portál: potvrdenie sa opýta, či sa má opäť volať takto.\n\nS Guilds_Vehicle otvorí Shift+E pri portáli jeho menu gildy; staré meno potom vrátiš cez zoznam mien pri premenovaní.",
+    "aliases": [
+      "Predošlé meno"
+    ]
+  },
+  "gc.portalschutz.portalguard_confirm": {
+    "title": "Spýtať sa pred premenovaním",
+    "short": "Potvrdenie „premenovať z X na Y?“, kým pomenovaný portál dostane nové meno.",
+    "body": "Potvrdenie upozorní, že portály so starým menom stratia spojenie. Objaví sa len pri portáloch, ktoré už majú meno; klik v zozname modu Názvy portálov sa nepýta. Vyp.: premenovanie bez potvrdenia, nezmenené potvrdenia zostávajú aj tak bez následkov."
+  },
+  "gc.portalschutz.portalguard_key": {
+    "title": "Kláves: obnoviť staré meno",
+    "short": "Podrž tento kláves a použi portál: opýta sa, či sa má opäť volať predošlým menom.",
+    "body": "Momentálne {gc_portalschutz_portalguard_key} (predvolene Shift, teda Shift+E). Samotné E naďalej otvára dialóg premenovania. Ak portál nemá [[gc.portalschutz.previous|predošlé meno]], oznámi to správa; v cudzom strážnom kameni platí jeho zámok ako zvyčajne."
+  }
+}

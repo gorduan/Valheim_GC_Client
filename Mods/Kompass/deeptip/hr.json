@@ -1,0 +1,40 @@
+{
+  "$locale": "hr",
+  "gc.kompass": {
+    "title": "Kompas (mod)",
+    "short": "Traka kompasa na vrhu ekrana s oznakama karte, drugim igračima i zlatnim ciljem.",
+    "body": "Mod dodaje [[gc.kompass.compass|kompas]] na vrhu ekrana, s tvojim [[gc.kompass.target|ciljem kompasa]] i [[gc.kompass.pings|pingovima]] drugih igrača. Pripada paketu **GC Client** ([[gc.kern.stufe|nivo]] 1 „Vrlo Vanilla“), mijenja samo prikaz, radi samo kod tebe i zato vrijedi na svakom poslužitelju.\n\nVeličinu, vidno polje, domet i što prikazuje postavljaš u [[gc.option|izborniku GC Option]]; cijeli mod može se isključiti na kartici [[gc.modswitch|Modovi]].",
+    "see": [
+      "gc.kompass.compass_focus_key",
+      "gc.kompass.compass_offset"
+    ]
+  },
+  "gc.kompass.compass": {
+    "title": "Kompas",
+    "short": "Traka na vrhu ekrana sa stranama svijeta, oznakama karte, drugim igračima i tvojim ciljem.",
+    "body": "U smjeru u kojem gledaš traka prikazuje strane svijeta i oznake tvoje karte, također trgovce i druga mjesta s ikonom na karti, te druge igrače koji su vidljivi na karti. Tvoj [[gc.kompass.target|cilj]] i [[gc.kompass.pings|pingovi]] uvijek su istaknuti; ostale oznake postaju manje i blijeđe s udaljenošću i skrivene su iza {gc_kompass_compass_range}.\n\nŠto je u filtru karte isključeno, skriveno je i ovdje, a označene oznake prikazuju se samo ako želiš. U svjetovima bez karte ostaju samo strane svijeta. Kompas nestaje s HUD-om i dok je velika karta ili velika [[gc.dungeonkarte.dungeonmap|karta tamnice]] otvorena."
+  },
+  "gc.kompass.target": {
+    "title": "Cilj kompasa",
+    "short": "Oznaka na karti koja je zlatna na karti i uvijek istaknuta na kompasu.",
+    "body": "Drži [[gc.kompass.compass_focus_key|tipku cilja]] (trenutno {gc_kompass_compass_focus_key}) i klikni oznaku na velikoj karti: postaje tvoj cilj, zlatna na karti i uvijek istaknuta na [[gc.kompass.compass|kompasu]], čak i iza dometa. Ako je cilj iza tebe, stoji na rubu s « ili ».\n\nNovi klik s tipkom na cilj ili na prazno mjesto uklanja ga; bez tipke klik označava oznaku kao i obično. Cilj se sprema na liku, zasebno za svaki svijet. Drugi igrač kao cilj pronalazi se po imenu i čeka dok je izvan mreže.",
+    "aliases": [
+      "Cilj kompasa"
+    ]
+  },
+  "gc.kompass.pings": {
+    "title": "Pingovi",
+    "short": "Oznake koje igrači postavljaju srednjom tipkom miša na karti; na kompasu plave.",
+    "body": "Kad netko klikne kartu srednjom tipkom miša, Valheim tamo oko 5 sekundi prikazuje ping. Toliko ga [[gc.kompass.compass|kompas]] ističe plavom bojom, s imenom i po želji udaljenošću. Kao i [[gc.kompass.target|cilj]], pojavljuje se neovisno o dometu."
+  },
+  "gc.kompass.compass_focus_key": {
+    "title": "Tipka: odaberi cilj",
+    "short": "Drži ovu tipku i klikni oznaku na velikoj karti: postaje cilj kompasa.",
+    "body": "Trenutno {gc_kompass_compass_focus_key}. S držanom tipkom klik na oznaku na velikoj karti čini je [[gc.kompass.target|ciljem]], a klik na cilj ili prazno mjesto uklanja ga. Bez tipke se cilj ne može odabrati."
+  },
+  "gc.kompass.compass_offset": {
+    "title": "Razmak od vrha",
+    "short": "Koliko je traka kompasa udaljena od gornjeg ruba ekrana.",
+    "body": "Trenutno {gc_kompass_compass_offset}. Trake bossa i napada na vrhu sredine same guraju [[gc.kompass.compass|kompas]] prema dolje umjesto da ga prekriju; ovaj razmak trebaš samo ako traka prekriva nešto drugo."
+  }
+}

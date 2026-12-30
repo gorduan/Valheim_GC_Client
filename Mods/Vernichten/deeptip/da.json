@@ -1,0 +1,13 @@
+{
+  "$locale": "da",
+  "gc.vernichten": {
+    "title": "Skraldespand",
+    "short": "Ødelægger genstande med en knap ved oppakningen eller en tast, efter en bekræftelse.",
+    "body": "Modden tilføjer en knap til at [[gc.vernichten.trash|ødelægge genstande]] ved oppakningen og en tast til det; anvendte og låste genstande er beskyttet. Den hører til pakken **GC Client** ([[gc.kern.stufe|niveau]] 2 “Vanilla”) og kører kun hos dig; hvis en server kun tillader et lavere niveau, er den slået fra dér.\n\nBekræftelse, knap og tast indstiller du i [[gc.option|GC Option-menuen]]; hele modden kan slås fra under fanen [[gc.modswitch|Mods]]."
+  },
+  "gc.vernichten.trash": {
+    "title": "Ødelæg genstande",
+    "short": "Knappen “Ødelæg” ved oppakningen og en tast over en genstand; aldrig anvendte eller låste genstande.",
+    "body": "Saml en genstand op med musen og klik på knappen “Ødelæg” ved oppakningen, eller peg på en genstand i din oppakning eller en åben kiste og tryk på tasten (standard Delete, i øjeblikket {gc_vernichten_trash_key}). Knappen ødelægger den mængde, du har samlet op, tasten hele stakken.\n\nSom standard kommer der først en bekræftelse, for ødelagte genstande er væk for altid. Tag anvendte genstande af først; låste genstande kan aldrig ødelægges."
+  }
+}

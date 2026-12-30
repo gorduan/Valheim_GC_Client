@@ -1,0 +1,35 @@
+{
+  "$locale": "lv",
+  "gc.portalschutz": {
+    "title": "Vārteju aizsardzība",
+    "short": "Pajautā, pirms vārteja tiek pārsaukta, un atceras tās iepriekšējo nosaukumu.",
+    "body": "Modifikācija pievieno [[gc.portalschutz.portalguard|vārteju nosaukumu aizsardzību]]: apstiprinājumu pirms pārsaukšanas, nepārtrauktus savienojumus nemainītu nosaukumu gadījumā un [[gc.portalschutz.previous|iepriekšējo nosaukumu]], ko atjaunot. Tā pieder pie pakotnes **GC Client** ([[gc.kern.stufe|pakāpe]] 1 “Very vanilla”), darbojas tikai tavā pusē un der katrā serverī.\n\nIestati to [[gc.option|izvēlnē GC Option]]; visu modifikāciju var atslēgt cilnē [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.portalschutz.portalguard_confirm",
+      "gc.portalschutz.portalguard_key"
+    ]
+  },
+  "gc.portalschutz.portalguard": {
+    "title": "Vārteju nosaukumu aizsardzība",
+    "short": "Apstiprinājums pirms katras vārtejas pārsaukšanas; nemainīta nosaukuma apstiprināšana vairs nepārtrauc savienojumu.",
+    "body": "Valheim jau pārsaukšanas dialoga apstiprināšana ar nemainītu nosaukumu pārtrauc savienojumu, un nejauša E un Enter nospiešana pārraksta nosaukumu. Ar aizsardzību nemainīta apstiprināšana neko neizraisa, un pirms katras īstas nosauktas vārtejas pārsaukšanas parādās [[gc.portalschutz.portalguard_confirm|apstiprinājums]]. Tukši nosaukumi paliek atļauti kā vanilla spēlē, jo arī vārtejas bez nosaukuma savienojas.\n\nVārteja atceras savu [[gc.portalschutz.previous|iepriekšējo nosaukumu]]; ar [[gc.portalschutz.portalguard_key|taustiņu]] tu to atgūsti."
+  },
+  "gc.portalschutz.previous": {
+    "title": "Iepriekšējais nosaukums",
+    "short": "Nosaukums, kāds vārtejai bija pirms pēdējās pārsaukšanas; to var atjaunot.",
+    "body": "Katrā pārsaukšanā vārteja atceras savu veco nosaukumu, un tās uzvedes teksts to parāda. Turi [[gc.portalschutz.portalguard_key|taustiņu]] (pašlaik {gc_portalschutz_portalguard_key}) un izmanto vārteju: apstiprinājums jautā, vai tai atkal jāsauc tā.\n\nAr Guilds_Vehicle Shift+E pie vārtejas atver tās ģildes izvēlni; vecais nosaukums tad jāatgūst no nosaukumu saraksta pārsaucot.",
+    "aliases": [
+      "Iepriekšējais nosaukums"
+    ]
+  },
+  "gc.portalschutz.portalguard_confirm": {
+    "title": "Pajautāt pirms pārsaukšanas",
+    "short": "Apstiprinājums “pārsaukt no X uz Y?”, pirms nosauktai vārtejai tiek dots jauns nosaukums.",
+    "body": "Apstiprinājums brīdina, ka vārtejas ar veco nosaukumu zaudēs savienojumu. Tas parādās tikai vārtejām, kurām jau ir nosaukums; klikšķis modifikācijas Vārteju nosaukumi sarakstā nejautā. Atslēgts: pārsaukšana bez apstiprinājuma, bet nemainītas apstiprināšanas tomēr neko neizraisa."
+  },
+  "gc.portalschutz.portalguard_key": {
+    "title": "Taustiņš: atjaunot veco nosaukumu",
+    "short": "Turi šo taustiņu un izmanto vārteju: tiek jautāts, vai tai atkal jānes iepriekšējais nosaukums.",
+    "body": "Pašlaik {gc_portalschutz_portalguard_key} (noklusējums Shift, tātad Shift+E). Tikai E joprojām atver pārsaukšanas dialogu. Ja vārtejai nav [[gc.portalschutz.previous|iepriekšējā nosaukuma]], ziņojums to paziņo; svešā sargakmenī kā parasti darbojas tā slēgums."
+  }
+}

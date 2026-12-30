@@ -1,0 +1,35 @@
+{
+  "$locale": "zh-tw",
+  "gc.tueren": {
+    "title": "自動門（模組）",
+    "short": "門會在你面前打開、在你身後關上；遇到危險時，門不會自行打開。",
+    "body": "此模組新增[[gc.tueren.autodoor|自動門]]：你走近時門會打開，並在你身後關上，[[gc.tueren.danger|危險]]時除外。它屬於 **GC Client** 套件（[[gc.kern.stufe|等級]] 3「原版+」），只在你這端運作；若伺服器只允許較低的等級，則在該伺服器上會停用。\n\n距離、危險時的規則與暫停用的按鍵，可在 [[gc.option|GC Option 選單]]中設定；整個模組可在[[gc.modswitch|模組]]分頁中關閉。",
+    "see": [
+      "gc.tueren.autodoor_enemy",
+      "gc.tueren.autodoor_danger"
+    ]
+  },
+  "gc.tueren.autodoor": {
+    "title": "自動門",
+    "short": "你走近時門會打開，並在你身後關上，危險時除外。",
+    "body": "當你靠近門的距離小於 {gc_tueren_autodoor_open} 時，門會打開；當所有玩家都離得比 {gc_tueren_autodoor_close} 更遠時，模組會再把門關上，但只會關上它自己打開的門。開門的方式如同用手開，所以每個人看到的狀態都相同。\n\n在[[gc.tueren.danger|危險]]時，門不會自行打開。需要鑰匙的門（例如沉沒地下室中的）、無法關上的門，以及他人保護石範圍內的門，模組都不會操作。在傳送、死亡與登出之前，模組會關上它打開的門。",
+    "aliases": [
+      "自動門"
+    ]
+  },
+  "gc.tueren.danger": {
+    "title": "危險（門）",
+    "short": "有敵人處於警戒狀態，或你附近正在發生襲擊：這時沒有門會自行打開。",
+    "body": "只要[[gc.tueren.autodoor_enemy|敵人距離]]內有敵對生物處於警戒或被激怒的狀態，以及你附近發生襲擊時（若**襲擊期間暫停**已開啟），就算有危險。這時[[gc.tueren.autodoor|自動門]]不會打開任何東西。啟用[[gc.tueren.autodoor_danger|危險時關門]]時，模組打開的門在門口沒有人站著時，也會立即關上。"
+  },
+  "gc.tueren.autodoor_enemy": {
+    "title": "敵人距離",
+    "short": "在這個範圍內有處於警戒的敵人時，不會啟動自動功能。",
+    "body": "目前為 {gc_tueren_autodoor_enemy}。只有處於警戒或被激怒狀態的敵對生物才算；馴服的動物以及只會逃跑的動物，例如鹿與野兔，則絕不算。0 會關閉敵人檢查；若**襲擊期間暫停**已開啟，襲擊仍然會算。"
+  },
+  "gc.tueren.autodoor_danger": {
+    "title": "危險時關門",
+    "short": "危險時，模組打開的門會在門口沒有人站著時立即關上。",
+    "body": "距離門小於 1.2 公尺的人就是站在門口，對他們來說門會保持敞開。你用手打開的門會維持原狀。關閉：[[gc.tueren.danger|危險]]時雖然不再有門打開，但敞開的門要等所有人都離得比 {gc_tueren_autodoor_close} 更遠才會關上。"
+  }
+}

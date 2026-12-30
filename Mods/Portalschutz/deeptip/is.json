@@ -1,0 +1,35 @@
+{
+  "$locale": "is",
+  "gc.portalschutz": {
+    "title": "Gáttavörður",
+    "short": "Spyr áður en gátt er endurnefnd og man fyrra nafn hennar.",
+    "body": "Modið bætir við [[gc.portalschutz.portalguard|nafnavörð gátta]]: staðfestingu fyrir endurnefningu, engum tengingum sem rofna vegna óbreyttra nafna, og [[gc.portalschutz.previous|fyrra nafni]] til að endurheimta. Það tilheyrir pakkanum **GC Client** ([[gc.kern.stufe|stig]] 1 „Mjög vanilla“), keyrir aðeins hjá þér og virkar á hverjum netþjóni.\n\nStilltu það í [[gc.option|GC Option valmyndinni]]; hægt er að slökkva á öllu modinu á flipanum [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.portalschutz.portalguard_confirm",
+      "gc.portalschutz.portalguard_key"
+    ]
+  },
+  "gc.portalschutz.portalguard": {
+    "title": "Nafnavörður gátta",
+    "short": "Staðfesting fyrir hverja endurnefningu gáttar; að staðfesta óbreytt nafn rýfur ekki lengur tengingu.",
+    "body": "Í Valheim rýfur það tenginguna að staðfesta endurnefningargluggann með óbreyttu nafni, og óvart E og Enter skrifa yfir nafnið. Með verðinum gerir óbreytt staðfesting ekkert, og [[gc.portalschutz.portalguard_confirm|staðfesting]] birtist fyrir hverja raunverulega endurnefningu á gátt sem hefur nafn. Tóm nöfn eru áfram leyfð eins og í vanilla, þar sem gáttir án nafns tengjast líka.\n\nGáttin man [[gc.portalschutz.previous|fyrra nafn]] sitt; [[gc.portalschutz.portalguard_key|lykillinn]] færir það til baka."
+  },
+  "gc.portalschutz.previous": {
+    "title": "Fyrra nafn",
+    "short": "Nafnið sem gátt hafði fyrir síðustu endurnefningu; hægt er að endurheimta það.",
+    "body": "Við hverja endurnefningu man gáttin gamla nafnið sitt, og sveimitexti hennar sýnir það. Haltu [[gc.portalschutz.portalguard_key|lyklinum]] inni (núna {gc_portalschutz_portalguard_key}) og notaðu gáttina: staðfesting spyr hvort hún eigi að bera það nafn aftur.\n\nMeð Guilds_Vehicle opnar Shift+E við gáttina félagsvalmynd hennar; þá endurheimtirðu gamla nafnið úr nafnalistanum meðan þú endurnefnir.",
+    "aliases": [
+      "fyrra nafn"
+    ]
+  },
+  "gc.portalschutz.portalguard_confirm": {
+    "title": "Spyrja fyrir endurnefningu",
+    "short": "Staðfesting „endurnefna úr X í Y?“ áður en gátt með nafn fær nýtt nafn.",
+    "body": "Staðfestingin varar við því að gáttir með gamla nafnið missi tenginguna. Hún birtist aðeins fyrir gáttir sem hafa þegar nafn; smellur á listann í modinu Nöfn gátta spyr ekki. Slökkt: endurnefning án staðfestingar, en óbreyttar staðfestingar gera áfram ekkert."
+  },
+  "gc.portalschutz.portalguard_key": {
+    "title": "Lykill: endurheimta gamla nafnið",
+    "short": "Haltu þessum lykli inni og notaðu gáttina: þú ert spurð(ur) hvort hún eigi að bera fyrra nafn sitt aftur.",
+    "body": "Núna {gc_portalschutz_portalguard_key} (sjálfgefið Shift, svo Shift+E). E eitt og sér opnar enn endurnefningargluggann. Ef gáttin hefur ekkert [[gc.portalschutz.previous|fyrra nafn]] segja skilaboð frá því; innan varnarsteins annars gildir lás hans eins og venjulega."
+  }
+}

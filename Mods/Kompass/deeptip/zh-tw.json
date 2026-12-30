@@ -1,0 +1,40 @@
+{
+  "$locale": "zh-tw",
+  "gc.kompass": {
+    "title": "指南針（模組）",
+    "short": "螢幕頂部的指南針列，顯示地圖標記、其他玩家與一個金色目標。",
+    "body": "此模組在螢幕頂部新增[[gc.kompass.compass|指南針]]，顯示你的[[gc.kompass.target|指南針目標]]與其他玩家的 [[gc.kompass.pings|Ping 標記]]。它屬於 **GC Client** 套件（[[gc.kern.stufe|等級]] 1「極度原版」），只改變顯示，只在你這端運作，因此在每個伺服器上都有效。\n\n大小、視野、範圍與顯示內容可在 [[gc.option|GC Option 選單]]中設定；整個模組可在[[gc.modswitch|模組]]分頁中關閉。",
+    "see": [
+      "gc.kompass.compass_focus_key",
+      "gc.kompass.compass_offset"
+    ]
+  },
+  "gc.kompass.compass": {
+    "title": "指南針",
+    "short": "螢幕頂部的列，顯示方位、地圖標記、其他玩家與你的目標。",
+    "body": "這條列會依你視線的方向顯示方位以及你地圖上的標記，也包括商人與其他有地圖圖示的地點，以及在地圖上看得到的其他玩家。你的[[gc.kompass.target|目標]]與 [[gc.kompass.pings|Ping 標記]]一律會被醒目標示；其他標記會隨距離變得更小更淡，超過 {gc_kompass_compass_range} 就會隱藏。\n\n在地圖篩選中關閉的項目在這裡也會隱藏，已打勾的標記則只在你想要時才顯示。在沒有地圖的世界中，只會保留方位。指南針會隨 HUD 一起消失，在大地圖或大型[[gc.dungeonkarte.dungeonmap|地下城地圖]]開啟期間也一樣。"
+  },
+  "gc.kompass.target": {
+    "title": "指南針目標",
+    "short": "一個地圖標記，在地圖上呈金色，在指南針上則一律醒目標示。",
+    "body": "按住[[gc.kompass.compass_focus_key|目標按鍵]]（目前為 {gc_kompass_compass_focus_key}）並點擊大地圖上的標記：它會成為你的目標，在地圖上呈金色，在[[gc.kompass.compass|指南針]]上一律醒目標示，即使超出範圍也一樣。如果目標在你背後，它會停在邊緣並顯示 « 或 »。\n\n再用該按鍵點擊目標或空白處，就會移除它；沒有按該按鍵時，點擊會像平常一樣為標記打勾。目標會儲存在角色上，每個世界分開。以其他玩家作為目標時，會用名稱尋找，對方離線期間就會等待。",
+    "aliases": [
+      "指南針目標"
+    ]
+  },
+  "gc.kompass.pings": {
+    "title": "Ping 標記",
+    "short": "玩家用滑鼠中鍵在地圖上設下的標記；在指南針上呈藍色。",
+    "body": "有人用滑鼠中鍵點擊地圖時，Valheim 會在那裡顯示約 5 秒的 Ping。這段時間內，[[gc.kompass.compass|指南針]]會以藍色醒目標示它，並顯示名稱，也可依你的喜好顯示距離。和[[gc.kompass.target|目標]]一樣，它的顯示不受範圍限制。"
+  },
+  "gc.kompass.compass_focus_key": {
+    "title": "按鍵：選擇目標",
+    "short": "按住這個按鍵並點擊大地圖上的標記：它會成為你的指南針目標。",
+    "body": "目前為 {gc_kompass_compass_focus_key}。按住該按鍵時，點擊大地圖上的標記會讓它成為你的[[gc.kompass.target|目標]]，點擊目標或空白處則會移除它。沒有設定按鍵時，無法選擇目標。"
+  },
+  "gc.kompass.compass_offset": {
+    "title": "與頂部的距離",
+    "short": "指南針列與螢幕上緣的距離。",
+    "body": "目前為 {gc_kompass_compass_offset}。頂部中央的 Boss 與襲擊提示列會自行把[[gc.kompass.compass|指南針]]往下推，而不是蓋住它；只有當這條列遮住其他東西時，才需要用到這個距離。"
+  }
+}

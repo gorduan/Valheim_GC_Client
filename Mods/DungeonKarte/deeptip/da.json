@@ -1,0 +1,16 @@
+{
+  "$locale": "da",
+  "gc.dungeonkarte": {
+    "title": "Dungeonkort (mod)",
+    "short": "Et kort til dungeons, lille i hjørnet og stort med korttasten.",
+    "body": "Modden tilføjer [[gc.dungeonkarte.dungeonmap|dungeonkortet]], som tegner hvert rum, du går ind i, i dungeons; så længe dets store kort er åbent, skjuler [[gc.kompass.compass|kompasset]] sig. Den hører til pakken **GC Client** ([[gc.kern.stufe|niveau]] 3 “Vanilla+”) og kører kun hos dig; hvis en server kun tillader et lavere niveau, er den slået fra dér.\n\nDet lille korts størrelse og skala indstiller du i [[gc.option|GC Option-menuen]]; hele modden kan slås fra under fanen [[gc.modswitch|Mods]]."
+  },
+  "gc.dungeonkarte.dungeonmap": {
+    "title": "Dungeonkort",
+    "short": "Inde i dungeons tegner et kort hvert rum, du går ind i; korttasten viser det stort.",
+    "body": "I jættestuer, krypter, huler og miner regnes hvert rum for udforsket, så snart du går ind i det, og vises på kortet med sine gange; andre etager er svage. Det lille kort sidder øverst til højre, i størrelsen {gc_dungeonkarte_dungeonmap_size} med {gc_dungeonkarte_dungeonmap_zoom} pixel pr. meter; korttasten (M) viser det stort, Esc lukker det.\n\nUdforskede rum gemmes på karakteren, pr. verden og dungeon. Hvis du vil, skjuler modden den normale minimap i dungeons, som kun ville vise verden ovenover. I verdener uden kort findes der heller intet dungeonkort.",
+    "aliases": [
+      "Dungeonkort"
+    ]
+  }
+}

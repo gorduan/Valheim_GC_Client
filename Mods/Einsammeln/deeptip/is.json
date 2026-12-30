@@ -1,0 +1,16 @@
+{
+  "$locale": "is",
+  "gc.einsammeln": {
+    "title": "Taka í farartæki (mod)",
+    "short": "Setur það sem þú tekur upp beint í kerruna sem þú dregur eða skipið þitt.",
+    "body": "Modið bætir við [[gc.einsammeln.cartcollect|söfnun í farartæki]]: það sem þú tekur upp fer í kerru eða skip í nágrenninu sem ber nú þegar sama efni. Það tilheyrir pakkanum **GC Client** ([[gc.kern.stufe|stig]] 3 „Vanilla+“) og keyrir aðeins hjá þér; ef netþjónn leyfir aðeins lægra stig er slökkt á því þar.\n\nLeitarradíus, skip, kerrur aðeins meðan þær eru dregnar og lykill til að gera hlé eru stillt í [[gc.option|GC Option valmyndinni]]; hægt er að slökkva á öllu modinu á flipanum [[gc.modswitch|Mods]]."
+  },
+  "gc.einsammeln.cartcollect": {
+    "title": "Taka í farartæki",
+    "short": "Efni sem er tekið upp fer í kerru eða skip í nágrenninu sem ber nú þegar sama efni.",
+    "body": "Þegar þú tekur eitthvað upp, með E eða sjálfkrafa, leitar modið innan {gc_einsammeln_cartcollect_range} að næsta farartæki með laust pláss sem ber sjálfgefið nú þegar sama efni: viður í við, steinn í stein. Skilaboð nefna magnið og farartækið.\n\nAðeins farartæki sem leikurinn þinn stýrir núna teljast með, eins og kerran sem þú dregur eða skipið sem þú stýrir. Opnar geymslur, geymslur læstar fyrir sjálfvirkni og farartæki annarra spilara undir Guilds_Vehicle eru undanskilin. Búnaður, verkefnahlutir og hlutir með aukagögn fara alltaf í eignaskrána þína.",
+    "aliases": [
+      "söfnun í farartæki"
+    ]
+  }
+}

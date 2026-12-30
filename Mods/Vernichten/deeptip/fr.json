@@ -1,0 +1,13 @@
+{
+  "$locale": "fr",
+  "gc.vernichten": {
+    "title": "Corbeille",
+    "short": "Détruit des objets via un bouton de l'inventaire ou une touche, après confirmation.",
+    "body": "Ce mod ajoute à l'inventaire un bouton pour [[gc.vernichten.trash|détruire des objets]] ainsi qu'une touche dédiée ; les objets équipés et verrouillés sont protégés. Il fait partie du paquet **GC Client** ([[gc.kern.stufe|niveau]] 2 « Vanilla ») et ne fonctionne que de votre côté ; si un serveur n'autorise qu'un niveau inférieur, il y est désactivé.\n\nLa confirmation, le bouton et la touche se règlent dans le [[gc.option|menu GC Option]] ; le mod peut être entièrement désactivé dans l'onglet [[gc.modswitch|Mods]]."
+  },
+  "gc.vernichten.trash": {
+    "title": "Détruire des objets",
+    "short": "Bouton « Détruire » dans l'inventaire et touche sur un objet ; jamais les objets équipés ou verrouillés.",
+    "body": "Saisissez un objet avec la souris et cliquez sur le bouton « Détruire » de l'inventaire, ou pointez un objet dans votre inventaire ou dans un coffre ouvert et appuyez sur la touche (par défaut Suppr, actuellement {gc_vernichten_trash_key}). Le bouton détruit la quantité saisie, la touche toute la pile.\n\nPar défaut, une confirmation est demandée au préalable, car les objets détruits sont perdus pour de bon. Déséquipez d'abord les objets équipés ; les objets verrouillés ne peuvent jamais être détruits."
+  }
+}

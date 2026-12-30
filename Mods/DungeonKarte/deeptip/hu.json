@@ -1,0 +1,16 @@
+{
+  "$locale": "hu",
+  "gc.dungeonkarte": {
+    "title": "Dungeon térkép (mod)",
+    "short": "Térkép a dungeonökhöz, kicsi a sarokban, nagy a térképbillentyűvel.",
+    "body": "A mod hozzáadja a [[gc.dungeonkarte.dungeonmap|dungeon térképet]], amely a dungeonökben minden belépett szobát berajzol; amíg a nagy térképe nyitva van, az [[gc.kompass.compass|iránytű]] elrejtőzik. A **GC Client** csomaghoz tartozik ([[gc.kern.stufe|szint]] 3 „Vanilla+”), és csak nálad fut; ha egy szerver csak alacsonyabb szintet enged, ott ki van kapcsolva.\n\nA kis térkép méretét és léptékét a [[gc.option|GC Option menüben]] állíthatod; az egész mod a [[gc.modswitch|Modok]] lapon kapcsolható ki."
+  },
+  "gc.dungeonkarte.dungeonmap": {
+    "title": "Dungeon térkép",
+    "short": "A dungeonökben egy térkép berajzol minden szobát, ahová belépsz; a térképbillentyű nagyban mutatja.",
+    "body": "A sírkamrákban, kriptákban, barlangokban és bányákban minden szoba felfedezettnek számít, amint belépsz, és a folyosóival együtt megjelenik a térképen; a többi szint halvány. A kis térkép jobb felül van, mérete {gc_dungeonkarte_dungeonmap_size}, léptéke {gc_dungeonkarte_dungeonmap_zoom} pixel méterenként; a térképbillentyű (M) nagyban mutatja, az Esc bezárja.\n\nA felfedezett szobák a karakteren vannak mentve, világonként és dungeononként. Ha szeretnéd, a mod elrejti a normál minitérképet a dungeonökben, amely úgyis csak a fenti világot mutatná. A térkép nélküli világokban dungeon térkép sincs.",
+    "aliases": [
+      "Dungeon térkép"
+    ]
+  }
+}

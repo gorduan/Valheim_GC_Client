@@ -1,0 +1,35 @@
+{
+  "$locale": "sv",
+  "gc.tueren": {
+    "title": "Automatiska dörrar (mod)",
+    "short": "Dörrar öppnas framför dig och stängs bakom dig; vid fara öppnas inget av sig självt.",
+    "body": "Modden lägger till [[gc.tueren.autodoor|automatiska dörrar]]: dörrar öppnas när du kommer och stängs bakom dig, utom vid [[gc.tueren.danger|fara]]. Den tillhör paketet **GC Client** ([[gc.kern.stufe|nivå]] 3 ”Vanilla+”) och körs bara hos dig; om en server bara tillåter en lägre nivå är den av där.\n\nAvstånd, reglerna vid fara och en tangent för att pausa ställs in i [[gc.option|menyn GC Option]]; hela modden kan stängas av i fliken [[gc.modswitch|Moddar]].",
+    "see": [
+      "gc.tueren.autodoor_enemy",
+      "gc.tueren.autodoor_danger"
+    ]
+  },
+  "gc.tueren.autodoor": {
+    "title": "Automatiska dörrar",
+    "short": "Dörrar öppnas när du kommer närmare och stängs bakom dig, utom vid fara.",
+    "body": "När du kommer närmare en dörr än {gc_tueren_autodoor_open} öppnas den; så fort alla spelare är längre bort än {gc_tueren_autodoor_close} stänger modden den igen, men bara dörrar den själv har öppnat. Dörrarna öppnas som för hand, så alla ser samma tillstånd.\n\nVid [[gc.tueren.danger|fara]] öppnas inget av sig självt. Dörrar med nyckel som i kryptor, dörrar som inte kan stängas och dörrar inom någon annans gårdsvakt används aldrig. Före teleportering, död och utloggning stänger modden sina öppna dörrar.",
+    "aliases": [
+      "Automatiska dörrar"
+    ]
+  },
+  "gc.tueren.danger": {
+    "title": "Fara (dörrar)",
+    "short": "En fiende är alarmerad eller en räd pågår nära dig: då öppnas ingen dörr av sig själv.",
+    "body": "Det är fara medan en fientlig varelse inom [[gc.tueren.autodoor_enemy|fiendeavståndet]] är alarmerad eller uppretad, och under en räd nära dig om **Pausa under räder** är på. Då öppnar de [[gc.tueren.autodoor|automatiska dörrarna]] ingenting. Med [[gc.tueren.autodoor_danger|Stäng vid fara]] stängs även dörrarna som modden har öppnat så snart ingen står i dörröppningen."
+  },
+  "gc.tueren.autodoor_enemy": {
+    "title": "Fiendeavstånd",
+    "short": "Ingen automatik medan en alarmerad fiende finns inom det här avståndet.",
+    "body": "Just nu {gc_tueren_autodoor_enemy}. Bara fientliga varelser som är alarmerade eller uppretade räknas; tamdjur och djur som bara flyr, som rådjur och harar, räknas aldrig. 0 stänger av fiendekontrollen; räder räknas fortfarande om **Pausa under räder** är på."
+  },
+  "gc.tueren.autodoor_danger": {
+    "title": "Stäng vid fara",
+    "short": "Vid fara stängs dörrar som modden har öppnat så snart ingen står i dörröppningen.",
+    "body": "Den som är närmare dörren än 1,2 m står i dörröppningen, och för dem förblir den öppen. Dörrar du öppnade för hand förblir som de är. Av: vid [[gc.tueren.danger|fara]] öppnas ingenting längre, men öppna dörrar stängs först när alla är längre bort än {gc_tueren_autodoor_close}."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$locale": "pl",
+  "gc.umkreisernte": {
+    "title": "Zbiór w promieniu (mod)",
+    "short": "Zbiera rośliny i wszystko, co da się zebrać tego samego rodzaju w promieniu, naraz.",
+    "body": "Mod dodaje [[gc.umkreisernte.massharvest|zbiór w promieniu]]: przytrzymanie E zbiera wokół ciebie więcej tego samego rodzaju. Należy do pakietu **GC Client** ([[gc.kern.stufe|poziom]] 3 „Vanilla+”) i działa tylko po twojej stronie; jeśli serwer dopuszcza tylko niższy poziom, jest tam wyłączony.\n\nPromień, ilość na krok i to, co jest uwzględniane, ustawiasz w [[gc.option|menu GC Option]]; cały mod można wyłączyć w zakładce [[gc.modswitch|Mody]]."
+  },
+  "gc.umkreisernte.massharvest": {
+    "title": "Zbiór w promieniu",
+    "short": "Przytrzymanie E nad czymś do zebrania zbiera wokół więcej tego samego rodzaju.",
+    "body": "Jeśli przytrzymasz E nad rośliną lub czymś innym do zebrania, każdy krok zbioru (co 0,2 s) zabiera dodatkowo do {gc_umkreisernte_massharvest_max} takich samych obiektów w promieniu {gc_umkreisernte_massharvest_radius}. Liczy się zawsze tylko ten sam rodzaj: E na złocie zbiera tylko złoto, E na jęczmieniu tylko jęczmień.\n\nUprawy działają zawsze, [[gc.umkreisernte.massharvest_all|wszystko inne do zebrania]] tylko po włączeniu. Dopóki włączone jest **Tylko przy przytrzymaniu**, pojedyncze naciśnięcie E zbiera tylko jeden obiekt jak w wersji vanilla."
+  },
+  "gc.umkreisernte.massharvest_all": {
+    "title": "Wszystko do zebrania",
+    "short": "Nie tylko uprawy: także krzewy, dzikie rośliny, grzyby, kamienie, gałęzie, skarby i przedmioty leżące na ziemi.",
+    "body": "Wł.: [[gc.umkreisernte.massharvest|zbiór w promieniu]] zabiera wszystko, co da się zebrać klawiszem E, także krzemień, łup w obozach i przedmioty z ziemi, których Valheim przy przytrzymanym E normalnie nie podnosi. Wył.: tylko uprawy, czyli to, co wyrasta z zasadzonych nasion. Liczy się zawsze tylko ten rodzaj, na który celujesz."
+  }
+}

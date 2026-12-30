@@ -1,0 +1,21 @@
+{
+  "$locale": "sv",
+  "gc.traglimit": {
+    "title": "Bärgräns (mod)",
+    "short": "Tar bara så mycket du kan bära när du tar upp saker och med Ctrl+klick i kistor.",
+    "body": "Modden lägger till [[gc.traglimit.carrylimit|bärgränsen]]: du tar bara så mycket av en stapel som du fortfarande kan bära, och resten ligger kvar där den är. Den tillhör paketet **GC Client** ([[gc.kern.stufe|nivå]] 2 ”Vanilla”) och körs bara hos dig; om en server bara tillåter en lägre nivå är den av där.\n\n[[gc.traglimit.carrylimit_mode|När den gäller]] ställs in i [[gc.option|menyn GC Option]]; hela modden kan stängas av i fliken [[gc.modswitch|Moddar]]."
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "Bärgräns",
+    "short": "Tar bara så mycket av en stapel som du fortfarande kan bära; resten ligger kvar där den är.",
+    "body": "Vanilla tar alltid upp hela högen med E, även om du blir [[valheim.status.encumbered|överbelastad]] efteråt. Med bärgränsen går bara den del som ryms under din [[valheim.stat.carryweight|bärvikt]] in i ditt inventarium; ett meddelande anger resten som lämnas kvar.\n\nPå marken gäller den beroende på [[gc.traglimit.carrylimit_mode|läget]], som standard med Skift+E. I kistor tar Ctrl+vänsterklick, om det är aktiverat, bara så mycket du kan bära och lämnar resten i kistan. I lägena Växla och Alltid kan automatiskt upptag också ta delstaplar i stället för att lämna staplar som är för tunga.",
+    "aliases": [
+      "Bärgräns"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "När aktiv",
+    "short": "Håll, Växla eller Alltid: när bärgränsen gäller vid upptagning.",
+    "body": "- **Håll** (standard): bara medan tangenten hålls, just nu {gc_traglimit_carrylimit_key}; med Skift betyder det Skift+E.\n- **Växla:** tangenten slår på och av [[gc.traglimit.carrylimit|bärgränsen]], men bara medan inventariet är öppet, eftersom Skift också är att springa.\n- **Alltid:** varje upptagning respekterar bärgränsen.\n\nCtrl+vänsterklick i kistor fungerar i alla lägen. Delstaplar från automatiskt upptag sker bara i lägena Växla och Alltid, annars skulle varje löpning med Skift ta upp delstaplar."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "$locale": "lv",
+  "gc.tueren": {
+    "title": "Automātiskās durvis (modifikācija)",
+    "short": "Durvis atveras tev priekšā un aizveras aiz tevis; briesmu gadījumā nekas pats neatveras.",
+    "body": "Modifikācija pievieno [[gc.tueren.autodoor|automātiskās durvis]]: durvis atveras, kad tu pienāc, un aizveras aiz tevis, izņemot [[gc.tueren.danger|briesmu]] gadījumā. Tā pieder pie pakotnes **GC Client** ([[gc.kern.stufe|pakāpe]] 3 “Vanilla+”) un darbojas tikai tavā pusē; ja serveris atļauj tikai zemāku pakāpi, tur tā ir atslēgta.\n\nAttālumus, noteikumus briesmu gadījumā un pauzes taustiņu iestata [[gc.option|izvēlnē GC Option]]; visu modifikāciju var atslēgt cilnē [[gc.modswitch|Mods]].",
+    "see": [
+      "gc.tueren.autodoor_enemy",
+      "gc.tueren.autodoor_danger"
+    ]
+  },
+  "gc.tueren.autodoor": {
+    "title": "Automātiskās durvis",
+    "short": "Durvis atveras, kad tu pienāc tuvāk, un aizveras aiz tevis, izņemot briesmu gadījumā.",
+    "body": "Kad tu pienāc durvīm tuvāk par {gc_tueren_autodoor_open}, tās atveras; kad visi spēlētāji ir tālāk par {gc_tueren_autodoor_close}, modifikācija tās atkal aizver, bet tikai durvis, ko tā pati atvērusi. Durvis tiek atvērtas kā ar roku, tāpēc visi redz vienu un to pašu stāvokli.\n\n[[gc.tueren.danger|Briesmu]] gadījumā nekas pats neatveras. Durvis ar atslēgu, piemēram, kriptās, durvis, kuras nevar aizvērt, un durvis svešos sargakmeņos tā neizmanto nekad. Pirms teleportēšanās, nāves un iziešanas tā aizver savas atvērtās durvis.",
+    "aliases": [
+      "Automātiskās durvis"
+    ]
+  },
+  "gc.tueren.danger": {
+    "title": "Briesmas (durvis)",
+    "short": "Ienaidnieks ir satraukts vai tev tuvumā notiek reids: tad neviena durvis pašas neatveras.",
+    "body": "Briesmas pastāv, kamēr [[gc.tueren.autodoor_enemy|ienaidnieka attālumā]] ir satraukta vai sakaitināta naidīga būtne, kā arī reida laikā tev tuvumā, ja **Reidu laikā apturēt** ir ieslēgts. Tad [[gc.tueren.autodoor|automātiskās durvis]] neko neatver. Ar [[gc.tueren.autodoor_danger|Aizvērt briesmu gadījumā]] modifikācijas atvērtās durvis arī aizveras, tiklīdz durvju ejā neviens nestāv."
+  },
+  "gc.tueren.autodoor_enemy": {
+    "title": "Ienaidnieka attālums",
+    "short": "Nekādas automātikas, kamēr šajā rādiusā ir satraukts ienaidnieks.",
+    "body": "Pašlaik {gc_tueren_autodoor_enemy}. Tiek ņemtas vērā tikai naidīgas būtnes, kas ir satrauktas vai sakaitinātas; pieradināti dzīvnieki un dzīvnieki, kas tikai bēg, piemēram, stirnas un zaķi, netiek ņemti vērā nekad. 0 izslēdz ienaidnieku pārbaudi; reidi tomēr tiek ņemti vērā, ja **Reidu laikā apturēt** ir ieslēgts."
+  },
+  "gc.tueren.autodoor_danger": {
+    "title": "Aizvērt briesmu gadījumā",
+    "short": "Briesmu gadījumā modifikācijas atvērtās durvis aizveras, tiklīdz durvju ejā neviens nestāv.",
+    "body": "Durvju ejā stāv tas, kurš ir tuvāk par 1,2 m no durvīm; viņam tās paliek vaļā. Durvis, ko tu atvēri ar roku, paliek tādas, kādas ir. Atslēgts: [[gc.tueren.danger|briesmu]] gadījumā gan nekas vairs neatveras, bet atvērtas durvis aizveras tikai tad, kad visi ir tālāk par {gc_tueren_autodoor_close}."
+  }
+}

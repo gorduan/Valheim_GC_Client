@@ -1,0 +1,18 @@
+{
+  "$locale": "pt-br",
+  "gc.umkreisernte": {
+    "title": "Colheita em área (mod)",
+    "short": "Colhe de uma vez plantas e tudo que é coletável do mesmo tipo ao seu redor.",
+    "body": "O mod traz a [[gc.umkreisernte.massharvest|colheita em área]]: segurar E reúne mais itens do mesmo tipo ao seu redor. Ele faz parte do pacote **GC Client** ([[gc.kern.stufe|nível]] 3 “Vanilla+”) e roda só do seu lado; se um servidor permite apenas um nível mais baixo, ele fica desligado lá.\n\nO raio, a quantidade por etapa e o que é incluído são definidos no [[gc.option|menu GC Option]]; o mod inteiro pode ser desligado na aba [[gc.modswitch|Mods]]."
+  },
+  "gc.umkreisernte.massharvest": {
+    "title": "Colheita em área",
+    "short": "Segurar E sobre algo coletável reúne mais itens do mesmo tipo ao redor.",
+    "body": "Se você segura E sobre uma planta ou qualquer outra coisa coletável, cada etapa de colheita (a cada 0,2 s) também leva até {gc_umkreisernte_massharvest_max} objetos iguais dentro de {gc_umkreisernte_massharvest_radius}. Só conta o mesmo tipo: E em ouro reúne apenas ouro, E em cevada apenas cevada.\n\nCultivos sempre funcionam, [[gc.umkreisernte.massharvest_all|todo o resto que é coletável]] só se ativado. Enquanto **Somente ao segurar** estiver ligado, um único toque em E colhe apenas um objeto, como no vanilla."
+  },
+  "gc.umkreisernte.massharvest_all": {
+    "title": "Tudo que é coletável",
+    "short": "Não só cultivos: também arbustos, plantas selvagens, cogumelos, pedras, galhos, tesouros e itens no chão.",
+    "body": "Ligado: a [[gc.umkreisernte.massharvest|colheita em área]] leva tudo o que você pode coletar com E, inclusive sílex, espólio de acampamentos e itens no chão, que Valheim normalmente não pega enquanto E é segurado. Desligado: apenas cultivos, ou seja, o que cresce de sementes plantadas. Só conta o tipo que você mira."
+  }
+}

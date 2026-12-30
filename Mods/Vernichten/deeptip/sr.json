@@ -1,0 +1,13 @@
+{
+  "$locale": "sr",
+  "gc.vernichten": {
+    "title": "Uništavanje",
+    "short": "Uništava predmete dugmetom kod inventara ili tasterom, uz potvrdu.",
+    "body": "Mod dodaje dugme za [[gc.vernichten.trash|uništavanje predmeta]] kod inventara i taster za to; opremljeni i zaključani predmeti su zaštićeni. Pripada paketu **GC Client** ([[gc.kern.stufe|nivo]] 2 „Vanilla“) i radi samo kod tebe; ako server dozvoljava samo niži nivo, tamo je isključen.\n\nPotvrdu, dugme i taster podešavaš u [[gc.option|meniju GC Option]]; ceo mod se može isključiti na kartici [[gc.modswitch|Modovi]]."
+  },
+  "gc.vernichten.trash": {
+    "title": "Uništi predmete",
+    "short": "Dugme „Uništi“ kod inventara i taster iznad predmeta; nikad opremljeni ili zaključani predmeti.",
+    "body": "Pokupi predmet mišem i klikni na dugme „Uništi“ kod inventara, ili pokaži na predmet u inventaru ili otvorenom sanduku i pritisni taster (podrazumevano Delete, trenutno {gc_vernichten_trash_key}). Dugme uništava količinu koju si pokupio, taster celu gomilu.\n\nPodrazumevano prvo stiže potvrda, jer su uništeni predmeti zauvek izgubljeni. Opremljene predmete prvo skini; zaključani predmeti se nikad ne mogu uništiti."
+  }
+}

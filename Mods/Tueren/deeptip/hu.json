@@ -1,0 +1,35 @@
+{
+  "$locale": "hu",
+  "gc.tueren": {
+    "title": "Automata ajtók (mod)",
+    "short": "Az ajtók kinyílnak előtted és becsukódnak mögötted; veszélyben semmi sem nyílik ki magától.",
+    "body": "A mod hozzáadja az [[gc.tueren.autodoor|automata ajtókat]]: az ajtók kinyílnak, amikor jössz, és becsukódnak mögötted, kivéve [[gc.tueren.danger|veszélyben]]. A **GC Client** csomaghoz tartozik ([[gc.kern.stufe|szint]] 3 „Vanilla+”), és csak nálad fut; ha egy szerver csak alacsonyabb szintet enged, ott ki van kapcsolva.\n\nA távolságokat, a veszélyben érvényes szabályokat és a szüneteltető billentyűt a [[gc.option|GC Option menüben]] állíthatod; az egész mod a [[gc.modswitch|Modok]] lapon kapcsolható ki.",
+    "see": [
+      "gc.tueren.autodoor_enemy",
+      "gc.tueren.autodoor_danger"
+    ]
+  },
+  "gc.tueren.autodoor": {
+    "title": "Automata ajtók",
+    "short": "Az ajtók kinyílnak, amikor közelebb érsz, és becsukódnak mögötted, kivéve veszélyben.",
+    "body": "Amikor közelebb kerülsz egy ajtóhoz, mint {gc_tueren_autodoor_open}, kinyílik; ha az összes játékos messzebb van, mint {gc_tueren_autodoor_close}, a mod újra becsukja, de csak azokat az ajtókat, amelyeket maga nyitott ki. Az ajtók úgy nyílnak, mintha kézzel nyitották volna, így mindenki ugyanazt az állapotot látja.\n\n[[gc.tueren.danger|Veszélyben]] semmi sem nyílik ki magától. A kulcsos ajtókat, például a kriptákban, a nem becsukható ajtókat és a valaki más védőkövében lévő ajtókat soha nem használja. Teleportálás, meghalás és kijelentkezés előtt a mod becsukja a nyitott ajtóit.",
+    "aliases": [
+      "Automata ajtók"
+    ]
+  },
+  "gc.tueren.danger": {
+    "title": "Veszély (ajtók)",
+    "short": "Egy ellenség riadt, vagy rajtaütés zajlik a közeledben: ilyenkor egyetlen ajtó sem nyílik ki magától.",
+    "body": "Veszély áll fenn, amíg egy ellenséges lény az [[gc.tueren.autodoor_enemy|ellenségtávolságon]] belül riadt vagy felbőszült, valamint egy közeledben zajló rajtaütés alatt, ha a **Szünet rajtaütéskor** be van kapcsolva. Ilyenkor az [[gc.tueren.autodoor|automata ajtók]] semmit sem nyitnak. A [[gc.tueren.autodoor_danger|Bezárás veszélyben]] esetén a mod által nyitott ajtók is becsukódnak, amint senki sem áll az ajtónyílásban."
+  },
+  "gc.tueren.autodoor_enemy": {
+    "title": "Ellenségtávolság",
+    "short": "Nincs automatika, amíg egy riadt ellenség ezen a hatótávolságon belül van.",
+    "body": "Jelenleg {gc_tueren_autodoor_enemy}. Csak azok az ellenséges lények számítanak, amelyek riadtak vagy felbőszültek; a megszelídített állatok és azok, amelyek csak menekülnek, mint a szarvasok és nyulak, soha. A 0 kikapcsolja az ellenségellenőrzést; a rajtaütések továbbra is számítanak, ha a **Szünet rajtaütéskor** be van kapcsolva."
+  },
+  "gc.tueren.autodoor_danger": {
+    "title": "Bezárás veszélyben",
+    "short": "Veszélyben a mod által nyitott ajtók becsukódnak, amint senki sem áll az ajtónyílásban.",
+    "body": "Aki 1,2 m-nél közelebb van az ajtóhoz, az az ajtónyílásban áll, és neki nyitva marad. A kézzel nyitott ajtók úgy maradnak, ahogy vannak. Ki: [[gc.tueren.danger|veszélyben]] semmi sem nyílik ki többé, de a nyitott ajtók csak akkor záródnak be, ha mindenki messzebb van, mint {gc_tueren_autodoor_close}."
+  }
+}

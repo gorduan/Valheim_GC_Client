@@ -1,0 +1,21 @@
+{
+  "$locale": "hu",
+  "gc.traglimit": {
+    "title": "Teherlimit (mod)",
+    "short": "Felvételkor és ládákban Ctrl+kattintással csak annyit vesz, amennyit még elbírsz.",
+    "body": "A mod hozzáadja a [[gc.traglimit.carrylimit|teherlimitet]]: egy halomból csak annyit veszel el, amennyit még elbírsz, a többi ott marad, ahol van. A **GC Client** csomaghoz tartozik ([[gc.kern.stufe|szint]] 2 „Vanilla”), és csak nálad fut; ha egy szerver csak alacsonyabb szintet enged, ott ki van kapcsolva.\n\nAzt, hogy [[gc.traglimit.carrylimit_mode|mikor érvényes]], a [[gc.option|GC Option menüben]] állíthatod; az egész mod a [[gc.modswitch|Modok]] lapon kapcsolható ki."
+  },
+  "gc.traglimit.carrylimit": {
+    "title": "Teherlimit",
+    "short": "Egy halomból csak annyit vesz el, amennyit még elbírsz; a többi ott marad, ahol van.",
+    "body": "A vanilla mindig az egész halmot felveszi az E-vel, még ha utána [[valheim.status.encumbered|leterhelt]] is leszel. A teherlimittel csak az a rész kerül a leltáradba, amely még belefér a [[valheim.stat.carryweight|teherbírásodba]]; egy üzenet megnevezi a hátrahagyott maradékot.\n\nA földön a [[gc.traglimit.carrylimit_mode|módtól]] függően érvényes, alapértelmezés szerint a Shift+E-vel. A ládákban a Ctrl+bal kattintás, ha be van kapcsolva, csak annyit vesz, amennyit elbírsz, és a maradékot a ládában hagyja. A Váltás és a Mindig módban az automatikus felvétel részleges halmokat is felvehet ahelyett, hogy a túl nehéz halmokat otthagyná.",
+    "aliases": [
+      "Teherlimit"
+    ]
+  },
+  "gc.traglimit.carrylimit_mode": {
+    "title": "Mikor aktív",
+    "short": "Nyomva tart, Váltás vagy Mindig: mikor érvényes a teherlimit a felvételre.",
+    "body": "- **Nyomva tart** (alapértelmezett): csak amíg a billentyű le van nyomva, jelenleg {gc_traglimit_carrylimit_key}; a Shifttel ez Shift+E-t jelent.\n- **Váltás:** a billentyű be- és kikapcsolja a [[gc.traglimit.carrylimit|teherlimitet]], de csak amíg a leltár nyitva van, mert a Shift egyben a futás is.\n- **Mindig:** minden felvétel tiszteletben tartja a teherlimitet.\n\nA Ctrl+bal kattintás a ládákban minden módban működik. Az automatikus felvétel részleges halmai csak a Váltás és a Mindig módban fordulnak elő, különben a Shifttel való minden futás részleges halmokat venne fel."
+  }
+}

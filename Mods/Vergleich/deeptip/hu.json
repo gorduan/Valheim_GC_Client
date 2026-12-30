@@ -1,0 +1,29 @@
+{
+  "$locale": "hu",
+  "gc.vergleich": {
+    "title": "Felszerelés-összehasonlítás (mod)",
+    "short": "A leírás mellett megmutatja, mit viselsz, és mi változik, ha felszereled a tárgyat.",
+    "body": "A mod hozzáadja a [[gc.vergleich.compare|felszerelés-összehasonlítást]]: ha egy felszerelésre mutatsz, mellette egy doboz megmutatja, mit viselsz, és mi változik, ha felszereled. A **GC Client** csomaghoz tartozik ([[gc.kern.stufe|szint]] 1 „Nagyon vanilla”), csak a megjelenítést változtatja, csak nálad fut, ezért minden szerveren működik.\n\nA [[gc.option|GC Option menüben]] főleg azt állítod be, [[gc.vergleich.compare_mode|mikor jelenjen meg az összehasonlítás]]; az egész mod a [[gc.modswitch|Modok]] lapon kapcsolható ki.",
+    "see": [
+      "gc.vergleich.values"
+    ]
+  },
+  "gc.vergleich.compare": {
+    "title": "Felszerelés-összehasonlítás",
+    "short": "Egy „Felszerelve” doboz a leírás mellett: mit cserélne le a felszerelés, a nyereség zölddel, a veszteség pirossal.",
+    "body": "Ha a leltáradban, egy ládában vagy egy kereskedőnél egy fegyverre, pajzsra, ruhadarabra, ékszerre vagy lőszerre mutatsz, a leírás mellett megjelenik egy „Felszerelve” doboz azzal, amit a felszerelése lecserélne. A tetején vannak a [[gc.vergleich.values|különbségek]], a nyereség zölddel és a veszteség pirossal, alattuk, ha szeretnéd, a lecserélt tárgy teljes leírása.\n\nA teljes felszerelés előtte és utána a Valheim szabályai szerint kerül összehasonlításra: egy kétkezes fegyver az egykezes fegyver és a pajzs együttesével szemben számít, és a hüvelyben lévő fegyverek felszereltnek számítanak. Ha a tárgy semmit sem cserél le, nincs doboz. [[gc.vergleich.compare_mode|Mikor jelenik meg]], az rajtad múlik.",
+    "aliases": [
+      "Felszerelés-összehasonlítás"
+    ]
+  },
+  "gc.vergleich.values": {
+    "title": "Összehasonlított értékek",
+    "short": "Mit hasonlít össze a „Felszerelve” doboz: páncél, sebzés, hárítás, módosítók, súly, szettek és hatások.",
+    "body": "A doboz csak azokat az értékeket sorolja fel, amelyek változnak, ha felszereled a tárgyat:\n- [[valheim.combat.armor|páncél]] és ellenállás minden [[valheim.damage.overview|sebzéstípussal]] szemben\n- típusonkénti sebzés, az összesített is, ha több változik; valamint a [[valheim.stat.stamina|kitartás]]-, [[valheim.stat.eitr|eitr]]- és [[valheim.stat.health|életerő]]költség, a [[valheim.combat.knockback|hátralökés]] és a [[valheim.combat.backstab|hátbaszúrás]]\n- [[valheim.combat.blockpower|páncélhárítás]], [[valheim.combat.blockforce|hárítási erő]] és [[valheim.combat.parrybonus|hárítási bónusz]]\n- [[valheim.item.movement|mozgási sebesség]] és más felszerelésmódosítók, például a kitartáshasználat, valamint az eitr regeneráció\n- súly és [[valheim.item.durability|tartósság]]\n- [[valheim.item.seteffect|szetthatások]] és az elnyert vagy elvesztett hatások\n\nMinden úgy van kiszámolva, mint a játékban. Az EpicLoottal a mágia is számít, és az EpicLoot saját összehasonlítása (bal Ctrl) ki van hagyva, amíg a doboz látszik."
+  },
+  "gc.vergleich.compare_mode": {
+    "title": "Mikor jelenjen meg",
+    "short": "A felszerelés-összehasonlítás mindig megjelenik, csak billentyű nyomva tartása közben, vagy billentyűvel kapcsolható ki-be.",
+    "body": "- **Mindig** (alapértelmezett): valahányszor egy megfelelő tárgyra mutatsz.\n- **Nyomva tart:** csak amíg nyomva tartod a billentyűt, jelenleg {gc_vergleich_compare_key}.\n- **Váltás:** a billentyű be- és kikapcsolja az [[gc.vergleich.compare|összehasonlítást]], és egy üzenet közli az állapotát.\n\nA váltás csak akkor működik, amíg a leltár vagy egy kereskedő nyitva van, mert a Shift egyben a futás is."
+  }
+}

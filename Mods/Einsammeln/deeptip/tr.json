@@ -1,0 +1,16 @@
+{
+  "$locale": "tr",
+  "gc.einsammeln": {
+    "title": "Araca toplama (mod)",
+    "short": "Aldığın şeyleri doğrudan çektiğin el arabasına veya gemine koyar.",
+    "body": "Mod, [[gc.einsammeln.cartcollect|araçlara toplamayı]] ekler: aldığın şey, aynı malzemeyi zaten taşıyan yakındaki bir el arabasına veya gemiye girer. **GC Client** paketine ([[gc.kern.stufe|seviye]] 3 “Vanilla+”) aittir ve yalnızca senin tarafında çalışır; bir sunucu yalnızca daha düşük bir seviyeye izin veriyorsa orada kapalıdır.\n\nArama yarıçapı, gemiler, el arabalarının yalnızca çekilirken kullanılması ve duraklatma tuşu [[gc.option|GC Option menüsünde]] ayarlanır; modun tamamı [[gc.modswitch|Modlar]] sekmesinden kapatılabilir."
+  },
+  "gc.einsammeln.cartcollect": {
+    "title": "Araçlara toplama",
+    "short": "Alınan malzeme, aynı malzemeyi zaten taşıyan yakındaki bir el arabasına veya gemiye girer.",
+    "body": "Bir şey aldığında, E ile ya da otomatik olarak, mod {gc_einsammeln_cartcollect_range} içinde boş yeri olan ve varsayılan olarak aynı malzemeyi zaten taşıyan en yakın aracı arar: odun odunun, taş taşın yanına. Bir mesaj miktarı ve aracı belirtir.\n\nYalnızca oyununun o an yönettiği araçlar sayılır, örneğin çektiğin el arabası veya yönettiğin gemi. Açık kaplar, otomasyona kilitli kaplar ve Guilds_Vehicle altındaki diğer oyuncuların araçları dışarıda bırakılır. Ekipman, görev eşyaları ve ek veri taşıyan eşyalar her zaman envanterine girer.",
+    "aliases": [
+      "Araca toplama"
+    ]
+  }
+}
